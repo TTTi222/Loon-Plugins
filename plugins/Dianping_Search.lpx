@@ -1,0 +1,18 @@
+#!name = 大众点评搜索净化
+#!desc = 移除搜索页搜索发现及点评热点
+#!system = iOS,iPadOS
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-11
+#!tag = APP净化
+#!type = normal
+# 来源：用户提供的两条接口规则；原作者未确认。
+# 状态：按官方 Rewrite v2 语法静态检查，待真机验证。
+
+[Rewrite]
+# 搜索发现
+request if ${url} ~= /^https:\/\/mapi\.dianping\.com\/mapi\/searchdirectsuggest\.bin/i then reject(404)
+# 点评热点
+request if ${url} ~= /^https:\/\/mapi\.dianping\.com\/mapi\/hotsuggest\.bin/i then reject(404)
+
+[MitM]
+hostname = mapi.dianping.com
