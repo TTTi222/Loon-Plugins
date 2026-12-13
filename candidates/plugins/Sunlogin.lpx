@@ -1,0 +1,15 @@
+#!name = 向日葵（候选）
+#!desc = 过滤启动素材与 iOS 营销资源。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:859,869
+# 保留设备素材、远程控制和账户服务。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/client-api\.oray\.com\/materials\/SLCC_IOS_STARTUP\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/client-api-v2\.oray\.com\/materials\/SLCC_IOS_STARTUP\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/client-api-v2\.oray\.com\/materials\/SUNLOGIN_CLIENT_IOS_PROMOTION\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = client-api-v2.oray.com, client-api.oray.com

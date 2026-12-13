@@ -1,0 +1,15 @@
+#!name = 虎扑（候选）
+#!desc = 过滤比赛服务广告与广告监测路径。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:5337,5343
+# 保留启动初始化、内容推荐和比赛动态。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/games\.mobileapi\.hupu\.com\/[A-Za-z0-9_\/-]+\/interfaceAd(?:[\/?]|$)/i then reject(404)
+request if ${url} ~= /^https?:\/\/games\.mobileapi\.hupu\.com\/[A-Za-z0-9_\/-]+\/interfaceAdMonitor(?:[\/?]|$)/i then reject(404)
+request if ${url} ~= /^https?:\/\/goblin\.hupu\.com\/[A-Za-z0-9_\/-]+\/interfaceAd\/getOther\/?(?:[?]|$)/i then reject(404)
+
+[MitM]
+hostname = games.mobileapi.hupu.com, goblin.hupu.com

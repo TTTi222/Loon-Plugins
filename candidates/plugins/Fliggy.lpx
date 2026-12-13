@@ -1,0 +1,15 @@
+#!name = 飞猪（候选）
+#!desc = 过滤开屏资源、开屏策略与预判请求。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:240,241 5:4393,5084 7:363
+# 使用共享阿里网关，仅限飞猪开屏方法。保留行程与活动资源。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/acs\.m\.taobao\.com(?::443)?\/gw\/mtop\.fliggy\.crm\.screen\.allresource(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https:\/\/acs\.m\.taobao\.com(?::443)?\/gw\/mtop\.fliggy\.crm\.screen\.availablesplashstrategies(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https:\/\/acs\.m\.taobao\.com(?::443)?\/gw\/mtop\.fliggy\.crm\.screen\.predict(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = acs.m.taobao.com

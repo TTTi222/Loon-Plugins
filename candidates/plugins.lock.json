@@ -1,18 +1,26 @@
 {
   "DianpingSearch": {
-    "sha256": "b858e22467138c569f890d860bc0d253f8a47c929fadfc16970d8af574b5b9af",
     "domains": [
       "mapi.dianping.com"
     ],
+    "blocked": [],
     "functional_evidence_ids": [
+      5,
+      6,
       57
     ],
-    "origin": "independent implementation for this repository",
+    "original_ids": [
+      57
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:4821,4824 6:3224 57:13,15",
     "device_review": "pending",
-    "dependencies": []
+    "dependencies": [],
+    "sha256": "c0842410cd28a5eb2f396debd7c74d0c4786ef156790ea4c54624cdc754e8644",
+    "version": "1.1"
   },
   "IDaily": {
-    "sha256": "9eabfd118c8e80b1731843eb0f0b7893b72ecb52dac05781e54a0b2851acd371",
+    "sha256": "1464a9b475385102cb96ba8ad1d0cbe451b233262bb35898f3f983fb029149c0",
     "domains": [
       "app-cdn.2q10.com",
       "icity-pres.2q10.com",
@@ -24,10 +32,16 @@
     ],
     "origin": "independent implementation for this repository",
     "device_review": "pending",
-    "dependencies": []
+    "dependencies": [],
+    "version": "1.1",
+    "blocked": [],
+    "original_ids": [
+      15
+    ],
+    "evidence": "15:19-24"
   },
   "ChinaBroadnet": {
-    "sha256": "b0ef2ebe1d41cd559e5baad78369222415573605bb2bf34ee61c82a494a94b43",
+    "sha256": "ed5f9aa9e050a9b7bc52ad8ab6fbbbf67474bb966d0ca32955271589b762dc7d",
     "domains": [
       "app.10099.com.cn"
     ],
@@ -38,10 +52,18 @@
     ],
     "origin": "independent implementation for this repository",
     "device_review": "pending",
-    "dependencies": []
+    "dependencies": [],
+    "version": "1.1",
+    "blocked": [],
+    "original_ids": [
+      5,
+      6,
+      118
+    ],
+    "evidence": "5 6 118:20-22"
   },
   "VGTime": {
-    "sha256": "79d95e67e1522468f2b9bf93ccf743c89c4a47474642ca0b60f6cfbf6c8fbb15",
+    "sha256": "692e56d54665c10aca367fdd8beb030ee85efd8fe65532b8440db5d04759e610",
     "domains": [
       "app02.vgtime.com"
     ],
@@ -51,6 +73,835 @@
     ],
     "origin": "native equivalent of reviewed MIT-licensed vgtime.js",
     "device_review": "pending",
-    "dependencies": []
+    "dependencies": [],
+    "version": "1.1",
+    "blocked": [],
+    "original_ids": [
+      5,
+      6
+    ],
+    "evidence": "5 6"
+  },
+  "LaunchLite": {
+    "domains": [
+      "4gimg.map.qq.com",
+      "api.cloud.189.cn",
+      "api.mcd.cn",
+      "app.zhuanzhuan.com",
+      "homefront.qunar.com",
+      "m.tuniu.com",
+      "y.gtimg.cn"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      6
+    ],
+    "original_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:619,728 5:5842,6246,6709,6754,7883,6601,6285 6:4523",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "7297dc342a6593b4c42eb94703b81f8beb523834fe57c6ec1da8139b9cdc68e4",
+    "version": "1.1"
+  },
+  "AdHosts": {
+    "domains": [],
+    "blocked": [
+      "ad.mi.com",
+      "ad.sina.com.cn",
+      "ad.toutiao.com",
+      "ad.zijieapi.com",
+      "ads.inmobi.com",
+      "ads.pubmatic.com",
+      "ads.uc.cn",
+      "adslot.uc.cn",
+      "googleads.g.doubleclick.net",
+      "mobads.baidu.com",
+      "pagead2.googlesyndication-cn.com",
+      "pagead2.googlesyndication.com"
+    ],
+    "functional_evidence_ids": [
+      5,
+      6,
+      7
+    ],
+    "original_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:507,1719,3198,3203,3638,3728 6:729,849,1254,1988,2013,2021,2116,2125 7:51,132,133,165,166,257",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "3f45bdc869cbb1c77bde00f47aaa4321d8df55076e11370c07073123ac50cf8f",
+    "version": "1.1"
+  },
+  "Taobao": {
+    "domains": [
+      "acs.m.taobao.com",
+      "guide-acs.m.taobao.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      7
+    ],
+    "original_ids": [
+      87,
+      88
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:73,751 5:4394,7977 7:364,485",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "de96c06b63347ab2a1341142dc25553ebf86e8a0dc86c28ecfa1727e7ec8f00c",
+    "version": "1.1"
+  },
+  "JD": {
+    "domains": [
+      "api.m.jd.com",
+      "bdsp-x.jd.com",
+      "dsp-x.jd.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      6
+    ],
+    "original_ids": [
+      70,
+      71
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:354,355 5:5531,5532 6:3895",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "7fb564363760adf30f3b06ae94f622c64d77fa290f2a5547a8eb452cd42a76c1",
+    "version": "1.1"
+  },
+  "PDD": {
+    "domains": [
+      "api.pinduoduo.com",
+      "api.yangkeduo.com",
+      "t-dsp.pinduoduo.com",
+      "video-dsp.pddpic.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5
+    ],
+    "original_ids": [
+      81,
+      82
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:592 5:5605,5606,6064",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "10040d8fe33fcac0aa960198b1da273adfc09cde0f964711c5b9791285e232fe",
+    "version": "1.1"
+  },
+  "Goofish": {
+    "domains": [
+      "acs.m.goofish.com",
+      "g-acs.m.goofish.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      6,
+      102
+    ],
+    "original_ids": [
+      100,
+      101,
+      102
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:897 5:7124,7131,7139 6:4799 102:25,29",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "2dc3d6b5465d410bdff2216372ef56c2f2f4760de03c3e48acfbd72488ba4466",
+    "version": "1.1"
+  },
+  "RedNote": {
+    "domains": [
+      "edith.xiaohongshu.com",
+      "rec.xiaohongshu.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      6,
+      105
+    ],
+    "original_ids": [
+      103,
+      104,
+      105
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:8555,8560 6:5033,5217 105:31,32,40",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "bfb075810c3ec9ce418b66c232fa20e342be43b62c72d32ad91cda8aaa5d07d0",
+    "version": "1.1"
+  },
+  "MiniAds": {
+    "domains": [
+      "api.blibee.com",
+      "ucmp.sf-express.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      95
+    ],
+    "original_ids": [
+      95
+    ],
+    "origin": "independent native implementation",
+    "evidence": "95:29,31",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "b3878fe5d5540d20e8a61c63845707b280c22d6fce7a12c0a8ac4427d2f67f0f",
+    "version": "1.1"
+  },
+  "MT": {
+    "domains": [
+      "apimobile.meituan.com",
+      "img.meituan.net",
+      "mop.meituan.com",
+      "mt-personalcenter.meituan.com",
+      "wmapi.meituan.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      7,
+      80
+    ],
+    "original_ids": [
+      80
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:496 5:5902 7:422 80:62,63,66,67",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "1f2b04a8295b6dc9912bd187a3ac8ce4cd239d15cb89a1d75c3ec4731dbc63f2",
+    "version": "1.1"
+  },
+  "Bili": {
+    "domains": [
+      "app.bilibili.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5
+    ],
+    "original_ids": [
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:4639,4656-4658",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "7060cade1ef747a88d06b32a1d9a1ef913964563002418332958088ba001d7b7",
+    "version": "1.1"
+  },
+  "TxvideoAD": {
+    "domains": [],
+    "blocked": [
+      "ad.tencentvideo.com",
+      "adsmind.apdcdn.tc.qq.com",
+      "adsmind.gdtimg.com",
+      "adsmind.tc.qq.com",
+      "adsmind.ugdtimg.com",
+      "adstats.tencentvideo.com"
+    ],
+    "functional_evidence_ids": [
+      7
+    ],
+    "original_ids": [
+      89,
+      90,
+      91
+    ],
+    "origin": "independent native implementation",
+    "evidence": "7:272-277",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "285a51e36235fb325840c7be2427a50e85526c26809149e92128d1d9e0274355",
+    "version": "1.1"
+  },
+  "IQiyi": {
+    "domains": [
+      "iface.iqiyi.com",
+      "iface2.iqiyi.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      6
+    ],
+    "original_ids": [
+      42,
+      43
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:4430 6:3399,4389",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "49c411650a5b3a3463540297cd514cce8bb9b2fd32a0c61c2a272f683f9cfd6e",
+    "version": "1.1"
+  },
+  "Mango": {
+    "domains": [
+      "damang.api.mgtv.com",
+      "mgesq.api.mgtv.com",
+      "mobileso.bz.mgtv.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      6
+    ],
+    "original_ids": [
+      77,
+      78,
+      79
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:5867,5873,7216,7220 6:3161,3587,4671,4673",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "1a81cb24bac788acd51045f60e48f13b2483986f42aaab732b6062f135e20f01",
+    "version": "1.1"
+  },
+  "Youku": {
+    "domains": [
+      "acs.youku.com",
+      "iyes.youku.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      6
+    ],
+    "original_ids": [
+      110,
+      111
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:141 5:7551 6:4059",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "2cebfb461406a4517eaf6db11440854bc11aaf67d3eb7d46f187be094f4a75a9",
+    "version": "1.1"
+  },
+  "Qishui": {
+    "domains": [
+      "api.qishui.com",
+      "beta-luna.douyin.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      86
+    ],
+    "original_ids": [
+      84,
+      85,
+      86
+    ],
+    "origin": "independent native implementation",
+    "evidence": "86:18,21,23,31",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "643642e1d0a9cf21d5dc65950bad3bbf0be8784146736870dd196ac76298dc81",
+    "version": "1.1"
+  },
+  "CloudMusic": {
+    "domains": [
+      "interface.music.163.com",
+      "interface3.music.163.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      94
+    ],
+    "original_ids": [
+      92,
+      93,
+      94
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:6887,6920 94:64,90",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "d288b1ee9a53d434500d9b6dfd3ff46a8ef6cc6a3f0aac5da6c7a2c204afccef",
+    "version": "1.1"
+  },
+  "AMap": {
+    "domains": [
+      "amap-aos-info-nogw.amap.com",
+      "m5.amap.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      6,
+      64
+    ],
+    "original_ids": [
+      62,
+      63,
+      64
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:5135 6:4018,4231,4366 64:24,44",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "3fddd5318e285104c6620dbeb9fe4d61734fab44acb10259046ca4840078ce25",
+    "version": "1.1"
+  },
+  "BaiduPan": {
+    "domains": [
+      "pan.baidu.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      50
+    ],
+    "original_ids": [
+      44,
+      47,
+      48,
+      49,
+      50
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:97-99 5:4534-4537 50:16,18,20,38",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "5b5bd84970188663a15ec104c51ce4d144f7e2b787db7e5cd77cbbc10a5c8b28",
+    "version": "1.1"
+  },
+  "Railway": {
+    "domains": [
+      "ad.12306.cn"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      39
+    ],
+    "original_ids": [
+      37,
+      38,
+      39
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:61 5:7936 39:14,36",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "7788cdd7452fbc123b43bf0596a3d3531765b965f33116ed321d20007aab3bac",
+    "version": "1.1"
+  },
+  "HelloLite": {
+    "domains": [
+      "adservice.sigmob.cn",
+      "api-htp.beizi.biz",
+      "mi.gdt.qq.com",
+      "tm.sigmob.cn",
+      "v2mi.gdt.qq.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      65
+    ],
+    "original_ids": [
+      65
+    ],
+    "origin": "independent native implementation",
+    "evidence": "65:8-11",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "cf24c536a19607aa41a01b2314d8a137a11068b4b26907254715387b106caccc",
+    "version": "1.1"
+  },
+  "SpotifyAds": {
+    "domains": [
+      "spclient.wg.spotify.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3
+    ],
+    "original_ids": [
+      24,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:672",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "146b182bb1429fce00a619032c8b9860cecf0db631961cf7894ce46696512751",
+    "version": "1.1"
+  },
+  "Tieba": {
+    "domains": [
+      "c.tieba.baidu.com",
+      "tiebac.baidu.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      6
+    ],
+    "original_ids": [
+      45,
+      46
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:90 6:4431",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "65d3b0b958e45ba0ce81d22f1fa91adeadd5b6d28ae1fe1236e7fd3d1a201e5b",
+    "version": "1.1"
+  },
+  "Chelaile": {
+    "domains": [
+      "api.chelaile.net.cn",
+      "atrace.chelaile.net.cn",
+      "web.chelaile.net.cn"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      56
+    ],
+    "original_ids": [
+      56
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:4749,4750,4753 56:26,36",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "a5e3dab1aec6f3c40e1bd360428b86622d5361c038dd4e6eb48d0d722514e5cf",
+    "version": "1.1"
+  },
+  "Dewu": {
+    "domains": [
+      "app.dewu.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5
+    ],
+    "original_ids": [
+      58
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:4857",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "1db091ea4240ac60399c2377321deab942debe350576bd6cd17f1e5a4150a0a0",
+    "version": "1.1"
+  },
+  "Fliggy": {
+    "domains": [
+      "acs.m.taobao.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3,
+      5,
+      7
+    ],
+    "original_ids": [
+      61
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:240,241 5:4393,5084 7:363",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "dae3c17fbce93c1c389b5823632a42e156825994a7c7866405dc134aace6f677",
+    "version": "1.1"
+  },
+  "Hupu": {
+    "domains": [
+      "games.mobileapi.hupu.com",
+      "goblin.hupu.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5
+    ],
+    "original_ids": [
+      66,
+      67
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:5337,5343",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "64d3f928fef42eb69f24ec30b751ec912ce225882cb2a3d69a6fcb52cd2a7254",
+    "version": "1.1"
+  },
+  "Huazhu": {
+    "domains": [
+      "hweb-manager.huazhu.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      6
+    ],
+    "original_ids": [
+      68
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:5400 6:3416",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "68c86efc354bed5169d7c527ed5e40f54051f0e0afde00fe90479c34d596e206",
+    "version": "1.1"
+  },
+  "DriveExam": {
+    "domains": [
+      "789.kakamobi.cn",
+      "smart.789.image.mucang.cn"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      6
+    ],
+    "original_ids": [
+      69
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:5444-5447 6:4518",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "63673741fbe056abc358f0590b0ae34335ea9ea936a79f7540b60e46cd3c18e3",
+    "version": "1.1"
+  },
+  "Kugou": {
+    "domains": [],
+    "blocked": [
+      "ads.service.kugou.com",
+      "adserviceretry.kugou.com",
+      "adsfile.bssdlbig.kugou.com",
+      "adsfilebssdlbig.tx.kugou.com",
+      "splashimgbssdl.yun.kugou.com"
+    ],
+    "functional_evidence_ids": [
+      5,
+      7
+    ],
+    "original_ids": [
+      73,
+      74,
+      75
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:2008-2010,2026 7:306-309,317",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "3f83da8860c58496e98c8e2ba8a77005350c7467fbccf8ce1e7d37bf2dae227c",
+    "version": "1.1"
+  },
+  "Job51": {
+    "domains": [
+      "appapi.51job.com",
+      "appapi.51jobapp.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5
+    ],
+    "original_ids": [
+      83
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:6202,6215",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "8ceeecb566bd88b6517b12553a156065b5eb8fa85a01a3f26dc9b7731c4ad24d",
+    "version": "1.1"
+  },
+  "Weibo": {
+    "domains": [
+      "api.weibo.cn",
+      "api.weibo.com"
+    ],
+    "blocked": [
+      "adstrategy.biz.weibo.com"
+    ],
+    "functional_evidence_ids": [
+      98
+    ],
+    "original_ids": [
+      96,
+      97,
+      98
+    ],
+    "origin": "independent native implementation",
+    "evidence": "98:117,135,186",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "e99361afe3fbbba5767df26048f8eea86189cf7bdd2ff4400b511b978e4fe44b",
+    "version": "1.1"
+  },
+  "Sunlogin": {
+    "domains": [
+      "client-api-v2.oray.com",
+      "client-api.oray.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      3
+    ],
+    "original_ids": [
+      99
+    ],
+    "origin": "independent native implementation",
+    "evidence": "3:859,869",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "1bd935b4b4b3e29bdfccae3efaabdb38062c23838bf8177650e328c275197ad5",
+    "version": "1.1"
+  },
+  "Xunlei": {
+    "domains": [
+      "api-shoulei-ssl.xunlei.com",
+      "images.client.vip.xunlei.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5
+    ],
+    "original_ids": [
+      106,
+      107
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:7407,7408",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "ea341c1f444296805ca17fae8e1ca864c255bf241b471c75f636ea29bfae4791",
+    "version": "1.1"
+  },
+  "Zhihu": {
+    "domains": [
+      "api.zhihu.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5,
+      116
+    ],
+    "original_ids": [
+      114,
+      115,
+      116
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:7718,7737 116:25,56,57",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "5b2e620d9c87c22acddeaf05238ead74ad63ccd47dd5ebfcc707c17fa8b8fceb",
+    "version": "1.1"
+  },
+  "Unicom": {
+    "domains": [
+      "m.client.10010.com"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5
+    ],
+    "original_ids": [
+      117
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:7783",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "a179e70a7a9334f4404ee738ca026b6bc6b1e626efaaa41bdd2b38125f825ede",
+    "version": "1.1"
+  },
+  "CMCC": {
+    "domains": [
+      "client.app.coc.10086.cn"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      5
+    ],
+    "original_ids": [
+      119
+    ],
+    "origin": "independent native implementation",
+    "evidence": "5:7810",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "7d2abac8b4e9b74f60acb27993db1ac0a558df1460187f52d1c642d4f7006d93",
+    "version": "1.1"
+  },
+  "Didi": {
+    "domains": [
+      "common.diditaxi.com.cn"
+    ],
+    "blocked": [],
+    "functional_evidence_ids": [
+      6
+    ],
+    "original_ids": [
+      59,
+      60
+    ],
+    "origin": "independent native implementation",
+    "evidence": "6:5052",
+    "device_review": "pending",
+    "dependencies": [],
+    "sha256": "fdbe45d37c2f9421b10bb33d469d42e62d5c3701a77ff0341e1048e4d8185459",
+    "version": "1.1"
   }
 }

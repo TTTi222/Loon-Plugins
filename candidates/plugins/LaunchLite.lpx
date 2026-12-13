@@ -1,0 +1,19 @@
+#!name = 通用开屏 · 精选（候选）
+#!desc = 仅处理麦当劳、去哪儿、天翼云、途牛、转转、腾讯地图、QQ 音乐的开屏资源。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:619,728 5:5842,6246,6709,6754,7883,6601,6285 6:4523
+# 不匹配未知 App，不含金融、登录、更新接口。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/api\.mcd\.cn\/bff\/portal\/home\/splash\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/homefront\.qunar\.com\/front\/splash\/ad\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/api\.cloud\.189\.cn\/guns\/getOpenscreenBanners\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/m\.tuniu\.com\/api\/operation\/splash\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/app\.zhuanzhuan\.com\/zz\/v2\/zzlogic\/getOpenScreen\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/4gimg\.map\.qq\.com\/mwaSplash(?:[\/?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/y\.gtimg\.cn\/music\/common\/upload\/t_splash_info(?:[\/?]|$)/i then reject(404)
+
+[MitM]
+hostname = 4gimg.map.qq.com, api.cloud.189.cn, api.mcd.cn, app.zhuanzhuan.com, homefront.qunar.com, m.tuniu.com, y.gtimg.cn

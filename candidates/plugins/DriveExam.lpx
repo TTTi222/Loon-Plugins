@@ -1,0 +1,14 @@
+#!name = 驾考宝典（候选）
+#!desc = 过滤指定主机的广告 SDK 和广告图片路径。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:5444-5447 6:4518
+# 不解密通配域。未覆盖其余 SDK 子域。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/789\.kakamobi\.cn\/api\/open\/v[0-9]+\/advert-sdk(?:[\/?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/smart\.789\.image\.mucang\.cn\/advert(?:[\/?]|$)/i then reject_img(200)
+
+[MitM]
+hostname = 789.kakamobi.cn, smart.789.image.mucang.cn

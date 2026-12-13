@@ -1,0 +1,16 @@
+#!name = 拼多多（候选）
+#!desc = 处理两条开屏入口和特定营销视频、曝光回调。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:592 5:5605,5606,6064
+# 开屏冲突统一空 200。保留首页、物流、商品图片和全局接口。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/api\.pinduoduo\.com(?::443)?\/api\/cappuccino\/splash\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https:\/\/api\.yangkeduo\.com(?::443)?\/api\/cappuccino\/splash\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https:\/\/video-dsp\.pddpic\.com(?::443)?\/market-dsp-video(?:[\/?]|$)/i then reject(404)
+request if ${url} ~= /^https:\/\/t-dsp\.pinduoduo\.com(?::443)?\/dspcb\/i\/mrk_union\/?(?:[?]|$)/i then reject(404)
+
+[MitM]
+hostname = api.pinduoduo.com, api.yangkeduo.com, t-dsp.pinduoduo.com, video-dsp.pddpic.com

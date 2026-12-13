@@ -41,6 +41,10 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "LaunchLite",
+        "AdHosts"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -92,6 +96,10 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "LaunchLite",
+        "AdHosts"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -644,13 +652,31 @@
         "different-rejection-status": 76,
         "identical-definition": 5
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "LaunchLite",
+        "Taobao",
+        "JD",
+        "PDD",
+        "Goofish",
+        "MT",
+        "Youku",
+        "BaiduPan",
+        "Railway",
+        "SpotifyAds",
+        "Tieba",
+        "Fliggy",
+        "Sunlogin"
+      ],
+      "partial_alternatives": [
+        "LaunchLite",
+        "AdHosts"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 25
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {
         "unresolved:0497db517ef058cb6d3672d5": "policy-blocked",
@@ -701,6 +727,10 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "LaunchLite",
+        "AdHosts"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -1866,8 +1896,43 @@
         "different-explicit-policy": 1
       },
       "candidates": [
+        "DianpingSearch",
         "ChinaBroadnet",
-        "VGTime"
+        "VGTime",
+        "LaunchLite",
+        "AdHosts",
+        "Taobao",
+        "JD",
+        "PDD",
+        "Goofish",
+        "RedNote",
+        "MT",
+        "Bili",
+        "IQiyi",
+        "Mango",
+        "Youku",
+        "CloudMusic",
+        "AMap",
+        "BaiduPan",
+        "Railway",
+        "Chelaile",
+        "Dewu",
+        "Fliggy",
+        "Hupu",
+        "Huazhu",
+        "DriveExam",
+        "Kugou",
+        "Job51",
+        "Xunlei",
+        "Zhihu",
+        "Unicom",
+        "CMCC"
+      ],
+      "partial_alternatives": [
+        "ChinaBroadnet",
+        "VGTime",
+        "LaunchLite",
+        "AdHosts"
       ],
       "refactor": "部分完成",
       "js_syntax": {
@@ -3395,8 +3460,28 @@
         "different-explicit-policy": 1
       },
       "candidates": [
+        "DianpingSearch",
         "ChinaBroadnet",
-        "VGTime"
+        "VGTime",
+        "LaunchLite",
+        "AdHosts",
+        "JD",
+        "Goofish",
+        "RedNote",
+        "IQiyi",
+        "Mango",
+        "Youku",
+        "AMap",
+        "Tieba",
+        "Huazhu",
+        "DriveExam",
+        "Didi"
+      ],
+      "partial_alternatives": [
+        "ChinaBroadnet",
+        "VGTime",
+        "LaunchLite",
+        "AdHosts"
       ],
       "refactor": "部分完成",
       "js_syntax": {
@@ -3558,13 +3643,24 @@
         "different-definition": 8,
         "check-inherited-policy": 90
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "AdHosts",
+        "Taobao",
+        "MT",
+        "TxvideoAD",
+        "Fliggy",
+        "Kugou"
+      ],
+      "partial_alternatives": [
+        "LaunchLite",
+        "AdHosts"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 10
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -3610,6 +3706,10 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "LaunchLite",
+        "AdHosts"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -3652,6 +3752,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -3746,6 +3847,7 @@
         "different-definition": 1
       },
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 6
@@ -4096,6 +4198,7 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 72
@@ -4158,6 +4261,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4202,6 +4306,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4251,6 +4356,7 @@
         "different-definition": 1
       },
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4300,6 +4406,9 @@
       "candidates": [
         "IDaily"
       ],
+      "partial_alternatives": [
+        "IDaily"
+      ],
       "refactor": "部分完成",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4340,6 +4449,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4382,6 +4492,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4424,6 +4535,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4468,6 +4580,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4514,6 +4627,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4560,6 +4674,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4653,6 +4768,7 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 8
@@ -4701,6 +4817,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4750,6 +4867,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "SpotifyAds"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4794,6 +4914,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4845,6 +4966,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4894,6 +5016,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "SpotifyAds"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -4943,6 +5068,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "SpotifyAds"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5016,6 +5144,9 @@
         "different-definition": 2
       },
       "candidates": [],
+      "partial_alternatives": [
+        "SpotifyAds"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 3
@@ -5065,6 +5196,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "SpotifyAds"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5138,6 +5272,9 @@
         "different-definition": 3
       },
       "candidates": [],
+      "partial_alternatives": [
+        "SpotifyAds"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 2
@@ -5209,6 +5346,9 @@
         "different-definition": 1
       },
       "candidates": [],
+      "partial_alternatives": [
+        "SpotifyAds"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 5
@@ -5259,6 +5399,7 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5299,6 +5440,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5343,6 +5485,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5387,6 +5530,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5432,6 +5576,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Railway"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5477,6 +5624,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Railway"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5527,13 +5677,18 @@
         38
       ],
       "match_groups": {},
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "Railway"
+      ],
+      "partial_alternatives": [
+        "Railway"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -5572,6 +5727,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5616,6 +5772,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5660,6 +5817,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "IQiyi"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5704,6 +5864,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "IQiyi"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5760,6 +5923,9 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [
+        "BaiduPan"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 1
@@ -5804,6 +5970,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Tieba"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5848,6 +6017,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Tieba"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5895,6 +6067,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "BaiduPan"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5942,6 +6117,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "BaiduPan"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -5997,6 +6175,9 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [
+        "BaiduPan"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 1
@@ -6050,13 +6231,18 @@
         49
       ],
       "match_groups": {},
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "BaiduPan"
+      ],
+      "partial_alternatives": [
+        "BaiduPan"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -6141,6 +6327,9 @@
         "different-definition": 4
       },
       "candidates": [],
+      "partial_alternatives": [
+        "Bili"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 2
@@ -6190,6 +6379,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Bili"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6273,6 +6465,9 @@
         "identical-definition": 33
       },
       "candidates": [],
+      "partial_alternatives": [
+        "Bili"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 4
@@ -6320,6 +6515,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Bili"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6367,6 +6565,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Bili"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6423,13 +6624,18 @@
       "match_groups": {
         "different-definition": 8
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "Chelaile"
+      ],
+      "partial_alternatives": [
+        "Chelaile"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -6473,6 +6679,9 @@
       "candidates": [
         "DianpingSearch"
       ],
+      "partial_alternatives": [
+        "DianpingSearch"
+      ],
       "refactor": "部分完成",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6513,6 +6722,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Dewu"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6557,6 +6769,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Didi"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6601,6 +6816,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Didi"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6643,6 +6861,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Fliggy"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6688,6 +6909,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "AMap"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6733,6 +6957,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "AMap"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6794,13 +7021,18 @@
       "match_groups": {
         "different-definition": 18
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "AMap"
+      ],
+      "partial_alternatives": [
+        "AMap"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 2
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -6872,13 +7104,18 @@
       },
       "same_category": [],
       "match_groups": {},
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "HelloLite"
+      ],
+      "partial_alternatives": [
+        "HelloLite"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {
         "unresolved:da2f073e06f78938166f2472": "policy-blocked"
@@ -6919,6 +7156,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Hupu"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -6963,6 +7203,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Hupu"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7005,6 +7248,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Huazhu"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7047,6 +7293,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "DriveExam"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7091,6 +7340,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "JD"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7135,6 +7387,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "JD"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7177,6 +7432,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7222,6 +7478,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Kugou"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7297,6 +7556,9 @@
         "check-inherited-policy": 3
       },
       "candidates": [],
+      "partial_alternatives": [
+        "Kugou"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 1
@@ -7362,6 +7624,9 @@
         "check-inherited-policy": 3
       },
       "candidates": [],
+      "partial_alternatives": [
+        "Kugou"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 3
@@ -7404,6 +7669,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7455,6 +7721,9 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [
+        "Mango"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 1
@@ -7500,6 +7769,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Mango"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7545,6 +7817,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Mango"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7607,13 +7882,18 @@
       "match_groups": {
         "identical-definition": 1
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "MT"
+      ],
+      "partial_alternatives": [
+        "MT"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -7652,6 +7932,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "PDD"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7696,6 +7979,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "PDD"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7738,6 +8024,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Job51"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7783,6 +8072,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Qishui"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7828,6 +8120,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Qishui"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7880,11 +8175,16 @@
       "match_groups": {
         "different-definition": 6
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "Qishui"
+      ],
+      "partial_alternatives": [
+        "Qishui"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {},
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -7923,6 +8223,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Taobao"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -7967,6 +8270,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Taobao"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8027,6 +8333,9 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [
+        "TxvideoAD"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 1
@@ -8072,6 +8381,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "TxvideoAD"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8117,6 +8429,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "TxvideoAD"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8162,6 +8477,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "CloudMusic"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8207,6 +8525,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "CloudMusic"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8265,13 +8586,18 @@
       "match_groups": {
         "different-definition": 29
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "CloudMusic"
+      ],
+      "partial_alternatives": [
+        "CloudMusic"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {
         "unresolved:da2f073e06f78938166f2472": "policy-blocked"
@@ -8354,13 +8680,18 @@
       "match_groups": {
         "different-definition": 3
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "MiniAds"
+      ],
+      "partial_alternatives": [
+        "MiniAds"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 2
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8400,6 +8731,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Weibo"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8445,6 +8779,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Weibo"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8509,13 +8846,18 @@
       "match_groups": {
         "different-definition": 31
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "Weibo"
+      ],
+      "partial_alternatives": [
+        "Weibo"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 3
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8552,6 +8894,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Sunlogin"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8597,6 +8942,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Goofish"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8642,6 +8990,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Goofish"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8698,13 +9049,18 @@
         "different-definition": 3,
         "identical-definition": 2
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "Goofish"
+      ],
+      "partial_alternatives": [
+        "Goofish"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8744,6 +9100,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "RedNote"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8789,6 +9148,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "RedNote"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -8863,13 +9225,18 @@
       "match_groups": {
         "different-definition": 25
       },
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "RedNote"
+      ],
+      "partial_alternatives": [
+        "RedNote"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8918,6 +9285,9 @@
       ],
       "match_groups": {},
       "candidates": [],
+      "partial_alternatives": [
+        "Xunlei"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {
         "parsed-commonjs": 1
@@ -8963,6 +9333,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Xunlei"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9008,6 +9381,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9050,6 +9424,7 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9094,6 +9469,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Youku"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9138,6 +9516,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Youku"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9182,6 +9563,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9226,6 +9608,7 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9271,6 +9654,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Zhihu"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9316,6 +9702,9 @@
       ],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Zhihu"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9367,13 +9756,18 @@
         115
       ],
       "match_groups": {},
-      "candidates": [],
-      "refactor": "尚未开始",
+      "candidates": [
+        "Zhihu"
+      ],
+      "partial_alternatives": [
+        "Zhihu"
+      ],
+      "refactor": "部分完成",
       "js_syntax": {
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
-      "candidate_test_evidence": null,
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -9410,6 +9804,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "Unicom"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9460,6 +9857,9 @@
       "candidates": [
         "ChinaBroadnet"
       ],
+      "partial_alternatives": [
+        "ChinaBroadnet"
+      ],
       "refactor": "部分完成",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9500,6 +9900,9 @@
       "same_category": [],
       "match_groups": null,
       "candidates": [],
+      "partial_alternatives": [
+        "CMCC"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",

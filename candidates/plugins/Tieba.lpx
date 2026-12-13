@@ -1,0 +1,14 @@
+#!name = 百度贴吧（候选）
+#!desc = 过滤信息流广告请求和广告信息接口。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:90 6:4431
+# 不拦截同步、登录、帖子详情或普通图片。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/tiebac\.baidu\.com(?::443)?\/c\/f\/ad\/getFeedAd\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https:\/\/c\.tieba\.baidu\.com(?::443)?\/c\/f\/forum\/getAdInfo\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = c.tieba.baidu.com, tiebac.baidu.com

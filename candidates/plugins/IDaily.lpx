@@ -1,12 +1,14 @@
 #!name = iDaily 系列启动页（审计候选）
 #!desc = 处理开屏、弹窗及推荐位。各接口仅在所属域名生效。
 #!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# v1.1 · 结构不符保留原值 · 待真机验证
 
 [Rewrite]
-request if ${url} ~= /^https?:\/\/idaily-cdn\.idailycdn\.com\/(?:api\/intro|app\/idaily_portable\/honored)(?:[/?]|$)/ then reject(200)
-request if ${url} ~= /^https?:\/\/icity-pres\.2q10\.com\/api\/v[0-9]+\/idly\/common\/launching(?:[/?]|$)/ then reject(200)
-request if ${url} ~= /^https?:\/\/(?:app-cdn\.2q10\.com\/app\/idays\/popups|idays-cdn\.2q10\.com\/app\/idays\/app_ad)(?:[/?]|$)/ then reject(200)
-response if ${url} ~= /^https?:\/\/app-cdn\.2q10\.com\/app\/[a-zA-Z0-9_]+\/honored(?:[/?]|$)/ then response.json.jq(`if type == "object" then del(.banner, .badge, .banner_popups, .grids, .apps) else . end`)
+request if ${url} ~= /^https?:\/\/idaily-cdn\.idailycdn\.com\/(?:api\/intro|app\/idaily_portable\/honored)\/?(?:[?]|$)/ then reject(200)
+request if ${url} ~= /^https?:\/\/icity-pres\.2q10\.com\/api\/v[0-9]+\/idly\/common\/launching\/?(?:[?]|$)/ then reject(200)
+request if ${url} ~= /^https?:\/\/(?:app-cdn\.2q10\.com\/app\/idays\/popups|idays-cdn\.2q10\.com\/app\/idays\/app_ad)\/?(?:[?]|$)/ then reject(200)
+response if ${url} ~= /^https?:\/\/app-cdn\.2q10\.com\/app\/[a-zA-Z0-9_]+\/honored\/?(?:[?]|$)/ then response.json.jq(`if type == "object" and (has("error") | not) then del(.banner, .badge, .banner_popups, .grids, .apps) else . end`)
 
 [MitM]
 hostname = app-cdn.2q10.com, icity-pres.2q10.com, idaily-cdn.idailycdn.com, idays-cdn.2q10.com

@@ -1,0 +1,18 @@
+#!name = 车来了（候选）
+#!desc = 按指定主机过滤广告发布路径、广告分析和预载。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:4749,4750,4753 56:26,36
+# 不拦截 IP 地址，不改变定位和公交查询。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/api\.chelaile\.net\.cn\/adpub(?:[\/?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/atrace\.chelaile\.net\.cn\/adpub(?:[\/?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/atrace\.chelaile\.net\.cn\/wx_preloadAd\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/atrace\.chelaile\.net\.cn\/adAnalysis\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/web\.chelaile\.net\.cn\/api\/adpub\/ad\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/api\.chelaile\.net\.cn\/goocity\/advert(?:[\/?]|$)/i then reject(404)
+
+[MitM]
+hostname = api.chelaile.net.cn, atrace.chelaile.net.cn, web.chelaile.net.cn

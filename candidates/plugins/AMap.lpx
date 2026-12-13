@@ -1,0 +1,16 @@
+#!name = 高德地图（候选）
+#!desc = 限定普通与实时开屏广告、广告归因路径。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:5135 6:4018,4231,4366 64:24,44
+# 开屏统一空 200。不拦截整站、路线规划、调度、天气或位置请求。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/amap-aos-info-nogw\.amap\.com\/ws\/aos\/alimama\/splash_screen_rt\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/amap-aos-info-nogw\.amap\.com\/ws\/aos\/alimama\/splash_screen\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/m5\.amap\.com\/ws\/valueadded\/alimama\/splash_screen\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/m5\.amap\.com\/ws\/asa\/ads_attribution\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = amap-aos-info-nogw.amap.com, m5.amap.com

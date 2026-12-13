@@ -1,0 +1,18 @@
+#!name = 闲鱼（候选）
+#!desc = 处理开屏、曝光和圈子横幅，保留同响应中的其他字段。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:897 5:7124,7131,7139 6:4799 102:25,29
+# 不改搜索结果、交易详情、个人页配置和商品推荐。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlecommerce\.splash\.ads(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.idle\.ad\.expose(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlecommerce\.splash\.ads(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.idle\.ad\.expose(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
+response if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.group\.myself\.banner(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data.bannerList | type) == "array" then .data.bannerList = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.circle\.myself\.banner\/1\.0\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data.bannerList | type) == "array" then .data.bannerList = [] else . end) catch $input_doc`)
+
+[MitM]
+hostname = acs.m.goofish.com, g-acs.m.goofish.com

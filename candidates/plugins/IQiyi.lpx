@@ -1,0 +1,14 @@
+#!name = 爱奇艺（候选）
+#!desc = 过滤广告信息和弹窗控制请求。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:4430 6:3399,4389
+# 不改播放地址、会员信息或视频接口，可能影响普通弹窗。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/iface\.iqiyi\.com(?::443)?\/api\/getNewAdInfo\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https:\/\/iface2\.iqiyi\.com(?::443)?\/views_pop\/3\.0\/pop_control\/?(?:[?]|$)/i then reject_dict(200)
+
+[MitM]
+hostname = iface.iqiyi.com, iface2.iqiyi.com

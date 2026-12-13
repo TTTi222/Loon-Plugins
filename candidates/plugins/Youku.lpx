@@ -1,0 +1,14 @@
+#!name = 优酷（候选）
+#!desc = 拦截启动广告和弹层位置查询。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:141 5:7551 6:4059
+# 保留播放进度、脚本配置与视频授权。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/iyes\.youku\.com(?::443)?\/uts\/v[0-9]+\/start\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https:\/\/acs\.youku\.com(?::443)?\/gw\/mtop\.youku\.xspace\.poplayer\.position\.query(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject_dict(200)
+
+[MitM]
+hostname = acs.youku.com, iyes.youku.com

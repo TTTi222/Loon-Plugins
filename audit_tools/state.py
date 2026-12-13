@@ -33,6 +33,7 @@ def build():
         calls = Counter(name for target in chain for name in nodes[target].get("ast", {}).get("calls", {}))
         destinations = {host for target in chain for host in nodes[target].get("ast", {}).get("destinations", [])}
         tests = [name for name, entry in candidates.items() if ident in entry["functional_evidence_ids"]]
+        alternatives = [name for name, entry in candidates.items() if ident in entry.get("original_ids", [])]
         next_step = "复核依赖和授权，再用脱敏样本核对功能"
         if not observed:
             next_step = "核实作者公开入口或取得脱敏导出，继续禁用候选"
@@ -56,6 +57,7 @@ def build():
             "signal_files": dict(sorted(flags.items())), "permissions": "五项关闭，详见 audit/permissions.md",
             "coverage": node.get("sections"), "same_category": [peer for peer in conflict_data["same_app_ids"][item["category"]] if peer != ident],
             "match_groups": dict(conflicts[ident]) if observed else None, "candidates": tests,
+            "partial_alternatives": alternatives,
             "refactor": "部分完成" if tests else "尚未开始",
             "js_syntax": dict(Counter(nodes[target]["node_check"] for target in chain if "node_check" in nodes[target])),
             "original_function_test": "无法验证",

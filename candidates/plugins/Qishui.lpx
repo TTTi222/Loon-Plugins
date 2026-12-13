@@ -1,0 +1,18 @@
+#!name = 汽水音乐（候选）
+#!desc = 过滤媒体广告请求及个人页奖励广告横幅。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 86:18,21,23,31
+# 不动定位、发现页或网络配置。个人页只移除单个键。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/api\.qishui\.com\/luna\/media_ads(?:[\/?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/api\.qishui\.com\/luna\/ads(?:[\/?]|$)/i then reject(200)
+response if ${url} ~= /^https?:\/\/api\.qishui\.com\/luna\/me\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if type == "object" then del(.reward_ad_banner) else . end) catch $input_doc`)
+request if ${url} ~= /^https?:\/\/beta-luna\.douyin\.com\/luna\/media_ads(?:[\/?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/beta-luna\.douyin\.com\/luna\/ads(?:[\/?]|$)/i then reject(200)
+response if ${url} ~= /^https?:\/\/beta-luna\.douyin\.com\/luna\/me\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if type == "object" then del(.reward_ad_banner) else . end) catch $input_doc`)
+
+[MitM]
+hostname = api.qishui.com, beta-luna.douyin.com
