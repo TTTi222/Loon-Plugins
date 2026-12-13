@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "candidates/plugins"
 RULE = re.compile(r"^(request|response) if \$\{url\} ~= /(.+)/([i]?) then (.+)$")
 PATHS = {
+    "VGTime": [("http://app02.vgtime.com:8080/vgtime-app/api/v2/init/ad.json", "jq")],
     "DianpingSearch": [
         ("https://mapi.dianping.com/mapi/searchdirectsuggest.bin?x=1", "reject(404)"),
         ("https://mapi.dianping.com/mapi/hotsuggest.bin", "reject(404)"),
@@ -109,3 +110,12 @@ class Candidates(unittest.TestCase):
         self.assertEqual(self.apply_jq("IDaily", "/honored", data), {"detail": {"banner": 1}})
         for abnormal in [None, [1], "message", {"article": "example"}]:
             self.assertEqual(self.apply_jq("IDaily", "/honored", abnormal), abnormal)
+
+    def test_vgtime_reviewed_js_and_native_equivalence(self):
+        cases = [None, {}, {"data": {}}, *[{"data": {"ad": v, "article": 8}} for v in
+                 (None, False, 0, "", [], {}, {"url": "fixture"}, [5], "ad")]]
+        js = "const f=require('./reviewed/vgtime/filter.cjs');process.stdout.write(JSON.stringify(JSON.parse(require('node:fs').readFileSync(0)).map(f)))"
+        proc = subprocess.run(["node", "-e", js], cwd=ROOT, input=json.dumps(cases).encode(),
+                              capture_output=True, check=True, timeout=5)
+        for case, expected in zip(cases, json.loads(proc.stdout), strict=True):
+            self.assertEqual(self.apply_jq("VGTime", "/ad.json", case), expected)

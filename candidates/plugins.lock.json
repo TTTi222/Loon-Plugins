@@ -39,5 +39,18 @@
     "origin": "independent implementation for this repository",
     "device_review": "pending",
     "dependencies": []
+  },
+  "VGTime": {
+    "sha256": "79d95e67e1522468f2b9bf93ccf743c89c4a47474642ca0b60f6cfbf6c8fbb15",
+    "domains": [
+      "app02.vgtime.com"
+    ],
+    "functional_evidence_ids": [
+      5,
+      6
+    ],
+    "origin": "native equivalent of reviewed MIT-licensed vgtime.js",
+    "device_review": "pending",
+    "dependencies": []
   }
 }

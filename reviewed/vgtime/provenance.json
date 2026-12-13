@@ -1,0 +1,11 @@
+{
+  "commit": "df6366a7024e0b3f0aa3510c5b791eea6f3cba89",
+  "path": "js/vgtime.js",
+  "upstream_sha256": "489f711e41734a6c9a8749d79923c3dc3930c63239fc7e97cb3e25a29c9eafd3",
+  "license_path": "LICENSE.md",
+  "license_sha256": "f833786adb858e82204ed85c604f844ec59d268d65485f8e6aa66ebcb69ebe5d",
+  "repository": "app2smile/rules",
+  "license": "MIT",
+  "adaptation": "Offline pure transformation without logging or Loon APIs. Native JQ is used on device.",
+  "adapted_sha256": "396cd022a84de470f76cce6cce2079e2fe16dbb261b21f73cfc121706d6f6c17"
+}
