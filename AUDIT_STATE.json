@@ -4966,7 +4966,9 @@
       ],
       "match_groups": null,
       "candidates": [],
-      "partial_alternatives": [],
+      "partial_alternatives": [
+        "AdHosts"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
@@ -9381,7 +9383,9 @@
       ],
       "match_groups": null,
       "candidates": [],
-      "partial_alternatives": [],
+      "partial_alternatives": [
+        "Xunlei"
+      ],
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",

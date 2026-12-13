@@ -5,7 +5,7 @@
 # v1.1 · 结构不符保留原值 · 待真机验证
 
 [Rewrite]
-response if ${url} ~= /^https?:\/\/app02\.vgtime\.com:8080\/vgtime-app\/api\/v2\/init\/ad\.json(?:\?|$)/i then response.json.jq(`if type == "object" and (has("error") | not) and (.data | type) == "object" and (.data.ad | . != null and . != false and . != 0 and . != "") then .data.ad = null else . end`)
+response if ${url} ~= /^https?:\/\/app02\.vgtime\.com:8080\/vgtime-app\/api\/v2\/init\/ad\.json(?:\?|$)/i && ${response.status} == 200 then response.json.jq(`if type == "object" and (has("error") | not) and (.data | type) == "object" and (.data.ad | . != null and . != false and . != 0 and . != "") then .data.ad = null else . end`)
 
 [MitM]
 hostname = app02.vgtime.com

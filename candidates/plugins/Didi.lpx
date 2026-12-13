@@ -7,7 +7,7 @@
 # 不处理开屏与活动总开关，保留安全中心、钱包及优惠券。
 
 [Rewrite]
-response if ${url} ~= /^https?:\/\/common\.diditaxi\.com\.cn\/common\/v[0-9]\/usercenter\/me\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data.cards | type) == "array" then .data.cards |= map(select(if type == "object" then .title != "天天领福利" else true end)) else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/common\.diditaxi\.com\.cn\/common\/v[0-9]\/usercenter\/me\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data.cards | type) == "array" then .data.cards |= map(select(if type == "object" then .title != "天天领福利" else true end)) else . end) catch $input_doc`)
 
 [MitM]
 hostname = common.diditaxi.com.cn

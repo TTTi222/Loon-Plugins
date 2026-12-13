@@ -20,7 +20,7 @@
     "version": "1.1"
   },
   "IDaily": {
-    "sha256": "1464a9b475385102cb96ba8ad1d0cbe451b233262bb35898f3f983fb029149c0",
+    "sha256": "a4963bf6e0dce68f96877d491295a92c7789408fcd0403adbfde4fd90bb98809",
     "domains": [
       "app-cdn.2q10.com",
       "icity-pres.2q10.com",
@@ -41,7 +41,7 @@
     "evidence": "15:19-24"
   },
   "ChinaBroadnet": {
-    "sha256": "ed5f9aa9e050a9b7bc52ad8ab6fbbbf67474bb966d0ca32955271589b762dc7d",
+    "sha256": "ca617d9be86312f29c4887ff45d6311f7fcdcd86e777888026550e3330a7d185",
     "domains": [
       "app.10099.com.cn"
     ],
@@ -63,7 +63,7 @@
     "evidence": "5 6 118:20-22"
   },
   "VGTime": {
-    "sha256": "692e56d54665c10aca367fdd8beb030ee85efd8fe65532b8440db5d04759e610",
+    "sha256": "ce2a8ab0c208e1c183b185e86cf80ac543f41c34ce0bcc21abd6efd293b76d11",
     "domains": [
       "app02.vgtime.com"
     ],
@@ -144,7 +144,8 @@
       5,
       6,
       7,
-      8
+      8,
+      26
     ],
     "origin": "independent native implementation",
     "evidence": "5:507,1719,3198,3203,3638,3728 6:729,849,1254,1988,2013,2021,2116,2125 7:51,132,133,165,166,257",
@@ -242,7 +243,7 @@
     "evidence": "3:897 5:7124,7131,7139 6:4799 102:25,29",
     "device_review": "pending",
     "dependencies": [],
-    "sha256": "2dc3d6b5465d410bdff2216372ef56c2f2f4760de03c3e48acfbd72488ba4466",
+    "sha256": "f645560b2999f617913dd794457350c12ffe8d9a61cd38608f1a276200940dad",
     "version": "1.1"
   },
   "RedNote": {
@@ -265,7 +266,7 @@
     "evidence": "5:8555,8560 6:5033,5217 105:31,32,40",
     "device_review": "pending",
     "dependencies": [],
-    "sha256": "bfb075810c3ec9ce418b66c232fa20e342be43b62c72d32ad91cda8aaa5d07d0",
+    "sha256": "cdadad1f52439e2194386a6115675b62e711c7728d9cf9f9f8745448ea891b26",
     "version": "1.1"
   },
   "MiniAds": {
@@ -309,7 +310,7 @@
     "evidence": "3:496 5:5902 7:422 80:62,63,66,67",
     "device_review": "pending",
     "dependencies": [],
-    "sha256": "1f2b04a8295b6dc9912bd187a3ac8ce4cd239d15cb89a1d75c3ec4731dbc63f2",
+    "sha256": "e7592287f1207c713b17cf0081835ba219d5a78547892b0f434d4427c2967bed",
     "version": "1.1"
   },
   "Bili": {
@@ -331,7 +332,7 @@
     "evidence": "5:4639,4656-4658",
     "device_review": "pending",
     "dependencies": [],
-    "sha256": "7060cade1ef747a88d06b32a1d9a1ef913964563002418332958088ba001d7b7",
+    "sha256": "ac09b7efbde3d9fcfa08a7c04c2db56a53d734f3fc3163090e7e9b6621e9a50d",
     "version": "1.1"
   },
   "TxvideoAD": {
@@ -443,7 +444,7 @@
     "evidence": "86:18,21,23,31",
     "device_review": "pending",
     "dependencies": [],
-    "sha256": "643642e1d0a9cf21d5dc65950bad3bbf0be8784146736870dd196ac76298dc81",
+    "sha256": "53f466d504bff9b6f3b0e72180fb929759a717c5a63ee26b7f80a101152467ef",
     "version": "1.1"
   },
   "CloudMusic": {
@@ -534,7 +535,7 @@
     "evidence": "3:61 5:7936 39:14,36",
     "device_review": "pending",
     "dependencies": [],
-    "sha256": "7788cdd7452fbc123b43bf0596a3d3531765b965f33116ed321d20007aab3bac",
+    "sha256": "957ed4ba9e76d8b6eb22acbedcc2f8464cad9ecf6e7b98f5d6c56bf932a6e44f",
     "version": "1.1"
   },
   "HelloLite": {
@@ -819,7 +820,8 @@
     ],
     "original_ids": [
       106,
-      107
+      107,
+      108
     ],
     "origin": "independent native implementation",
     "evidence": "5:7407,7408",
@@ -901,7 +903,7 @@
     "evidence": "6:5052",
     "device_review": "pending",
     "dependencies": [],
-    "sha256": "fdbe45d37c2f9421b10bb33d469d42e62d5c3701a77ff0341e1048e4d8185459",
+    "sha256": "eaa90cfac7ff39380b9eeac1fa269ce4f249d58cf5e5e3451e9c962ca657d112",
     "version": "1.1"
   }
 }

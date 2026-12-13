@@ -9,10 +9,10 @@
 [Rewrite]
 request if ${url} ~= /^https?:\/\/api\.qishui\.com\/luna\/media_ads(?:[\/?]|$)/i then reject(200)
 request if ${url} ~= /^https?:\/\/api\.qishui\.com\/luna\/ads(?:[\/?]|$)/i then reject(200)
-response if ${url} ~= /^https?:\/\/api\.qishui\.com\/luna\/me\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if type == "object" then del(.reward_ad_banner) else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/api\.qishui\.com\/luna\/me\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if type == "object" then del(.reward_ad_banner) else . end) catch $input_doc`)
 request if ${url} ~= /^https?:\/\/beta-luna\.douyin\.com\/luna\/media_ads(?:[\/?]|$)/i then reject(200)
 request if ${url} ~= /^https?:\/\/beta-luna\.douyin\.com\/luna\/ads(?:[\/?]|$)/i then reject(200)
-response if ${url} ~= /^https?:\/\/beta-luna\.douyin\.com\/luna\/me\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if type == "object" then del(.reward_ad_banner) else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/beta-luna\.douyin\.com\/luna\/me\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if type == "object" then del(.reward_ad_banner) else . end) catch $input_doc`)
 
 [MitM]
 hostname = api.qishui.com, beta-luna.douyin.com

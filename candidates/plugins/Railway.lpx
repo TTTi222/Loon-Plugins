@@ -7,7 +7,7 @@
 # 改用响应过滤，广告请求仍会发出。未验证不同广告位对空数组的容忍度，不解密购票主机。
 
 [Rewrite]
-response if ${url} ~= /^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if .code == "00" and (.materialsList | type) == "array" then .materialsList = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/ad\.12306\.cn\/ad\/ser\/getAdList\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if .code == "00" and (.materialsList | type) == "array" then .materialsList = [] else . end) catch $input_doc`)
 
 [MitM]
 hostname = ad.12306.cn

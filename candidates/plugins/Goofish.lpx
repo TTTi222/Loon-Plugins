@@ -11,8 +11,8 @@ request if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idleco
 request if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.idle\.ad\.expose(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
 request if ${url} ~= /^https?:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlecommerce\.splash\.ads(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
 request if ${url} ~= /^https?:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.idle\.ad\.expose(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then reject(200)
-response if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.group\.myself\.banner(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data.bannerList | type) == "array" then .data.bannerList = [] else . end) catch $input_doc`)
-response if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.circle\.myself\.banner\/1\.0\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data.bannerList | type) == "array" then .data.bannerList = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.group\.myself\.banner(?:\/[0-9]+[\.][0-9]+)?\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data.bannerList | type) == "array" then .data.bannerList = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.circle\.myself\.banner\/1\.0\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data.bannerList | type) == "array" then .data.bannerList = [] else . end) catch $input_doc`)
 
 [MitM]
 hostname = acs.m.goofish.com, g-acs.m.goofish.com

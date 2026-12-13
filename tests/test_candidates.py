@@ -10,7 +10,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "candidates/plugins"
-RULE = re.compile(r"^(request|response) if \$\{url\} ~= /(.+)/([i]?) then (.+)$")
+RULE = re.compile(r"^(request|response) if \$\{url\} ~= /(.+)/([i]?)(?: && \$\{response.status\} == 200)? then (.+)$")
 PATHS = {
     "VGTime": [("http://app02.vgtime.com:8080/vgtime-app/api/v2/init/ad.json", "jq")],
     **json.loads((ROOT / "tests/routes.json").read_text("utf8")),
@@ -38,6 +38,8 @@ def rules(name):
             if not match:
                 raise ValueError("Malformed candidate rule")
             phase, pattern, flags, action = match.groups()
+            if (" && ${response.status} == 200 then " in line) != (phase == "response"):
+                raise ValueError("Only successful responses may be filtered")
             yield phase, re.compile(pattern, re.I if flags else 0), action
 
 

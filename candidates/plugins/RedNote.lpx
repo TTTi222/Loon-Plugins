@@ -7,10 +7,10 @@
 # 保留直播、商品、笔记、青少年状态和下载限制。只处理 edith 与 rec。
 
 [Rewrite]
-response if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v[0-9]+\/system_service\/splash_config\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data.ads_groups | type) == "array" then .data.ads_groups = [] else . end) catch $input_doc`)
-response if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v6\/homefeed\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data | type) == "array" then .data |= map(select(if type == "object" then (.ads_info | type) != "object" else true end)) else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v[0-9]+\/system_service\/splash_config\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data.ads_groups | type) == "array" then .data.ads_groups = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v6\/homefeed\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data | type) == "array" then .data |= map(select(if type == "object" then (.ads_info | type) != "object" else true end)) else . end) catch $input_doc`)
 request if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v[0-9]+\/(?:tag\/)?ads\/?(?:[?]|$)/i then reject(200)
-response if ${url} ~= /^https?:\/\/rec\.xiaohongshu\.com\/api\/sns\/v6\/homefeed\/?(?:[?]|$)/i then response.json.jq(`. as $input_doc | try (if (.data | type) == "array" then .data |= map(select(if type == "object" then (.ads_info | type) != "object" else true end)) else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/rec\.xiaohongshu\.com\/api\/sns\/v6\/homefeed\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data | type) == "array" then .data |= map(select(if type == "object" then (.ads_info | type) != "object" else true end)) else . end) catch $input_doc`)
 request if ${url} ~= /^https?:\/\/rec\.xiaohongshu\.com\/api\/sns\/v[0-9]+\/(?:tag\/)?ads\/?(?:[?]|$)/i then reject(200)
 
 [MitM]
