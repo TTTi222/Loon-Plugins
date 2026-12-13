@@ -1,6 +1,6 @@
 # 交接与恢复
 
-最新进展（2026-12-14）：dbc2f17 已推送至 [草稿 PR #1](https://github.com/TTTi222/Loon-Plugins/pull/1)，未合并。首次云端复查有 7 个响应与冻结快照不同，详见 AUDIT_PROGRESS.md。后续运行在比较步骤输出 Drift 行，定位方法见 docs/DEPLOYMENT.md。继续时先查分支最新检查，保留初次失败和后续证据。以下为各阶段的历史记录。
+最新进展（2026-12-14）见 [草稿 PR #1](https://github.com/TTTi222/Loon-Plugins/pull/1)，未合并。812fbb1 复跑定位到 #11 展示页和 AdRules。新规则已在本机隔离区单独对比，完整摘要与增减数见 audit/dns-routing.md。候选链接已验证，设备测试未开始。继续时先查分支最新检查，对照 AUDIT_PROGRESS.md 和 docs/DEPLOYMENT.md 处理 Drift 行，切勿直接覆盖冻结图。以下为各阶段的历史记录。
 
 工作目录为仓库根目录。原工作树 security-audit-v1 自 ca4d932 分出，30811c1 增加三个原生候选，9574717 增加游戏时光和已复核的 MIT 适配。最新提交以 git log -1 --format="%H %s" 为准。中断时旧同步工作流、转换器修改和 audit/、audit_tools/ 均尚未提交，索引为空。先核对 git status --short --untracked-files=all。
 
