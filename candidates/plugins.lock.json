@@ -1,0 +1,43 @@
+{
+  "DianpingSearch": {
+    "sha256": "b858e22467138c569f890d860bc0d253f8a47c929fadfc16970d8af574b5b9af",
+    "domains": [
+      "mapi.dianping.com"
+    ],
+    "functional_evidence_ids": [
+      57
+    ],
+    "origin": "independent implementation for this repository",
+    "device_review": "pending",
+    "dependencies": []
+  },
+  "IDaily": {
+    "sha256": "9eabfd118c8e80b1731843eb0f0b7893b72ecb52dac05781e54a0b2851acd371",
+    "domains": [
+      "app-cdn.2q10.com",
+      "icity-pres.2q10.com",
+      "idaily-cdn.idailycdn.com",
+      "idays-cdn.2q10.com"
+    ],
+    "functional_evidence_ids": [
+      15
+    ],
+    "origin": "independent implementation for this repository",
+    "device_review": "pending",
+    "dependencies": []
+  },
+  "ChinaBroadnet": {
+    "sha256": "b0ef2ebe1d41cd559e5baad78369222415573605bb2bf34ee61c82a494a94b43",
+    "domains": [
+      "app.10099.com.cn"
+    ],
+    "functional_evidence_ids": [
+      5,
+      6,
+      118
+    ],
+    "origin": "independent implementation for this repository",
+    "device_review": "pending",
+    "dependencies": []
+  }
+}

@@ -1,0 +1,9 @@
+#!name = 大众点评搜索页（审计候选）
+#!desc = 隐藏搜索发现与热点。仅匹配两个 HTTPS 接口的完整路径。
+#!loon_version = 3.5.1(978)
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/mapi\.dianping\.com\/mapi\/(?:hotsuggest|searchdirectsuggest)\.bin(?:\?|$)/i then reject(404)
+
+[MitM]
+hostname = mapi.dianping.com
