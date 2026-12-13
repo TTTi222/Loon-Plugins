@@ -1,12 +1,12 @@
 # 测试记录
 
-2026-12-13T15:57:13+00:00
+2026-12-13T16:01:39+00:00
 
 Python 3.11.9，Windows，Node v24.22.3，jq-1.8.1。
 
 运行命令为 `python -m audit_tools.verify --record`。可用 `python -m unittest discover -s tests -v` 逐项重放。
 
-共运行 18 项，失败 0 项，错误 0 项，跳过 0 项。
+共运行 19 项，失败 0 项，错误 0 项，跳过 0 项。
 
 - test_audit.Evidence.test_inventory_and_handoff 通过
 - test_audit.Evidence.test_protected_assets 通过
@@ -17,6 +17,7 @@ Python 3.11.9，Windows，Node v24.22.3，jq-1.8.1。
 - test_audit.Isolation.test_cache_and_network_failure 通过
 - test_audit.Isolation.test_conflict_and_dependencies 通过
 - test_audit.Isolation.test_drift_and_rollback 通过
+- test_audit.Isolation.test_drift_diagnostics 通过
 - test_audit.Isolation.test_sensitive_content 通过
 - test_audit.Isolation.test_sources_and_redirects 通过
 - test_audit.Isolation.test_static_parser_handles_errors 通过

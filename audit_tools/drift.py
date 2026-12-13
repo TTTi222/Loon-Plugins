@@ -1,9 +1,11 @@
 """Report upstream changes without writing to the checked-in snapshot."""
-import json
+import hashlib
 import os
-from collections import Counter
+import re
+from collections import Counter, defaultdict
 
 from audit_tools.fetch import AUDIT, CACHE, save
+from audit_tools.report import closure, read
 
 
 def compare(old, new):
@@ -28,20 +30,47 @@ def compare(old, new):
     return diffs
 
 
+def diagnostics(changes, old, new, sources):
+    """Only emit numeric IDs, fingerprints and bounded parser labels to CI."""
+    owners = defaultdict(set)
+    for graph in (old, new):
+        nodes = graph["nodes"]
+        roots = [(s["id"], s["source_url"]) for s in sources]
+        roots.extend((int(i), u) for i, u in graph.get("alternatives", {}).items())
+        for ident, root in roots:
+            if root in nodes:
+                for url in closure(root, nodes):
+                    owners[url].add(int(ident))
+
+    def label(node):
+        value = node.get("format") or node.get("status") or "absent"
+        return value if re.fullmatch(r"[a-z-]{1,32}", value) else "unknown"
+
+    def fingerprint(value):
+        return value[:16] if re.fullmatch(r"[0-9a-f]{64}", value or "") else "-"
+
+    for item in changes:
+        url = item["url"]
+        key = hashlib.sha256(url.encode()).hexdigest()[:16]
+        ids = ",".join(map(str, sorted(owners[url]))) or "supplemental"
+        prev = label(old["nodes"].get(url, {}))
+        curr = label(new["nodes"].get(url, {}))
+        yield (f"Drift {item['kind']} ref={key} ids={ids} type={prev}->{curr} "
+               f"sha={fingerprint(item['before'])}->{fingerprint(item['after'])}")
+
+
 if __name__ == "__main__":
-    baseline = json.loads((AUDIT / "dependencies.json").read_text("utf8"))["nodes"]
-    fresh = json.loads((CACHE / "graph.json").read_text("utf8"))["nodes"]
+    old = read(AUDIT / "dependencies.json")
+    new = read(CACHE / "graph.json")
+    baseline, fresh = old["nodes"], new["nodes"]
     changes = compare(baseline, fresh)
     save(CACHE / "drift.json", changes)
     result = "Upstream review: " + str(dict(Counter(item["kind"] for item in changes))) + "\n"
-    print(result)
-    # URLs can be untrusted. Only emit counts and URL fingerprints in CI logs.
+    result += "".join(line + "\n" for line in diagnostics(changes, old, new, read(AUDIT / "sources.json")))
+    print(result, end="")
     if os.environ.get("GITHUB_STEP_SUMMARY"):
-        import hashlib
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf8") as stream:
-            stream.write(result)
-            for item in changes:
-                stream.write("- " + item["kind"] + " " + hashlib.sha256(item["url"].encode()).hexdigest()[:16] + "\n")
+            stream.write("~~~text\n" + result + "~~~\n")
     if changes or any(node.get("format") == "javascript" and node.get("ast_status") != "parsed"
                       for node in fresh.values()):
         raise SystemExit(1)

@@ -8,7 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from audit_tools import collect, fetch, guard
-from audit_tools.drift import compare
+from audit_tools.drift import compare, diagnostics
 from audit_tools.inspect_source import classify, inspect
 from audit_tools.report import AUDIT, ROOT, closure, conflicts, read, snapshot
 from audit_tools.state import build
@@ -141,6 +141,17 @@ class Isolation(unittest.TestCase):
         self.assertEqual(compare(first, first), [])
         old = subprocess.check_output(["git", "show", "30811c1:candidates/plugins/DianpingSearch.lpx"], cwd=ROOT)
         self.assertEqual(fetch.digest(old), read(ROOT / "candidates/plugins.lock.json")["DianpingSearch"]["sha256"])
+
+    def test_drift_diagnostics(self):
+        secret = URL + "?private=hidden\n::warning::"
+        old = {"nodes": {URL: {"edges": [{"target": secret, "kind": "script-path"}]},
+                         secret: {"format": "javascript", "sha256": "a" * 64}}}
+        new = {"nodes": {URL: {}, secret: {"format": "html\n::error::", "sha256": "b" * 64}},
+               "alternatives": {"52": secret}}
+        changes = compare(old["nodes"], new["nodes"])
+        lines = list(diagnostics(changes, old, new, [{"id": 7, "source_url": URL}]))
+        self.assertIn("ids=7,52 type=javascript->unknown sha=aaaaaaaaaaaaaaaa->bbbbbbbbbbbbbbbb", lines[-1])
+        self.assertNotRegex("".join(lines), r"hidden|::|https|\n")
 
     def test_conflict_and_dependencies(self):
         data = b'[Script]\nrequest if x then script("a.js")\n[Rewrite]\nrequest if x then response.json.jq_file("b.jq")\n[MitM]\nhostname = *.example.org'

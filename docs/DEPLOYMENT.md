@@ -14,6 +14,16 @@
 4. 逐文件复核新的数据流和权限。audit/reviews.json 的摘要绑定入口与实际依赖，变更会使旧结论失效。对已复核的项目调用 audit_tools.report.snapshot(closure(url, nodes), nodes) 取得新摘要，人工更新对应 finding 和 risk。禁止批量签认。完整检查缓存图、许可证和输入后才能运行 `python -m audit_tools.report --write-reviewed-snapshot`，再运行 `python -m audit_tools.state` 与 `python -m audit_tools.verify --record`。检查差异和工作树，暂存明确路径后运行 `python -m audit_tools.guard`。
 5. 提交开发分支、只读 CI、人工审核、设备验收，全部通过后另由维护者发布。旧转换器只做离线核对，ZenmoFeiShi/Qx 公开再分发许可待确认。开发分支不会关闭 main 已存在的定时工作流，维护者需单独审查旧发布变量和运行记录。
 
+### 读取云端差异
+
+在 Actions 的比较步骤查找 `Drift`。ref 为审计图中 URL 的 UTF-8 SHA-256 前 16 位，ids 汇总变化前后可达该节点的清单编号，包含单独检查的替代入口。supplemental 表示未关联清单入口。type 是内容分类或请求状态，sha 显示内容摘要前 16 位。查找时在仓库根目录运行以下命令，只列出冻结图中的指纹与类型。
+
+```sh
+python -c "from audit_tools.report import AUDIT,read,digest; print(*[(digest(u.encode())[:16],n.get('format',n['status'])) for u,n in read(AUDIT/'dependencies.json')['nodes'].items()],sep=chr(10))"
+```
+
+本地隔离区有新图时可用同一方法核对 graph.json。前缀只用于定位，更新必须比对完整哈希和原文。HTML 展示页也可能变化，不能由此认定脚本发生变更。未核实前保持阻断。
+
 ## 回滚
 
 设备端关闭新候选、切回备份并重连，检查 DNS、直连、代理、推送和登录。仓库端从已验证 SHA 读取同一版本的插件、锁和授权记录，创建独立修复提交并重跑测试。例为 `git show 9574717:candidates/plugins/IDaily.lpx`。禁止强制推送、覆盖正式路径或把已过期的评审结果套到新字节。
