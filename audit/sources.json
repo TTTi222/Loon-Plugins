@@ -1,0 +1,954 @@
+[
+  {
+    "id": 1,
+    "category": "基础去广告",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 2,
+    "category": "基础去广告",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/StartUpAds.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 3,
+    "category": "基础去广告",
+    "source_code": "S",
+    "source_url": "https://ddgksf2013.top/rewrite/StartUpAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 4,
+    "category": "基础去广告",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/BlockAds.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 5,
+    "category": "基础去广告",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/blockAds.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 6,
+    "category": "基础去广告",
+    "source_code": "Y",
+    "source_url": "https://yfamilys.com/plugin/adultraplus.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 7,
+    "category": "基础去广告",
+    "source_code": "U",
+    "source_url": "https://rucu6.pages.dev/Plugins/myblockads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 8,
+    "category": "基础去广告",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/CMS_Adblock.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 9,
+    "category": "网页",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/WebPage.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 10,
+    "category": "转换工具",
+    "source_code": "U",
+    "source_url": "https://ddgksf2013.top/module/ScriptHub.Loon.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 11,
+    "category": "Cookie任务",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/cookies.plugin",
+    "enabled": false,
+    "pinned": false
+  },
+  {
+    "id": 12,
+    "category": "Cookie任务",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/CookieTask.lpx",
+    "enabled": false,
+    "pinned": false
+  },
+  {
+    "id": 13,
+    "category": "DNS",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 14,
+    "category": "转换/合集待确认",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/dcpengx/Loon/main/plugin/ddgksf2Loon/ddgksf2Loon.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 15,
+    "category": "日历",
+    "source_code": "S",
+    "source_url": "https://ddgksf2013.top/rewrite/iDailyAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 16,
+    "category": "GitHub",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/GitHub.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 17,
+    "category": "工具",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/LoonGallery.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 18,
+    "category": "音乐工具",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Listenify.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 19,
+    "category": "重定向",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Redirect.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 20,
+    "category": "转换工具",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 21,
+    "category": "转换工具",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Script-Hub.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 22,
+    "category": "转换工具",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.loon.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 23,
+    "category": "DNS/绕过",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/SkipProxy.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 24,
+    "category": "Spotify",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Spotify_CN.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 25,
+    "category": "DNS",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx",
+    "enabled": true,
+    "pinned": true
+  },
+  {
+    "id": 26,
+    "category": "基础去广告",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx",
+    "enabled": true,
+    "pinned": true
+  },
+  {
+    "id": 27,
+    "category": "Spotify",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Spotify.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 28,
+    "category": "Spotify",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Spotify_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 29,
+    "category": "Spotify",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 30,
+    "category": "Spotify",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Spotify_lyrics_translation.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 31,
+    "category": "Spotify",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/app2smile/rules/master/plugin/spotify.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 32,
+    "category": "Spotify",
+    "source_code": "Y",
+    "source_url": "https://yfamilys.com/plugin/SpotifyPremium.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 33,
+    "category": "重定向",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/ios151/Rewrite/main/YuRedirect.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 34,
+    "category": "搜索",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 35,
+    "category": "123云盘",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/123Pan.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 36,
+    "category": "123云盘",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/123NetWorkDisk_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 37,
+    "category": "12306",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Railway12306.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 38,
+    "category": "12306",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 39,
+    "category": "12306",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/12306.js",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 40,
+    "category": "阿里云盘",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Alipan.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 41,
+    "category": "阿里云盘",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 42,
+    "category": "爱奇艺",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/IQIYI.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 43,
+    "category": "爱奇艺",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 44,
+    "category": "百度网盘",
+    "source_code": "Y",
+    "source_url": "https://yfamilys.com/plugin/BaiduCloud.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 45,
+    "category": "百度贴吧",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/BaiduTieba.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 46,
+    "category": "百度贴吧",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 47,
+    "category": "百度网盘",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/BaiduNetDisk.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 48,
+    "category": "百度网盘",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 49,
+    "category": "百度网盘",
+    "source_code": "S",
+    "source_url": "https://ddgksf2013.top/scripts/bdpan.unlock.js",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 50,
+    "category": "百度网盘",
+    "source_code": "S",
+    "source_url": "https://ddgksf2013.top/scripts/bdpan.ads.js",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 51,
+    "category": "哔哩哔哩",
+    "source_code": "U",
+    "source_url": "https://github.com/BiliUniverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 52,
+    "category": "哔哩哔哩",
+    "source_code": "U",
+    "source_url": "https://github.com/BiliUniverse/Enhanced/releases/latest/download/BiliBili.Enhanced.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 53,
+    "category": "哔哩哔哩",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/loon/plugin/bilibili.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 54,
+    "category": "哔哩哔哩",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Bilibili.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 55,
+    "category": "哔哩哔哩",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 56,
+    "category": "车来了",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/CheLaiLeAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 57,
+    "category": "大众点评",
+    "source_code": "O",
+    "source_url": "https://raw.githubusercontent.com/TTTi222/Loon-Plugins/main/plugins/Dianping_Search.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 58,
+    "category": "得物",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Dewu_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 59,
+    "category": "滴滴",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/DiDi.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 60,
+    "category": "滴滴",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 61,
+    "category": "飞猪",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 62,
+    "category": "高德",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Amap.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 63,
+    "category": "高德",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 64,
+    "category": "高德",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/AmapAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 65,
+    "category": "哈啰",
+    "source_code": "O",
+    "source_url": "https://raw.githubusercontent.com/TTTi222/Loon-Plugins/main/plugins/helloobike.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 66,
+    "category": "虎扑",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/HUPU.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 67,
+    "category": "虎扑",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/HUPU_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 68,
+    "category": "汉庭",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/HantingHotels_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 69,
+    "category": "驾考宝典",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/JiaKaoBaoDian_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 70,
+    "category": "京东",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/JingDong.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 71,
+    "category": "京东",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 72,
+    "category": "夸克",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 73,
+    "category": "酷狗",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/KuGou_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 74,
+    "category": "酷狗",
+    "source_code": "G",
+    "source_url": "https://raw.githubusercontent.com/chmg2025/script/main/kugouvip.lpx",
+    "enabled": false,
+    "pinned": false
+  },
+  {
+    "id": 75,
+    "category": "酷狗",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/Yu9191/Rewrite/refs/heads/main/KuGou.sgmodule",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 76,
+    "category": "电视助手",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/TV_Assistant_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 77,
+    "category": "芒果TV",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/mgtv_vip.snippet",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 78,
+    "category": "芒果TV",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/MangoTV.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 79,
+    "category": "芒果TV",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/MangoTV_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 80,
+    "category": "美团",
+    "source_code": "O",
+    "source_url": "https://raw.githubusercontent.com/TTTi222/Loon-Plugins/main/plugins/MT.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 81,
+    "category": "拼多多",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/PinDuoDuo.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 82,
+    "category": "拼多多",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 83,
+    "category": "前程无忧",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/51Job_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 84,
+    "category": "汽水音乐",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/SodaMusic.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 85,
+    "category": "汽水音乐",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 86,
+    "category": "汽水音乐",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/QiShuiMusicAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 87,
+    "category": "淘宝",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/TaoBao.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 88,
+    "category": "淘宝",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 89,
+    "category": "腾讯视频",
+    "source_code": "O",
+    "source_url": "https://raw.githubusercontent.com/TTTi222/Loon-Plugins/main/plugins/TxvideoAD.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 90,
+    "category": "腾讯视频",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/TencentVideo.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 91,
+    "category": "腾讯视频",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 92,
+    "category": "网易云音乐",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/NeteaseMusic.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 93,
+    "category": "网易云音乐",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 94,
+    "category": "网易云音乐",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/NeteaseAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 95,
+    "category": "微信小程序",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/Applet.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 96,
+    "category": "微博",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/WeiBo.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 97,
+    "category": "微博",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 98,
+    "category": "微博",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/WeiboAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 99,
+    "category": "向日葵",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/OraySunlogin_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 100,
+    "category": "闲鱼",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Goofish.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 101,
+    "category": "闲鱼",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 102,
+    "category": "闲鱼",
+    "source_code": "S",
+    "source_url": "https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/GoofishAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 103,
+    "category": "小红书",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/RedNote.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 104,
+    "category": "小红书",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 105,
+    "category": "小红书",
+    "source_code": "S",
+    "source_url": "https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 106,
+    "category": "迅雷",
+    "source_code": "Y",
+    "source_url": "https://yfamilys.com/plugin/thunder.plugin",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 107,
+    "category": "迅雷",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/ThunderCloudDisk.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 108,
+    "category": "迅雷",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/XunLei_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 109,
+    "category": "银行",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/Bank.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 110,
+    "category": "优酷",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/YoukuVideo.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 111,
+    "category": "优酷",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 112,
+    "category": "YouTube",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 113,
+    "category": "YouTube",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/YouTubeSubtitlesTranslation.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 114,
+    "category": "知乎",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/ZhiHu.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 115,
+    "category": "知乎",
+    "source_code": "K",
+    "source_url": "https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 116,
+    "category": "知乎",
+    "source_code": "S",
+    "source_url": "https://ddgksf2013.top/scripts/zhihu.ads.js",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 117,
+    "category": "中国联通",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/ChinaUnicom.lpx",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 118,
+    "category": "中国广电",
+    "source_code": "S",
+    "source_url": "https://ddgksf2013.top/rewrite/ChinaBroadAds.conf",
+    "enabled": true,
+    "pinned": false
+  },
+  {
+    "id": 119,
+    "category": "中国移动",
+    "source_code": "L",
+    "source_url": "https://loon.103516.xyz/Plugin/ChinaMobile.lpx",
+    "enabled": true,
+    "pinned": false
+  }
+]

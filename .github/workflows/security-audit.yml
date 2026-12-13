@@ -1,0 +1,31 @@
+name: Review Loon audit
+on:
+  push:
+    branches: [security-audit-v1]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-audit-v1
+  cancel-in-progress: false
+
+jobs:
+  review:
+    if: github.ref == 'refs/heads/security-audit-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check protected plugin paths against the starting revision
+        run: git diff --exit-code ca4d932d7e9e27f91b66422824d5e8ec42849103 HEAD -- plugins scripts
+      - name: Offline tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Compare public sources and transitive dependencies
+        run: |
+          python3 -m audit_tools.collect --network --fresh
+          python3 -m audit_tools.drift
