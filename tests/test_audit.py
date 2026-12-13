@@ -1,3 +1,4 @@
+import json
 import sys
 import re
 import subprocess
@@ -6,6 +7,7 @@ import unittest
 from collections import Counter
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import quote
 
 from audit_tools import collect, fetch, guard
 from audit_tools.drift import compare, diagnostics
@@ -87,10 +89,16 @@ class Evidence(unittest.TestCase):
         self.assertEqual(lines[14], "[Plugin]")
         self.assertEqual(lines[-2:], ["[MitM]", "skip-server-cert-verify = false"])
         expected = read(ROOT / "candidates/plugins.lock.json")
+        snippet = [line for line in (ROOT / "configs/plugins.lcf").read_text("utf8").splitlines()
+                   if line and not line.startswith("#")]
+        self.assertEqual(snippet, lines[14:-2])
+        catalog = (ROOT / "candidates/README.md").read_text("utf8")
         self.assertCountEqual([Path(line.partition(",")[0]).stem for line in lines[15:-2]], expected)
         for line in lines[15:-2]:
             self.assertRegex(line, r"^https://raw\.githubusercontent\.com/TTTi222/Loon-Plugins/[a-f0-9]{40}/candidates/plugins/\w+\.lpx,policy=🚀,pin=true,enabled=false$")
             url = line.partition(",")[0]
+            self.assertIn("[下载](" + url + ")", catalog)
+            self.assertIn("[导入](https://www.nsloon.com/openloon/import?plugin=" + quote(url, safe="") + ")", catalog)
             revision, path = url.split("/Loon-Plugins/")[1].split("/", 1)
             data = subprocess.check_output(["git", "show", revision + ":" + path], cwd=ROOT)
             self.assertEqual(fetch.digest(data), expected[Path(path).stem]["sha256"])
@@ -139,8 +147,13 @@ class Isolation(unittest.TestCase):
         self.assertEqual(compare(first, {URL: dict(sha256="new")})[0]["kind"], "bytes-changed")
         self.assertEqual(first[URL]["sha256"], "old")
         self.assertEqual(compare(first, first), [])
+        previous = json.loads(subprocess.check_output(["git", "show", "9574717:candidates/plugins.lock.json"], cwd=ROOT))
+        for name, entry in previous.items():
+            data = subprocess.check_output(["git", "show", "9574717:candidates/plugins/" + name + ".lpx"], cwd=ROOT)
+            self.assertEqual(fetch.digest(data), entry["sha256"])
         old = subprocess.check_output(["git", "show", "30811c1:candidates/plugins/DianpingSearch.lpx"], cwd=ROOT)
-        self.assertEqual(fetch.digest(old), read(ROOT / "candidates/plugins.lock.json")["DianpingSearch"]["sha256"])
+        self.assertEqual(fetch.digest(old), previous["DianpingSearch"]["sha256"])
+        self.assertNotEqual(fetch.digest(old), read(ROOT / "candidates/plugins.lock.json")["DianpingSearch"]["sha256"])
 
     def test_drift_diagnostics(self):
         secret = URL + "?private=hidden\n::warning::"

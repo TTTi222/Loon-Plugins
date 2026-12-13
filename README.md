@@ -1,8 +1,10 @@
 # Loon-Plugins
 
-Loon 插件兼容性适配、来源审计与候选测试项目。当前分支为人工审核版本。
+**[打开个人插件中心，选择 41 个独立安装地址](candidates/README.md)** · [批量导入片段](configs/plugins.lcf) · [原编号替换表](candidates/REPLACEMENTS.md) · [一次性补充清单](candidates/DEVICE.md)
 
-从 [审计进度](AUDIT_PROGRESS.md)、[逐项报告](audit/security-report.md) 和 [安装与回滚](docs/DEPLOYMENT.md) 查看本次结果。[候选配置](configs/audit.lcf) 需要在设备本地补齐参数，四个候选均默认关闭。
+候选 v1.1 采用原生规则和内联 JQ，无外部脚本。三项纯域名拦截无需解密。请在副本中按需测试，先停用同接口旧规则。批量片段默认全关。[配置模板](configs/audit.lcf) 需在设备本地补齐参数。原正式插件保持不变。
+
+[项目进度](AUDIT_PROGRESS.md) · [原插件审计](audit/security-report.md) · [安装与回滚](docs/DEPLOYMENT.md)
 
 |审查内容|文件|
 |---|---|

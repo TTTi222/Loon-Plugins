@@ -4,7 +4,7 @@
 
 先在设备本地备份现用配置及插件版本。将 configs/audit.lcf 作为差异模板，保留原节点、订阅、证书、直连例外和策略顺序。LOCAL_NODE 未定义，必须替换为本机有效节点。模板按交接基线给出系统 DNS 和 🚀 兜底，GEOIP,CN 只是测试用国内直连近似。检查原有局域网、APNs 和国内域名规则后才可切换副本。
 
-四项候选固定在 9574717，原生 Rewrite v2 需 Loon 3.5.1 Build 978 起。按 candidates/plugins.lock.json 验证本地 LF 文本摘要。远程提交可访问时才使用模板内的固定链接，其他情况用本机文件导入或把 Rewrite 与 MitM 内容逐条合入副本。每次仅开启一项，关闭副本中相同接口的旧规则，按 audit/loon-device-checklist.md 验证。出现异常即停用该项并恢复原副本。保留整套原配置，尤其是未迁移的动态条目。[Loon 复写文档](https://nsloon.app/docs/Rewrite/rewrite_v2/)
+41 项候选固定在 08b1999，原生 Rewrite v2 需 Loon 3.5.1 Build 978 起。按 candidates/plugins.lock.json 验证本地 LF 文本摘要。从 [个人插件中心](../candidates/README.md) 单独导入，或将 [批量片段](../configs/plugins.lcf) 的条目粘贴至现有配置副本的 [Plugin] 节。原策略组不叫 🚀 时先在本地调整。只拦截域名的三项无需解密，其他项目仅按插件声明解密。每次仅开启一项，关闭副本中相同接口的旧规则，按 audit/loon-device-checklist.md 验证。出现异常即停用该项并恢复原副本。保留整套原配置，尤其是未迁移的动态条目。[Loon 复写文档](https://nsloon.app/docs/Rewrite/rewrite_v2/)
 
 ## 更新与复核
 
@@ -26,4 +26,4 @@ python -c "from audit_tools.report import AUDIT,read,digest; print(*[(digest(u.e
 
 ## 回滚
 
-设备端关闭新候选、切回备份并重连，检查 DNS、直连、代理、推送和登录。仓库端从已验证 SHA 读取同一版本的插件、锁和授权记录，创建独立修复提交并重跑测试。例为 `git show 9574717:candidates/plugins/IDaily.lpx`。禁止强制推送、覆盖正式路径或把已过期的评审结果套到新字节。
+设备端关闭新候选、切回备份并重连，检查 DNS、直连、代理、推送和登录。仓库端从已验证 SHA 读取同一版本的插件、锁和授权记录，创建独立修复提交并重跑测试。前四项旧版本可从 9574717 读取，例如 `git show 9574717:candidates/plugins/IDaily.lpx`。新增项没有上个审定版本，应直接停用并恢复设备副本。禁止强制推送、覆盖正式路径或把已过期的评审结果套到新字节。

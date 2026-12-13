@@ -1,5 +1,7 @@
 # 交接与恢复
 
+当前插件源码固定在 08b1999（7336237 后增加 10 个插件的 HTTP 200 限制）。[安装中心](candidates/README.md) 和 [批量配置](configs/plugins.lcf) 均已生成。22 组本地测试通过。远程验证结果查 [PR #1](https://github.com/TTTi222/Loon-Plugins/pull/1)。接下来按 [一次性补充清单](candidates/DEVICE.md) 补证和真机反馈优化，避免重做已完成的审计。下文为先前检查点。
+
 2026-12-14 转向实际插件交付。自 a0ab536 增加 37 个独立插件、扩展大众点评、收紧其余三个候选。共 41 个。候选测试使用 python -m unittest tests.test_candidates -v。先看 candidates/plugins.lock.json、tests/routes.json 和最近两个提交。如中断在插件提交之后、链接固定之前，用含本轮插件的提交更新两个配置和插件中心，再运行全套验证。旧审计图仍是初次快照。
 
 最新进展（2026-12-14）见 [草稿 PR #1](https://github.com/TTTi222/Loon-Plugins/pull/1)，未合并。812fbb1 复跑定位到 #11 展示页和 AdRules。新规则已在本机隔离区单独对比，完整摘要与增减数见 audit/dns-routing.md。候选链接已验证，设备测试未开始。继续时先查分支最新检查，对照 AUDIT_PROGRESS.md 和 docs/DEPLOYMENT.md 处理 Drift 行，切勿直接覆盖冻结图。以下为各阶段的历史记录。
