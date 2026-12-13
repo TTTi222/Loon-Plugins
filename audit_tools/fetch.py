@@ -7,7 +7,7 @@ import re
 import socket
 import time
 from functools import lru_cache
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -46,6 +46,12 @@ def save(path, obj):
 
 
 def allowed(url):
+    if url in {
+        "https://biliverse.github.io/settings/theme.css",
+        "https://biliverse.github.io/settings/home.json",
+        "https://biliverse.github.io/settings/bridge.mjs",
+    } or re.fullmatch(r"https://github\.com/NSNanoCat/PreferencePanes/releases/(?:latest/download|download/v[0-9.]+)/home\.html", url):
+        return True
     try:
         p = urlsplit(url)
         return (len(url) < 1500 and p.scheme == "https" and p.netloc == p.hostname
@@ -98,7 +104,7 @@ class PublicTLS(http.client.HTTPSConnection):
             raise
 
 
-def fetch(url):
+def fetch(url, previous=None):
     row = dict(url=url, final_url=url, checked_at=datetime.now(timezone.utc).isoformat(timespec="seconds"))
     if not allowed(url):
         return dict(row, status="policy-blocked", reason="source URL outside allowlist", attempts=0)
@@ -112,8 +118,13 @@ def fetch(url):
                 conn = PublicTLS(p.hostname, timeout=6)
                 try:
                     resource = p.path + ("?" + p.query if p.query else "")
-                    conn.request("GET", resource, headers={"User-Agent": "Loon-Source-Audit/1.0", "Accept-Encoding": "identity"})
+                    headers = {"User-Agent": "Loon-Source-Audit/1.0", "Accept-Encoding": "identity"}
+                    if previous and previous.get("final_url") == dest and previous.get("etag"):
+                        headers["If-None-Match"] = previous["etag"]
+                    conn.request("GET", resource, headers=headers)
                     res = conn.getresponse()
+                    if res.status == 304 and "If-None-Match" in headers:
+                        return dict(previous, checked_at=row["checked_at"], revalidated=304)
                     row.update(http=res.status, mime=res.getheader("Content-Type", "").split(";")[0][:100])
                     if res.status in (301, 302, 303, 307, 308):
                         target = urljoin(dest, res.getheader("Location", ""))
@@ -145,7 +156,11 @@ def fetch(url):
                     if res.getheader("Content-Length") and size != int(res.getheader("Content-Length")):
                         raise OSError("incomplete response")
                     sha = digest(data)
-                    (CACHE / (sha + ".blob")).write_bytes(data)
+                    path = CACHE / (sha + ".blob")
+                    if not path.exists() or digest(path.read_bytes()) != sha:
+                        path.write_bytes(data)
+                    if re.fullmatch(r'(?:W/)?"[0-9a-fA-F.-]{1,96}"', res.getheader("ETag", "")):
+                        row["etag"] = res.getheader("ETag")
                     return dict(row, size=size, sha256=sha, status="downloaded")
                 finally:
                     conn.close()
@@ -160,12 +175,31 @@ def fetch(url):
                 return dict(row, status="network-error", reason=why)
 
 
-def batch(urls, index):
+def valid_cached(row):
+    sha = row.get("sha256", "")
+    if not re.fullmatch("[0-9a-f]{64}", sha):
+        return False
+    path = CACHE / (sha + ".blob")
+    return path.is_file() and digest(path.read_bytes()) == sha
+
+
+def batch(urls, index, refresh=False):
     CACHE.mkdir(exist_ok=True)
-    todo = sorted(set(urls) - index.keys())
+    todo = {}
+    for url in sorted(set(urls)):
+        previous = index.get(url, {})
+        valid = valid_cached(previous)
+        if refresh or not previous or ("sha256" in previous and not valid):
+            todo[url] = previous if valid else None
     with ThreadPoolExecutor(max_workers=12) as pool:
-        for item in pool.map(fetch, todo):
-            index[item["url"]] = item
+        pending = {pool.submit(fetch, url, prior): url for url, prior in todo.items()}
+        for future in as_completed(pending):
+            url = pending[future]
+            try:
+                index[url] = future.result()
+            except (ValueError, KeyError, TypeError, OSError, http.client.HTTPException) as err:
+                index[url] = dict(url=url, status="fetch-error", reason=type(err).__name__)
+            save(CACHE / "index.json", index)
     save(CACHE / "index.json", index)
 
 
@@ -175,4 +209,5 @@ def roots():
 
 
 if __name__ == "__main__":
-    batch(roots(), {})
+    path = CACHE / "index.json"
+    batch(roots(), json.loads(path.read_text("utf8")) if path.exists() else {})

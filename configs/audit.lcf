@@ -1,0 +1,31 @@
+# 审计模板。先在副本补齐本地节点及原直连规则，确认策略可用后才切换。
+[General]
+ip-mode = v4-only
+ipv6-vif = off
+dns-server = system
+disable-stun = true
+udp-fallback-mode = REJECT
+allow-wifi-access = false
+
+[Proxy]
+# LOCAL_NODE = <仅在设备上补入完整节点，或把策略组成员改为已有节点名>
+
+[Proxy Group]
+🚀 = select,LOCAL_NODE
+
+[Rule]
+DOMAIN-SUFFIX,push.apple.com,DIRECT
+# 在此恢复原配置中已核实的局域网和国内直连规则，核实 APNs 其他例外。
+GEOIP,CN,DIRECT
+FINAL,🚀
+
+[Plugin]
+https://raw.githubusercontent.com/TTTi222/Loon-Plugins/9574717c7a2b91241d90d1be0c65e3d24296a971/candidates/plugins/DianpingSearch.lpx,policy=🚀,pin=true,enabled=false
+https://raw.githubusercontent.com/TTTi222/Loon-Plugins/9574717c7a2b91241d90d1be0c65e3d24296a971/candidates/plugins/ChinaBroadnet.lpx,policy=🚀,pin=true,enabled=false
+https://raw.githubusercontent.com/TTTi222/Loon-Plugins/9574717c7a2b91241d90d1be0c65e3d24296a971/candidates/plugins/IDaily.lpx,policy=🚀,pin=true,enabled=false
+https://raw.githubusercontent.com/TTTi222/Loon-Plugins/9574717c7a2b91241d90d1be0c65e3d24296a971/candidates/plugins/VGTime.lpx,policy=🚀,pin=true,enabled=false
+
+[MitM]
+skip-server-cert-verify = false
+# ca-p12 = <由设备本地管理>
+# ca-passphrase = <仅保存在设备>

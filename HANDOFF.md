@@ -4,4 +4,4 @@
 
 需要 Python 3.11、Node 24（含 Acorn）和 jq，Windows 可使用已校验的 .audit-cache/toolchain/jq.exe。运行 python -m unittest discover -s tests -v。只执行项目测试和受审适配。依赖的原始字节保存在 .audit-cache/ 下，以 SHA-256 命名，禁止作为脚本加载。
 
-优先读取 AUDIT_STATE.json 中失败原因和下一步。先验证已有图与测试，再处理 DNS 复查、合并冲突、测试配置及发布保护。没有设备导出时不得推测 Script Hub 的安装参数。复核流程见 AGENTS.md。
+1d0226b 已保存原现场和恢复工具。双 DNS 复测、#52 新附件、模板与 18 项离线测试已落盘。优先读取 AUDIT_STATE.json 中 failures、next 和 alternative。已有图的节点按 URL 索引。上游字节在本机隔离区，换机器后缺失则按 docs/DEPLOYMENT.md 补取。没有设备导出时不得推测 Script Hub 的安装参数。复核流程见 AGENTS.md。

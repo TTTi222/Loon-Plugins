@@ -69,7 +69,11 @@ def classify(url, data, mime):
         return "opaque-binary", ""
     front = s.lstrip().lower()[:512]
     if "html" in mime.lower() or re.search(r"<(?:!doctype\s+html|html|head|body)\b", front):
+        if url.endswith("/home.html"):
+            return "html-template", s
         return "html-response", ""
+    if url == "https://biliverse.github.io/settings/theme.css" and "{" in s:
+        return "css", s
     if "\x00" in s or re.fullmatch(r"[A-Za-z0-9+/=\s]{120,}", s):
         return "opaque-text", ""
     code = re.sub(r"/\*[\s\S]*?\*/", "", s) if url.lower().endswith((".js", ".mjs")) else s
@@ -133,6 +137,10 @@ def inspect(url, data, mime=""):
                 if len(hits) < 12:
                     hits.append(n)
         consumed = set()
+        if fmt == "html-template":
+            for resource in re.findall(r"""<script\b[^>]*\bsrc=["']([^"']+)""", line, re.I):
+                add("html-script", resource, n)
+                consumed.add(resource)
         for m in RESOURCE.finditer(line):
             kind = next(g for g in m.groups()[:3] if g).lower()
             if kind == "from" and fmt != "javascript":
@@ -175,7 +183,14 @@ def inspect(url, data, mime=""):
                     features.append(("route", key(condition), key(",".join(pieces).lower()), n, policy))
             elif section in {"rewrite", "url rewrite", "script", "map local"} or " url " in line:
                 condition = re.split(r"\s+then\s+|\s+script-path=|\s+url\s+|\s+(?:reject|302|307|url-and-header)", line, maxsplit=1, flags=re.I)[0]
-                features.append((section or "rewrite", key(condition), key(line), n, ""))
+                action = re.search(r"\breject(?:[-_](?:dict|array|img))?(?:\(|-)(\d{3})", line, re.I)
+                tag = "reject-" + action[1] if action else "script" if "script" in line.lower() else "other"
+                features.append((section or "rewrite", key(condition), key(line), n, tag))
+                pattern = re.search(r"\$\{url\}\s*~=\s*/(.+?)/i?\s+(?:then|&&)", line)
+                if pattern or condition.startswith(("^", "http-request ", "http-response ")):
+                    target = pattern[1] if pattern else condition.split()[-1]
+                    phase = "response" if re.match(r"(http-)?response\b", line) or "script-response" in line else "request"
+                    features.append(("endpoint-" + phase, key(target), key(line), n, tag))
     return dict(format=fmt, sections=dict(sections), mitm={} if fmt == "javascript" else hosts,
                 example_mitm=hosts if fmt == "javascript" else {}, signals=signals, edges=edges,
                 features=features, long_lines=sum(len(s) > 4000 for s in text.splitlines()))

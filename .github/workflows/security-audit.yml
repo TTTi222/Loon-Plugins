@@ -24,8 +24,13 @@ jobs:
       - name: Check protected plugin paths against the starting revision
         run: git diff --exit-code ca4d932d7e9e27f91b66422824d5e8ec42849103 HEAD -- plugins scripts
       - name: Offline tests
-        run: python3 -m unittest discover -s tests -v
+        run: |
+          python3 -m audit_tools.guard --branch
+          python3 -m audit_tools.verify
       - name: Compare public sources and transitive dependencies
         run: |
           python3 -m audit_tools.collect --network --fresh
           python3 -m audit_tools.drift
+      - name: Record incomplete checks
+        if: failure()
+        run: echo 'Review blocked. Inspect failed steps and source fingerprints before updating the snapshot.' >> "$GITHUB_STEP_SUMMARY"

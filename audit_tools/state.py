@@ -7,7 +7,8 @@ from audit_tools.report import AUDIT, ROOT, PASSIVE, READABLE, closure, read, sa
 
 
 def build():
-    nodes = read(AUDIT / "dependencies.json")["nodes"]
+    graph = read(AUDIT / "dependencies.json")
+    nodes = graph["nodes"]
     items = read(AUDIT / "inventory.json")
     reviews = read(AUDIT / "reviews.json")
     authors = read(AUDIT / "authors.json")
@@ -43,6 +44,7 @@ def build():
             "id": ident, "category": item["category"], "name": Path(url).name,
             "declared_author": authors.get(str(ident)), "source_url": url,
             "enabled": item["enabled"], "source_state": item["source_state"],
+            "alternative": graph.get("alternatives", {}).get(str(ident)),
             "attempted_at": node.get("checked_at"), "fetched_at": node.get("checked_at") if observed else None,
             "sha256": node.get("sha256"), "ref": node.get("ref"), "fixed_commit": node["fixed_commit"],
             "direct": sorted(direct), "indirect": sorted(chain - direct - {url}),

@@ -8,6 +8,9 @@
     "GeoIP": "https://geodata.kelee.one/Country-Masaiki.mmdb",
     "ASN": "https://geodata.kelee.one/GeoLite2-ASN-P3TERX.mmdb"
   },
+  "alternatives": {
+    "52": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.plugin"
+  },
   "nodes": {
     "https://adrules.top/adrules.list": {
       "url": "https://adrules.top/adrules.list",
@@ -105,7 +108,6 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -162,7 +164,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -188,7 +189,6 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -906,7 +906,6 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -1020,7 +1019,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -1049,7 +1047,6 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -1106,11 +1103,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -1172,11 +1169,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "Function": {
             "count": 1,
@@ -1248,11 +1245,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -1434,7 +1431,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -1450,6 +1446,125 @@
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
+    },
+    "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.plugin": {
+      "url": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.plugin",
+      "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/621806358/8c8e46a2-3c9d-45e2-b15c-a154f6cfa0ef",
+      "checked_at": "2026-12-13T15:46:22+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "application/octet-stream",
+      "size": 6968,
+      "sha256": "0579d8577ccfe633e1f336c08ac58a808ea14b4004544dc1db3bcc3d515d01a2",
+      "status": "downloaded",
+      "format": "manifest",
+      "sections": {
+        "argument": 12,
+        "rewrite": 5,
+        "script": 7,
+        "mitm": 1
+      },
+      "mitm": {
+        "biliverse.github.io": 44,
+        "app.bilibili.com": 44,
+        "app.biliapi.net": 44,
+        "grpc.biliapi.net": 44
+      },
+      "example_mitm": {},
+      "signals": {
+        "body": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ]
+      },
+      "edges": [
+        {
+          "kind": "metadata",
+          "target": "boxjs.com",
+          "line": 3
+        },
+        {
+          "kind": "metadata",
+          "target": "biliverse.github.io",
+          "line": 5
+        },
+        {
+          "kind": "metadata",
+          "target": "github.com",
+          "line": 6
+        },
+        {
+          "kind": "data-file",
+          "target": "https://biliverse.github.io/settings/theme.css",
+          "line": 28
+        },
+        {
+          "kind": "data-file",
+          "target": "https://biliverse.github.io/settings/home.json",
+          "line": 29
+        },
+        {
+          "kind": "data-file",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.html",
+          "line": 30
+        },
+        {
+          "kind": "data-file",
+          "target": "https://biliverse.github.io/settings/bridge.mjs",
+          "line": 31
+        },
+        {
+          "kind": "data-file",
+          "target": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.PreferencePanes.json",
+          "line": 32
+        },
+        {
+          "kind": "script-path",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js",
+          "line": 35
+        },
+        {
+          "kind": "script-path",
+          "target": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js",
+          "line": 36
+        },
+        {
+          "kind": "script-path",
+          "target": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/request.bundle.js",
+          "line": 37
+        },
+        {
+          "kind": "script-path",
+          "target": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js",
+          "line": 38
+        },
+        {
+          "kind": "script-path",
+          "target": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js",
+          "line": 39
+        },
+        {
+          "kind": "script-path",
+          "target": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js",
+          "line": 40
+        },
+        {
+          "kind": "script-path",
+          "target": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js",
+          "line": 41
+        }
+      ],
+      "long_lines": 0,
+      "depth": 0,
+      "fixed_commit": false,
+      "license": "Apache-2.0",
+      "repository": "Biliverse/Enhanced",
+      "ref": "v0.6.4"
     },
     "https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/rejectAd.list": {
       "url": "https://github.com/fmz200/wool_scripts/raw/main/Loon/rule/rejectAd.list",
@@ -1495,7 +1610,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -2521,7 +2635,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "GPL-3.0",
@@ -2553,7 +2666,6 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -2655,7 +2767,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -2725,7 +2836,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -2803,7 +2913,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3087,7 +3196,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3121,7 +3229,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3166,7 +3273,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "MIT",
@@ -3217,7 +3323,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "MIT",
@@ -3263,7 +3368,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3308,7 +3412,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3391,7 +3494,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3535,7 +3637,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3704,7 +3805,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3777,7 +3877,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3815,7 +3914,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3850,7 +3948,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3880,7 +3977,6 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -3920,11 +4016,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -6246,7 +6342,6 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "GPL-3.0",
@@ -6997,7 +7092,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "GPL-3.0",
@@ -7053,7 +7147,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed",
@@ -7186,7 +7279,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "GPL-3.0",
@@ -7434,11 +7526,11 @@
         }
       ],
       "long_lines": 41,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "eval": {
             "count": 30,
@@ -7722,7 +7814,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -7769,7 +7860,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -7852,7 +7942,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -11709,7 +11798,6 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "depth": 0,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -11761,8 +11849,145 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 0,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://biliverse.github.io/settings/bridge.mjs": {
+      "url": "https://biliverse.github.io/settings/bridge.mjs",
+      "final_url": "https://biliverse.github.io/settings/bridge.mjs",
+      "checked_at": "2026-12-13T15:49:25+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "text/javascript",
+      "etag": "\"6ad5b58f-1a3b\"",
+      "size": 6715,
+      "sha256": "83134692a70806ae146ec4007038412c1b2ba07c5831becee9a0186edf2f3e01",
+      "status": "downloaded",
+      "format": "javascript",
+      "sections": {
+        "javascript": 159
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {},
+      "edges": [
+        {
+          "kind": "runtime-literal",
+          "target": "s1.hdslb.com",
+          "line": 9
+        }
+      ],
+      "long_lines": 0,
+      "node_check": "parsed-module",
+      "ast_status": "parsed",
+      "ast": {
+        "version": "8.18.0",
+        "parseMode": "module",
+        "calls": {},
+        "destinations": []
+      },
+      "depth": 1,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://biliverse.github.io/settings/home.json": {
+      "url": "https://biliverse.github.io/settings/home.json",
+      "final_url": "https://biliverse.github.io/settings/home.json",
+      "checked_at": "2026-12-13T15:49:25+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "application/json",
+      "etag": "\"6ad5b58f-81d\"",
+      "size": 2077,
+      "sha256": "ebc6828c5c96e630f381b6bb63d533f08c16285ae4335b3eb2f0bd0e1d7b2ed8",
+      "status": "downloaded",
+      "format": "json-data",
+      "sections": {
+        "json-data": 78
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {},
+      "edges": [
+        {
+          "kind": "runtime-literal",
+          "target": "biliverse.github.io",
+          "line": 3
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "biliverse.github.io",
+          "line": 13
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "biliverse.github.io",
+          "line": 20
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "biliverse.github.io",
+          "line": 27
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "biliverse.github.io",
+          "line": 34
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "biliverse.github.io",
+          "line": 50
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "github.com",
+          "line": 59
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "github.com",
+          "line": 68
+        }
+      ],
+      "long_lines": 0,
+      "depth": 1,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://biliverse.github.io/settings/theme.css": {
+      "url": "https://biliverse.github.io/settings/theme.css",
+      "final_url": "https://biliverse.github.io/settings/theme.css",
+      "checked_at": "2026-12-13T15:49:25+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "text/css",
+      "etag": "\"6ad5b58f-630\"",
+      "size": 1584,
+      "sha256": "373b08e83a4727826a35df50ff889c95088783cc4a9d299f57c47d40be8a575f",
+      "status": "downloaded",
+      "format": "css",
+      "sections": {
+        "css": 49
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {},
+      "edges": [
+        {
+          "kind": "import",
+          "target": "unresolved:6c553914d2d253ee64559059",
+          "line": 1
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "s1.hdslb.com",
+          "line": 1
+        }
+      ],
+      "long_lines": 0,
+      "depth": 1,
       "fixed_commit": false,
       "license": "unconfirmed"
     },
@@ -11818,11 +12043,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -11911,11 +12136,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -12197,11 +12422,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -12335,11 +12560,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 1,
@@ -12443,17 +12668,17 @@
           "kind": "require",
           "target": "unresolved:da2f073e06f78938166f2472",
           "line": 3
-        },
-        {
-          "kind": "from",
-          "target": "unresolved:45f69f5f59f4111c72d59c74",
-          "line": 4
         }
       ],
       "long_lines": 3,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
-      "ast_status": "parse-failed",
+      "ast_status": "parsed",
+      "ast": {
+        "version": "8.18.0",
+        "parseMode": "commonjs-wrapper",
+        "calls": {},
+        "destinations": []
+      },
       "depth": 1,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -12468,14 +12693,15 @@
       "size": 5981,
       "sha256": "f5fb1319de5b2258064ac9180e73654b9c0ed29ee395d4c36b6e22e05990360b",
       "status": "downloaded",
-      "format": "unknown-format",
-      "sections": {},
+      "format": "json-data",
+      "sections": {
+        "json-data": 1
+      },
       "mitm": {},
       "example_mitm": {},
       "signals": {},
       "edges": [],
-      "long_lines": 0,
-      "source_basis": "download",
+      "long_lines": 1,
       "depth": 1,
       "fixed_commit": false,
       "license": "Apache-2.0",
@@ -12531,11 +12757,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$prefs.removeValueForKey": {
             "count": 1,
@@ -12637,11 +12863,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$prefs.removeValueForKey": {
             "count": 1,
@@ -12683,6 +12909,669 @@
       "repository": "Biliverse/ADBlock",
       "ref": "v0.7.5"
     },
+    "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.PreferencePanes.json": {
+      "url": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.PreferencePanes.json",
+      "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/621806358/8e2de8a5-b1bd-46e4-8029-8674c40dcafa",
+      "checked_at": "2026-12-13T15:46:39+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "application/octet-stream",
+      "size": 8158,
+      "sha256": "c2a52e91be335056009f1834157c1cda86537bffa2e28d329d6fdd40168f2bf5",
+      "status": "downloaded",
+      "format": "json-data",
+      "sections": {
+        "json-data": 1
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {
+        "entitlement": [
+          1
+        ]
+      },
+      "edges": [],
+      "long_lines": 1,
+      "depth": 1,
+      "fixed_commit": false,
+      "license": "Apache-2.0",
+      "repository": "Biliverse/Enhanced",
+      "ref": "v0.6.4"
+    },
+    "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/request.bundle.js": {
+      "url": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/request.bundle.js",
+      "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/621806358/1723dbca-0223-432b-8140-740626a128d6",
+      "checked_at": "2026-12-13T15:46:39+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "application/octet-stream",
+      "size": 149812,
+      "sha256": "5b440fb492899ddbdc25846ad750af3cf8577b9bb1f497a0630ca32820b58ea4",
+      "status": "downloaded",
+      "format": "javascript",
+      "sections": {
+        "javascript": 2
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {
+        "dynamic-code": [
+          1,
+          2
+        ],
+        "store-read": [
+          1
+        ],
+        "store-write": [
+          1
+        ],
+        "device": [
+          1
+        ],
+        "encoding": [
+          2
+        ]
+      },
+      "edges": [
+        {
+          "kind": "runtime-literal",
+          "target": "github.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "i0.hdslb.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "mall.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "m.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "music.bilibili.com",
+          "line": 2
+        }
+      ],
+      "long_lines": 2,
+      "node_check": "parsed-commonjs",
+      "ast_status": "parsed",
+      "ast": {
+        "version": "8.18.0",
+        "parseMode": "script",
+        "calls": {
+          "$prefs.removeValueForKey": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          },
+          "$persistentStore.write": {
+            "count": 2,
+            "lines": [
+              1,
+              1
+            ]
+          },
+          "$prefs.setValueForKey": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          },
+          "$prefs.valueForKey": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          },
+          "$persistentStore.read": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          }
+        },
+        "destinations": []
+      },
+      "depth": 1,
+      "fixed_commit": false,
+      "license": "Apache-2.0",
+      "repository": "Biliverse/Enhanced",
+      "ref": "v0.6.4"
+    },
+    "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js": {
+      "url": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/response.bundle.js",
+      "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/621806358/d1daf975-ad9c-490d-814a-a0c83d6c365e",
+      "checked_at": "2026-12-13T15:46:39+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "application/octet-stream",
+      "size": 165562,
+      "sha256": "54cb339ebdaa3f1da03cb11e0baa0aaf4dd1464b561618a219001b80f4b61a29",
+      "status": "downloaded",
+      "format": "javascript",
+      "sections": {
+        "javascript": 2
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {
+        "dynamic-code": [
+          1,
+          2
+        ],
+        "store-read": [
+          1
+        ],
+        "store-write": [
+          1
+        ],
+        "device": [
+          1
+        ],
+        "encoding": [
+          2
+        ],
+        "entitlement": [
+          2
+        ]
+      },
+      "edges": [
+        {
+          "kind": "runtime-literal",
+          "target": "github.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.example.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "i0.hdslb.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "member.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "live.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "m.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "love.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "app.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "biliverse.github.io",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "mall.bilibili.com",
+          "line": 2
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "music.bilibili.com",
+          "line": 2
+        }
+      ],
+      "long_lines": 2,
+      "node_check": "parsed-commonjs",
+      "ast_status": "parsed",
+      "ast": {
+        "version": "8.18.0",
+        "parseMode": "script",
+        "calls": {
+          "$prefs.removeValueForKey": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          },
+          "$persistentStore.write": {
+            "count": 2,
+            "lines": [
+              1,
+              1
+            ]
+          },
+          "$prefs.setValueForKey": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          },
+          "$prefs.valueForKey": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          },
+          "$persistentStore.read": {
+            "count": 1,
+            "lines": [
+              1
+            ]
+          }
+        },
+        "destinations": []
+      },
+      "depth": 1,
+      "fixed_commit": false,
+      "license": "Apache-2.0",
+      "repository": "Biliverse/Enhanced",
+      "ref": "v0.6.4"
+    },
+    "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js": {
+      "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/api.js",
+      "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1359292699/b5c3bc95-c929-45b1-8e35-1424039884cd",
+      "checked_at": "2026-12-13T15:46:39+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "application/octet-stream",
+      "size": 56479,
+      "sha256": "2892d3dbc2544207faf73a6f46f11b6247d6f0ac994a79a6159a993eb57db13e",
+      "status": "downloaded",
+      "format": "javascript",
+      "sections": {
+        "javascript": 1476
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {
+        "dynamic-code": [
+          1
+        ],
+        "device": [
+          351,
+          373
+        ],
+        "store-read": [
+          1234,
+          1237
+        ],
+        "store-write": [
+          1296,
+          1299,
+          1327,
+          1328,
+          1349,
+          1358
+        ]
+      },
+      "edges": [
+        {
+          "kind": "runtime-literal",
+          "target": "www.example.com",
+          "line": 168
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 695
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 711
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 712
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 721
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 722
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 743
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 744
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 783
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 784
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 846
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 847
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 862
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 863
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 878
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 879
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 895
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 896
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 910
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 911
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 926
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 927
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "lodash.com",
+          "line": 947
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "www.lodashjs.com",
+          "line": 948
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "https://github.com/crossutility/Quantumult-X/raw/refs/heads/master/sample-rewrite-response-header.js",
+          "line": 976
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "developer.mozilla.org",
+          "line": 1168
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "developer.mozilla.org",
+          "line": 1169
+        },
+        {
+          "kind": "possible-runtime-code",
+          "target": "https://github.com/crossutility/Quantumult-X/raw/refs/heads/master/sample-rewrite-response-header.js",
+          "line": 976
+        }
+      ],
+      "long_lines": 0,
+      "node_check": "parsed-commonjs",
+      "ast_status": "parsed",
+      "ast": {
+        "version": "8.18.0",
+        "parseMode": "script",
+        "calls": {
+          "$prefs.removeValueForKey": {
+            "count": 1,
+            "lines": [
+              1358
+            ]
+          },
+          "$persistentStore.write": {
+            "count": 2,
+            "lines": [
+              1349,
+              1296
+            ]
+          },
+          "$prefs.setValueForKey": {
+            "count": 1,
+            "lines": [
+              1299
+            ]
+          },
+          "$prefs.valueForKey": {
+            "count": 1,
+            "lines": [
+              1237
+            ]
+          },
+          "$persistentStore.read": {
+            "count": 1,
+            "lines": [
+              1234
+            ]
+          }
+        },
+        "destinations": []
+      },
+      "depth": 1,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.html": {
+      "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.html",
+      "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1359292699/1e5eb3c3-a9ca-4844-a5fa-5b7be684c466",
+      "checked_at": "2026-12-13T15:49:25+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "application/octet-stream",
+      "size": 117536,
+      "sha256": "ded5d3650176881f3284379ea78f06d047c255ef0a23c4db9738cf891b91145d",
+      "status": "downloaded",
+      "format": "html-template",
+      "sections": {
+        "html-template": 2065
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {
+        "outbound": [
+          1767,
+          2085,
+          2091,
+          2120
+        ]
+      },
+      "edges": [
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 492
+        },
+        {
+          "kind": "import",
+          "target": "unresolved:272aff1bc2ec36de7a2d7782",
+          "line": 524
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 615
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 631
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 676
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 696
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 708
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 729
+        },
+        {
+          "kind": "include",
+          "target": "unresolved:93715fd633e183cb04ec9cde",
+          "line": 777
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/client.mjs",
+          "line": 817
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/client.mjs",
+          "line": 830
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/client.mjs",
+          "line": 865
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/client.mjs",
+          "line": 1045
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 1072
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/page.mjs",
+          "line": 1073
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+          "line": 1083
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/page.mjs",
+          "line": 1084
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.mjs",
+          "line": 1583
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.mjs",
+          "line": 1584
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/Navigation.mjs",
+          "line": 1854
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "preference-panes.invalid",
+          "line": 1933
+        },
+        {
+          "kind": "runtime-literal",
+          "target": "preference-panes.invalid",
+          "line": 1949
+        },
+        {
+          "kind": "import",
+          "target": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.mjs",
+          "line": 1959
+        },
+        {
+          "kind": "import",
+          "target": "unresolved:f18439ae772f5eef716f1aa0",
+          "line": 2125
+        }
+      ],
+      "long_lines": 1,
+      "depth": 1,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
     "https://github.com/ddgksf2013/Scripts/raw/master/12306.js": {
       "url": "https://github.com/ddgksf2013/Scripts/raw/master/12306.js",
       "final_url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/12306.js",
@@ -12716,11 +13605,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -12777,11 +13666,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -12845,11 +13734,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -12946,7 +13835,7 @@
         },
         {
           "kind": "require",
-          "target": "https://github.com/ddgksf2013/Scripts/raw/master/magic.json",
+          "target": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/magic.json",
           "line": 158
         },
         {
@@ -12961,11 +13850,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -13063,11 +13952,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -13101,11 +13990,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -13195,11 +14084,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -13407,11 +14296,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -13652,11 +14541,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -13872,11 +14761,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -14218,11 +15107,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -14340,11 +15229,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 1,
@@ -14444,11 +15333,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 1,
@@ -14526,11 +15415,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -14645,11 +15534,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -14806,11 +15695,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -14920,11 +15809,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.get": {
             "count": 1,
@@ -15064,11 +15953,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -15255,11 +16144,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -15368,11 +16257,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -15411,11 +16300,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -15586,11 +16475,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -15837,11 +16726,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -16103,11 +16992,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -16276,11 +17165,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -16475,11 +17364,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -16810,11 +17699,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -16919,11 +17808,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -16958,11 +17847,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -16995,11 +17884,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -17045,11 +17934,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -17165,11 +18054,11 @@
         }
       ],
       "long_lines": 4,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$prefs.removeValueForKey": {
             "count": 2,
@@ -17245,9 +18134,14 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
-      "ast_status": "parse-failed",
+      "ast_status": "parsed",
+      "ast": {
+        "version": "8.18.0",
+        "parseMode": "commonjs-wrapper",
+        "calls": {},
+        "destinations": []
+      },
       "depth": 1,
       "fixed_commit": false,
       "license": "AGPL-3.0",
@@ -17316,11 +18210,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -17453,11 +18347,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -17616,11 +18510,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -17783,11 +18677,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -17907,11 +18801,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -18047,11 +18941,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -18186,11 +19080,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -18323,11 +19217,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -18457,11 +19351,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$httpClient.post": {
             "count": 1,
@@ -18569,11 +19463,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -18619,11 +19513,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -18665,11 +19559,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -18705,11 +19599,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -18738,11 +19632,11 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -18784,11 +19678,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -18840,11 +19734,11 @@
       },
       "edges": [],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "eval": {
             "count": 3,
@@ -18918,11 +19812,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 7,
@@ -18976,11 +19870,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -19018,11 +19912,11 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -19075,11 +19969,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 1,
@@ -19137,11 +20031,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -19190,11 +20084,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 8,
@@ -19261,11 +20155,11 @@
         }
       ],
       "long_lines": 3,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 1,
@@ -19306,11 +20200,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -19366,11 +20260,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -19513,11 +20407,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -19636,11 +20530,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -19753,11 +20647,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -19874,11 +20768,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -19987,11 +20881,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 1,
@@ -20092,11 +20986,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -20212,11 +21106,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -20331,11 +21225,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -20445,11 +21339,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -20562,11 +21456,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -20676,11 +21570,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -20792,11 +21686,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -20913,11 +21807,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -21027,11 +21921,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -21141,11 +22035,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -21255,11 +22149,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -21365,11 +22259,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 1,
@@ -21484,11 +22378,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -21600,11 +22494,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -21725,11 +22619,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -21843,11 +22737,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -21967,11 +22861,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -22073,11 +22967,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -22149,11 +23043,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -22268,11 +23162,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -22392,11 +23286,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 1,
@@ -22496,11 +23390,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -22614,11 +23508,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -22771,11 +23665,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -22887,11 +23781,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -23027,11 +23921,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -23136,11 +24030,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23173,11 +24067,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23216,11 +24110,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23259,11 +24153,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23299,11 +24193,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23346,11 +24240,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23445,11 +24339,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -23552,11 +24446,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23605,11 +24499,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23656,11 +24550,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23699,11 +24593,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23742,11 +24636,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23785,11 +24679,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23828,11 +24722,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23875,11 +24769,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23928,11 +24822,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -23968,11 +24862,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24031,11 +24925,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24064,11 +24958,11 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24107,11 +25001,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24150,11 +25044,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24197,11 +25091,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24240,11 +25134,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24287,11 +25181,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24330,11 +25224,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24373,11 +25267,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24427,11 +25321,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24479,11 +25373,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24527,11 +25421,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24564,11 +25458,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24611,11 +25505,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24667,11 +25561,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "eval": {
             "count": 1,
@@ -24707,11 +25601,11 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24740,11 +25634,11 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24788,11 +25682,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24845,11 +25739,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24902,11 +25796,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24942,11 +25836,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -24979,11 +25873,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25016,11 +25910,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25049,11 +25943,11 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25095,11 +25989,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25182,11 +26076,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -25335,11 +26229,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -25437,11 +26331,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25474,11 +26368,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25511,11 +26405,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25548,11 +26442,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25644,11 +26538,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -25734,11 +26628,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25781,11 +26675,11 @@
       },
       "edges": [],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "eval": {
             "count": 3,
@@ -25839,11 +26733,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25876,11 +26770,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25914,11 +26808,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25954,11 +26848,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -25987,7 +26881,6 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 1,
       "fixed_commit": false,
       "license": "GPL-3.0",
@@ -26018,11 +26911,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26055,11 +26948,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26093,11 +26986,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26200,11 +27093,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -26296,11 +27189,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26333,11 +27226,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26371,11 +27264,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26413,11 +27306,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26450,11 +27343,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26487,11 +27380,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26525,11 +27418,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26567,11 +27460,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26674,11 +27567,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -26770,11 +27663,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26807,11 +27700,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26860,11 +27753,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -26935,11 +27828,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -27060,11 +27953,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27097,11 +27990,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27138,11 +28031,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27175,11 +28068,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27275,11 +28168,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -27364,11 +28257,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27401,11 +28294,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27482,11 +28375,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 3,
@@ -27580,11 +28473,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27617,11 +28510,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27831,11 +28724,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 2,
@@ -27931,11 +28824,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -27968,11 +28861,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28011,11 +28904,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28110,11 +29003,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -28195,11 +29088,11 @@
       "signals": {},
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28232,11 +29125,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28269,11 +29162,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28368,11 +29261,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -28472,11 +29365,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28510,11 +29403,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28551,11 +29444,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28588,11 +29481,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28629,11 +29522,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28668,11 +29561,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28705,11 +29598,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -28801,11 +29694,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -28986,11 +29879,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -29177,11 +30070,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -29327,11 +30220,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$prefs.removeValueForKey": {
             "count": 1,
@@ -29482,11 +30375,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$prefs.removeValueForKey": {
             "count": 1,
@@ -29579,11 +30472,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -29619,11 +30512,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -29694,11 +30587,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 2,
@@ -29793,11 +30686,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 2,
@@ -29881,11 +30774,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 2,
@@ -29950,11 +30843,11 @@
       },
       "edges": [],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notification.post": {
             "count": 2,
@@ -30104,7 +30997,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 1,
       "fixed_commit": false,
       "license": "GPL-3.0",
@@ -30166,7 +31058,6 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 1,
       "fixed_commit": false,
       "license": "GPL-3.0",
@@ -30312,11 +31203,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -30561,11 +31452,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -30832,11 +31723,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -31072,11 +31963,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -31301,11 +32192,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -31594,11 +32485,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -31856,11 +32747,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -32105,11 +32996,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -32375,11 +33266,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -32594,11 +33485,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$task.fetch": {
             "count": 3,
@@ -32742,11 +33633,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$persistentStore.read": {
             "count": 1,
@@ -32836,11 +33727,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -32885,11 +33776,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -32937,11 +33828,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -32986,11 +33877,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33035,11 +33926,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33084,11 +33975,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33136,11 +34027,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33188,11 +34079,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33237,11 +34128,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33286,11 +34177,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33338,11 +34229,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33387,11 +34278,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33466,11 +34357,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33525,11 +34416,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33573,11 +34464,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33715,11 +34606,11 @@
         }
       ],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -33858,11 +34749,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -33947,11 +34838,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34046,11 +34937,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "eval": {
             "count": 1,
@@ -34141,11 +35032,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34177,11 +35068,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34213,11 +35104,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34252,11 +35143,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34288,11 +35179,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34323,11 +35214,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34359,11 +35250,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34394,11 +35285,11 @@
       },
       "edges": [],
       "long_lines": 0,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {},
         "destinations": []
       },
@@ -34488,11 +35379,11 @@
         }
       ],
       "long_lines": 2,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$persistentStore.read": {
             "count": 1,
@@ -34578,14 +35469,98 @@
       "fixed_commit": false,
       "license": "unconfirmed"
     },
-    "https://github.com/ddgksf2013/Scripts/raw/master/magic.json": {
-      "url": "https://github.com/ddgksf2013/Scripts/raw/master/magic.json",
-      "final_url": "https://github.com/ddgksf2013/Scripts/raw/master/magic.json",
-      "checked_at": "2026-12-13T06:15:08+00:00",
+    "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/Navigation.mjs": {
+      "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/Navigation.mjs",
+      "final_url": "https://github.com/NSNanoCat/PreferencePanes/releases/download/v1.3.3/Navigation.mjs",
+      "checked_at": "2026-12-13T15:50:21+00:00",
       "attempts": 1,
       "http": 404,
       "mime": "text/html",
       "status": "http-error",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/client.mjs": {
+      "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/client.mjs",
+      "final_url": "https://github.com/NSNanoCat/PreferencePanes/releases/download/v1.3.3/client.mjs",
+      "checked_at": "2026-12-13T15:50:21+00:00",
+      "attempts": 1,
+      "http": 404,
+      "mime": "text/html",
+      "status": "http-error",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.mjs": {
+      "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/home.mjs",
+      "final_url": "https://github.com/NSNanoCat/PreferencePanes/releases/download/v1.3.3/home.mjs",
+      "checked_at": "2026-12-13T15:50:21+00:00",
+      "attempts": 1,
+      "http": 404,
+      "mime": "text/html",
+      "status": "http-error",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/page.mjs": {
+      "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/download/page.mjs",
+      "final_url": "https://github.com/NSNanoCat/PreferencePanes/releases/download/v1.3.3/page.mjs",
+      "checked_at": "2026-12-13T15:50:21+00:00",
+      "attempts": 1,
+      "http": 404,
+      "mime": "text/html",
+      "status": "http-error",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js": {
+      "url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+      "final_url": "https://github.com/NSNanoCat/PreferencePanes/releases/latest/index.js",
+      "checked_at": "2026-12-13T15:50:21+00:00",
+      "attempts": 1,
+      "http": 404,
+      "mime": "application/json",
+      "status": "http-error",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "https://github.com/crossutility/Quantumult-X/raw/refs/heads/master/sample-rewrite-response-header.js": {
+      "url": "https://github.com/crossutility/Quantumult-X/raw/refs/heads/master/sample-rewrite-response-header.js",
+      "final_url": "https://raw.githubusercontent.com/crossutility/Quantumult-X/refs/heads/master/sample-rewrite-response-header.js",
+      "checked_at": "2026-12-13T15:47:36+00:00",
+      "attempts": 1,
+      "http": 200,
+      "mime": "text/plain",
+      "etag": "\"11a16181c4c2e68132b6507296830cf7602fa2ae10e0b17d6ccb703afd728e7b\"",
+      "size": 597,
+      "sha256": "e0ae9dd75f2bbeaabda46bd9e9d38e2a1aec1721b42f3d6080a9e6ab6e65c303",
+      "status": "downloaded",
+      "format": "javascript",
+      "sections": {
+        "javascript": 12
+      },
+      "mitm": {},
+      "example_mitm": {},
+      "signals": {
+        "headers": [
+          13
+        ]
+      },
+      "edges": [],
+      "long_lines": 0,
+      "node_check": "parsed-commonjs",
+      "ast_status": "parsed",
+      "ast": {
+        "version": "8.18.0",
+        "parseMode": "script",
+        "calls": {},
+        "destinations": []
+      },
       "depth": 2,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -34605,9 +35580,14 @@
       "mitm": {},
       "example_mitm": {},
       "signals": {},
-      "edges": [],
+      "edges": [
+        {
+          "kind": "source-alternative",
+          "target": "https://raw.githubusercontent.com/lowking/Scripts/master/ali/aliYunPanCheckIn.js",
+          "line": null
+        }
+      ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 2,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -34627,9 +35607,14 @@
       "mitm": {},
       "example_mitm": {},
       "signals": {},
-      "edges": [],
+      "edges": [
+        {
+          "kind": "source-alternative",
+          "target": "https://raw.githubusercontent.com/lowking/Scripts/master/bilibili/bangumiMonitor.js",
+          "line": null
+        }
+      ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 2,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -34649,9 +35634,14 @@
       "mitm": {},
       "example_mitm": {},
       "signals": {},
-      "edges": [],
+      "edges": [
+        {
+          "kind": "source-alternative",
+          "target": "https://raw.githubusercontent.com/lowking/Scripts/master/bing/bingPoint.js",
+          "line": null
+        }
+      ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 2,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -34671,9 +35661,14 @@
       "mitm": {},
       "example_mitm": {},
       "signals": {},
-      "edges": [],
+      "edges": [
+        {
+          "kind": "source-alternative",
+          "target": "https://raw.githubusercontent.com/lowking/Scripts/master/hifini/hifiniSign.js",
+          "line": null
+        }
+      ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 2,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -34693,9 +35688,14 @@
       "mitm": {},
       "example_mitm": {},
       "signals": {},
-      "edges": [],
+      "edges": [
+        {
+          "kind": "source-alternative",
+          "target": "https://raw.githubusercontent.com/lowking/Scripts/master/pupu/pupuCheckIn.js",
+          "line": null
+        }
+      ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 2,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -34715,9 +35715,14 @@
       "mitm": {},
       "example_mitm": {},
       "signals": {},
-      "edges": [],
+      "edges": [
+        {
+          "kind": "source-alternative",
+          "target": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/CheckIn/flyert.js",
+          "line": null
+        }
+      ],
       "long_lines": 0,
-      "source_basis": "download",
       "depth": 2,
       "fixed_commit": false,
       "license": "unconfirmed"
@@ -34805,11 +35810,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -34964,11 +35969,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -35117,11 +36122,11 @@
         }
       ],
       "long_lines": 1,
-      "source_basis": "download",
       "node_check": "parsed-commonjs",
       "ast_status": "parsed",
       "ast": {
         "version": "8.18.0",
+        "parseMode": "script",
         "calls": {
           "$notify": {
             "count": 1,
@@ -35211,6 +36216,20 @@
       "repository": "blackmatrix7/ios_rule_script",
       "ref": "master"
     },
+    "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/magic.json": {
+      "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/magic.json",
+      "final_url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/magic.json",
+      "checked_at": "2026-12-13T06:11:59+00:00",
+      "attempts": 1,
+      "http": 404,
+      "mime": "text/plain",
+      "status": "http-error",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed",
+      "repository": "ddgksf2013/Scripts",
+      "ref": "master"
+    },
     "https://raw.githubusercontent.com/demo2099/jscool/master/Task/yubaSign.js": {
       "url": "https://raw.githubusercontent.com/demo2099/jscool/master/Task/yubaSign.js",
       "final_url": "https://raw.githubusercontent.com/demo2099/jscool/master/Task/yubaSign.js",
@@ -35253,6 +36272,13 @@
       "fixed_commit": false,
       "license": "unconfirmed"
     },
+    "unresolved:272aff1bc2ec36de7a2d7782": {
+      "url": "unresolved:272aff1bc2ec36de7a2d7782",
+      "status": "policy-blocked",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
     "unresolved:2e27a62bdab3ec83ed474cca": {
       "url": "unresolved:2e27a62bdab3ec83ed474cca",
       "status": "policy-blocked",
@@ -35260,8 +36286,15 @@
       "fixed_commit": false,
       "license": "unconfirmed"
     },
-    "unresolved:45f69f5f59f4111c72d59c74": {
-      "url": "unresolved:45f69f5f59f4111c72d59c74",
+    "unresolved:6c553914d2d253ee64559059": {
+      "url": "unresolved:6c553914d2d253ee64559059",
+      "status": "policy-blocked",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "unresolved:93715fd633e183cb04ec9cde": {
+      "url": "unresolved:93715fd633e183cb04ec9cde",
       "status": "policy-blocked",
       "depth": 2,
       "fixed_commit": false,
@@ -35311,6 +36344,13 @@
     },
     "unresolved:e95bbdc51fa9675aba6ac640": {
       "url": "unresolved:e95bbdc51fa9675aba6ac640",
+      "status": "policy-blocked",
+      "depth": 2,
+      "fixed_commit": false,
+      "license": "unconfirmed"
+    },
+    "unresolved:f18439ae772f5eef716f1aa0": {
+      "url": "unresolved:f18439ae772f5eef716f1aa0",
       "status": "policy-blocked",
       "depth": 2,
       "fixed_commit": false,

@@ -12,7 +12,7 @@
   "6": {
     "risk": "H",
     "finding": "L38 阻断支付宝子域，L4100 拦截青少年状态。L3224 开屏返回 200，#5 L4821 返回 404。L5080 的游戏时光脚本与 #5 L8434 相同；其中 #5 受插件参数控制。",
-    "snapshot_sha256": "5d25ef74578b49391c5cb618d914f8cca56f29416ebcaa3d00944bf1c86f90a4"
+    "snapshot_sha256": "63e2db4f9abfa2ac5cdaefc83492ff5093694ffe1a0ed25ccde74bc359899132"
   },
   "7": {
     "risk": "M",
@@ -146,8 +146,8 @@
   },
   "94": {
     "risk": "M",
-    "finding": "上游 L24 起处理多个首页展示接口；关联 netease.adblock.js 的 AST 路径未验证。须区分空响应、正常翻页与异常结构。",
-    "snapshot_sha256": "7fda26aa93244e379969220ff361221e420f42b12fbf838b17c972ed3b6da75f"
+    "finding": "上游 L24 起处理多个首页展示接口。netease.adblock.js 第 5 行含函数外 return，普通脚本文法失败，CommonJS 包裹解析通过。须验证 Loon 加载行为、异常结构和翻页。",
+    "snapshot_sha256": "7b0fb05bcb0e0e8c26a639baadb27a03823d3c302ba3fa039dceb9f12d923413"
   },
   "95": {
     "risk": "H",

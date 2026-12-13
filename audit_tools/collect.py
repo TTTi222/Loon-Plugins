@@ -11,6 +11,9 @@ from audit_tools.inspect_source import evidence_url, inspect
 
 PASSIVE = {"runtime-literal", "metadata"}
 SELF = "https://raw.githubusercontent.com/TTTi222/Loon-Plugins/main/"
+ALTERNATIVES = {
+    "52": "https://github.com/Biliverse/Enhanced/releases/download/v0.6.4/Biliverse.Enhanced.plugin",
+}
 
 
 def syntax(data):
@@ -77,21 +80,32 @@ def examine(url, record):
                 node["checkout_comparison"] = "different"
     if data is None:
         return node, []
-    info = inspect(node.get("final_url") or url, data, node.get("mime", ""))
+    base = node.get("final_url") or url
+    if base.startswith("https://release-assets.githubusercontent.com/"):
+        base = url
+    parser = digest(b"".join((ROOT / "audit_tools" / file).read_bytes()
+                             for file in ("inspect_source.py", "js_facts.cjs", "collect.py", "fetch.py")))
+    cache_key = digest((parser + base + node.get("mime", "") + digest(data)).encode())
+    path = CACHE / "parsed" / (cache_key + ".json")
+    if path.is_file():
+        cached = json.loads(path.read_text("utf8"))
+        return dict(node, **cached["info"]), cached["features"]
+    info = inspect(base, data, node.get("mime", ""))
     features = info.pop("features")
+    if info["format"] == "javascript":
+        info["node_check"] = syntax(data)
+        javascript_facts(base, info, data)
+    if info.get("ast_status") != "unavailable" and info.get("node_check") != "parser-unavailable":
+        save(path, {"features": features, "info": info})
     node.update(info)
-    node.setdefault("source_basis", "download")
-    if node["format"] == "javascript":
-        node["node_check"] = syntax(data)
-        javascript_facts(url, node, data)
     return node, features
 
 
 def collect(network=False, fresh=False):
     CACHE.mkdir(exist_ok=True)
     index_path = CACHE / "index.json"
-    index = json.loads(index_path.read_text("utf8")) if index_path.exists() and not fresh else {}
-    queue = set(roots())
+    index = json.loads(index_path.read_text("utf8")) if index_path.exists() else {}
+    queue = set(roots()) | set(ALTERNATIVES.values())
     nodes, facts = {}, {}
     for depth in range(MAX_DEPTH + 1):
         wave = sorted(queue - nodes.keys())
@@ -99,18 +113,24 @@ def collect(network=False, fresh=False):
             break
         todo = wave[:max(0, MAX_NODES - len(nodes))]
         if network:
-            batch([u for u in todo if allowed(u)], index)
+            batch([u for u in todo if allowed(u)], index, refresh=fresh)
         queue = set()
         for url in wave:
             fallback = "node-budget" if url not in todo else "not-fetched" if allowed(url) else "policy-blocked"
             node, features = examine(url, index.get(url, {"url": url, "status": fallback}))
+            if node.get("format") == "html-response":
+                raw_path = re.fullmatch(r"https://github\.com/([\w.-]+/[\w.-]+)/(?:blob|tree)/(.+\.js)", url)
+                if raw_path:
+                    raw_url = "https://raw.githubusercontent.com/" + raw_path[1] + "/" + raw_path[2]
+                    if allowed(raw_url):
+                        node["edges"].append(dict(kind="source-alternative", target=raw_url, line=None))
             node["depth"] = depth
             node["fixed_commit"] = bool(re.match(r"https://(?:raw\.githubusercontent\.com/[^/]+/[^/]+/|github\.com/[^/]+/[^/]+/raw/)[0-9a-f]{40}/", url))
             nodes[url], facts[url] = node, features
             queue.update(e["target"] for e in node.get("edges", []) if e["kind"] not in PASSIVE)
     for u in sorted(queue - nodes.keys()):
         nodes[u] = dict(url=u, status="depth-limit")
-    save(CACHE / "graph.json", {"supplemental": EXTRA, "nodes": nodes})
+    save(CACHE / "graph.json", {"supplemental": EXTRA, "alternatives": ALTERNATIVES, "nodes": nodes})
     save(CACHE / "features.json", facts)
     print(len(nodes), dict(Counter(v.get("format", v["status"]) for v in nodes.values())))
 

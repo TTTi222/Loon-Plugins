@@ -58,9 +58,11 @@ def conflicts(features, items, extras):
             kind = "different-definition"
             policies = {r[3] for r in refs}
             explicit = policies - {"INHERIT", "OTHER", ""}
-            if len({r[2] for r in refs}) == 1:
+            if section.startswith("endpoint-") and len({r[3] for r in refs if r[3].startswith("reject-")}) > 1:
+                kind = "different-rejection-status"
+            elif len({r[2] for r in refs}) == 1:
                 kind = "identical-definition"
-            elif len(explicit) > 1:
+            elif section == "route" and len(explicit) > 1:
                 kind = "different-explicit-policy"
             elif "INHERIT" in policies:
                 kind = "check-inherited-policy"
@@ -112,6 +114,9 @@ def render():
         if why == "non-public DNS address" and urlsplit(url).hostname == "loon.103516.xyz":
             why = "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
         finding = review["finding"] if current else why
+        if ident == 52 and not observed and graph.get("alternatives", {}).get("52") in nodes:
+            alternative = nodes[graph["alternatives"]["52"]]
+            finding += "。作者更名为 Biliverse.Enhanced.plugin，另查 v0.6.4（" + reason(alternative) + "），独立记录于 alternatives。旧安装项及其设置迁移仍待验证。"
         if not observed and ident in (12, 109, 20, 21, 13, 23, 25):
             finding += {12: "；Cookie 任务保持禁用", 109: "；银行解密、支付与认证数据流未知，测试配置不启用",
                         20: "；转换器正文和执行依赖未知", 21: "；转换器正文和执行依赖未知", 13: "；DNS 防泄漏策略及 PROXY 映射未知",
@@ -137,7 +142,7 @@ def render():
         security += [f"## {ident}. {x['category']} · {Path(urlsplit(url).path).name}", "",
                      f"{status}（{why}）。{risk}。{action}。直接依赖 {row['unique_direct_dependencies']} 个，递归链含入口有 {len(pending)} 个获取或解析缺口。", "", finding, ""]
         perms.append(f"|{ident}|关闭|关闭|关闭|关闭|关闭|{scope}|{finding}|")
-        sensitive = [d for d in domains if re.search(r"bank|alipay|tenpay|unionpay|passport|oauth|login|auth|push\.apple", d, re.I)]
+        sensitive = [d for d in domains if re.search(r"bank|alipay|tenpay|unionpay|passport|oauth|login|auth|appleid|idmsa|weixin|push\.apple", d, re.I)]
         mitm.append(f"|{ident}|{len(domains) if observed else '未知'}|{sum('*' in d or d.startswith('-') for d in domains) if observed else '未知'}|{', '.join(sensitive[:4]) or '—'}|")
         for d, n in domains.items():
             by_domain[d].append([ident, n])

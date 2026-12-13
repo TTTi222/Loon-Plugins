@@ -6,11 +6,11 @@
 |---:|---:|---:|---|
 |1|未知|未知|—|
 |2|未知|未知|—|
-|3|437|40|creditcardapp.bankcomm.com, zjmbank.js96008.com, creditcardapp.bankcomm.cn|
+|3|437|40|creditcardapp.bankcomm.com, zjmbank.js96008.com, creditcardapp.bankcomm.cn, weixin110.qq.com|
 |4|未知|未知|—|
 |5|967|67|mres.aibank.com, cdnmobibank.bankofbeijing.com.cn, mobile.cebbank.com, yghsh.cebbank.com|
 |6|1282|118|ccmsupport-sz.tenpay.com, cdn-xyk-app.bankofbeijing.com.cn, cdn.jlbank.com.cn, cdnmobibank.bankofbeijing.com.cn|
-|7|53|1|image.mybank.icbc.com.cn, login-service.mobile-bank.psbc.com, jzts.cmpassport.com|
+|7|53|1|image.mybank.icbc.com.cn, mp.weixin.qq.com, weixin110.qq.com, login-service.mobile-bank.psbc.com|
 |8|未知|未知|—|
 |9|未知|未知|—|
 |10|3|1|—|
@@ -98,7 +98,7 @@
 |92|未知|未知|—|
 |93|未知|未知|—|
 |94|1|1|—|
-|95|35|3|—|
+|95|35|3|mp.weixin.qq.com|
 |96|未知|未知|—|
 |97|未知|未知|—|
 |98|6|4|—|

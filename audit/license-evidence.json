@@ -270,5 +270,19 @@
     "ref": "main",
     "evidence": "https://api.github.com/repos/zmqcherish/proxy-script/license?ref=main",
     "http": 404
+  },
+  {
+    "repository": "Biliverse/Enhanced",
+    "ref": "v0.6.4",
+    "evidence": "https://api.github.com/repos/Biliverse/Enhanced/license?ref=v0.6.4",
+    "http": 200,
+    "spdx": "Apache-2.0",
+    "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+  },
+  {
+    "repository": "demo2099/jscool",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/demo2099/jscool/license?ref=master",
+    "http": 451
   }
 ]

@@ -40,7 +40,10 @@ def check(source):
 if __name__ == "__main__":
     graph = json.loads((CACHE / "graph.json").read_text("utf8"))["nodes"]
     sources = sorted({r for u in graph if (r := repo_ref(u))})
+    previous = CACHE / "licenses.json"
+    rows = json.loads(previous.read_text("utf8")) if previous.exists() else []
+    seen = {(row["repository"], row["ref"]) for row in rows}
     with ThreadPoolExecutor(max_workers=4) as pool:
-        rows = list(pool.map(check, sources))
+        rows.extend(pool.map(check, [source for source in sources if source not in seen]))
     save(CACHE / "licenses.json", rows)
     print(len(rows), "repository refs checked")

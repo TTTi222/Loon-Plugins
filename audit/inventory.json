@@ -18,6 +18,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -40,6 +42,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -62,6 +66,8 @@
     "unique_transitive_including_direct": 29,
     "blocked_or_unparsed": 4,
     "source_sha256": "9a3443554fe38d94c1b65d648c89f408c87574c674d4a7f4550c758d5d75639b",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L33–35 起混合跨 App 开屏与金融资讯接口；原始 QX 声明数百个解密域，无法据此确定设备转换产物及命中顺序。"
   },
@@ -84,6 +90,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -104,8 +112,10 @@
     "disposition": "保留合集独有功能记录，仅拆出游戏时光与广电开屏",
     "unique_direct_dependencies": 92,
     "unique_transitive_including_direct": 100,
-    "blocked_or_unparsed": 10,
+    "blocked_or_unparsed": 9,
     "source_sha256": "6bea2ff7310844ef142a5edd6d207e6a8ec423bd865fab38955ec56e5a98240e",
+    "license": "GPL-3.0",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "L3294 阻断支付服务子域，L4643 改写青少年模式响应，L8148–8149 接触支付服务商域名。L4821 的开屏响应码与 #6 不同。只提取逐接口验证的普通去广告功能。"
   },
@@ -125,9 +135,11 @@
     "device": "untested",
     "disposition": "保留合集独有功能记录，仅拆出游戏时光与广电开屏",
     "unique_direct_dependencies": 126,
-    "unique_transitive_including_direct": 139,
-    "blocked_or_unparsed": 17,
+    "unique_transitive_including_direct": 138,
+    "blocked_or_unparsed": 15,
     "source_sha256": "16a0d480c5569530d1f094cb9a326afbf0ad2f690687f6390431cbe20ffdf401",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L38 阻断支付宝子域，L4100 拦截青少年状态。L3224 开屏返回 200，#5 L4821 返回 404。L5080 的游戏时光脚本与 #5 L8434 相同；其中 #5 受插件参数控制。"
   },
@@ -150,6 +162,8 @@
     "unique_transitive_including_direct": 10,
     "blocked_or_unparsed": 0,
     "source_sha256": "d130e6e8f7084a73d94e9e29b8cc9adf0fece241445521d9cf117bd5558a4a5f",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L11 将 12306 广告域指定直连，L17 拒绝公共 DNS 端点。DNS 与 HTTP 净化是两种独立效果，需与主配置的分流顺序一起测。"
   },
@@ -172,6 +186,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -194,6 +210,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -216,6 +234,8 @@
     "unique_transitive_including_direct": 11,
     "blocked_or_unparsed": 5,
     "source_sha256": "e0587a78c61416a1d7644ff49abd420779e34d0025032555fe110adacf0e3c49",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L11 强制 HTTP 引擎，L14 限制 QUIC，L17–18 既修改索引页又处理动态转换；与 #14 的索引页及 #22 的转换路由均有交集。脚本超时上限 300 秒。"
   },
@@ -238,6 +258,8 @@
     "unique_transitive_including_direct": 89,
     "blocked_or_unparsed": 17,
     "source_sha256": "7bc58cb51e704ef14c3cb8cc6a224a927b2464cf539513ea85e9254296a23b10",
+    "license": "GPL-3.0",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "L71–79 拦截登录相关请求。依赖 acfun.cookie.js L5–18 将请求头 Cookie、访问令牌写入存储，成功分支记录凭证值；apktw.cookie.js L6–12 保存请求体、URL 和部分请求头。保持禁用并避免分享旧日志。未证明这些值已外传。"
   },
@@ -260,6 +282,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN；Cookie 任务保持禁用"
   },
@@ -282,6 +306,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403；DNS 防泄漏策略及 PROXY 映射未知"
   },
@@ -304,6 +330,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "626fde92f23b1ffb89b3b4bfafe6490ecedf7d588444a6c7b8d4ad348b30b639",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "L15 对索引页响应正文作字符串替换，L18 解密 ddgksf2013.top。依赖网页结构，与 #10 的网页增强叠加时顺序敏感。"
   },
@@ -326,6 +354,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "26f77fd2d9111862e708805bbe8dc2c68efaa035aeaf4cecfaaf0fa0fd0cda64",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "上游 L17 重复列出一个域，L19–24 是一项按键清理和五项启动请求拦截。IDaily 候选用四个主机、零外部执行依赖覆盖这些已知接口，转换参数仍缺失。"
   },
@@ -348,6 +378,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -370,6 +402,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -392,6 +426,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -414,6 +450,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -436,6 +474,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403；转换器正文和执行依赖未知"
   },
@@ -458,6 +498,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN；转换器正文和执行依赖未知"
   },
@@ -480,6 +522,8 @@
     "unique_transitive_including_direct": 13,
     "blocked_or_unparsed": 5,
     "source_sha256": "5c3db8f3e90542e7588bc2b5a26ba87f83b513ccb0196a332345b787662f057b",
+    "license": "GPL-3.0",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "L16 使用 PROXY，L19–25 声明前端、重写、规则集和脚本转换四类入口。Rewrite-Parser.js 和 rule-parser.js 的 AST 含动态求值与非静态目标网络调用；固定外层插件无法固定实际转换输入。"
   },
@@ -502,6 +546,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN；绕过代理与 TUN 的范围未知"
   },
@@ -524,6 +570,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -546,6 +594,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403；HTTPDNS 拦截范围未知"
   },
@@ -568,6 +618,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -590,6 +642,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -612,6 +666,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -634,6 +690,8 @@
     "unique_transitive_including_direct": 3,
     "blocked_or_unparsed": 0,
     "source_sha256": "eec2c8e4004dd0b0b4753369a5bd108f02519e0597bdea64962ccc0d38cc612e",
+    "license": "MIT",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "上游含 Spotify 请求头及响应体处理，#31 另有原生插件。参数和转换输出缺失，不能直接断定两个安装项等价。"
   },
@@ -656,6 +714,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -678,6 +738,8 @@
     "unique_transitive_including_direct": 2,
     "blocked_or_unparsed": 0,
     "source_sha256": "27e8f730a3c908a9927622458fc46284a86b34e104cf71007f74496699c27320",
+    "license": "MIT",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "L7 删除缓存校验头，L13–14 分别处理请求与响应。spotify-proto.js 包含动态函数和通知接口；打包库中存在调用不证明每次请求均走该分支。"
   },
@@ -700,6 +762,8 @@
     "unique_transitive_including_direct": 5,
     "blocked_or_unparsed": 0,
     "source_sha256": "0de798497434a6760557357f4c8846ee8ad547a3706f238cce356c40d98ee146",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "插件头 L2 明示会员权限修改，和歌曲界面清理混合。只保留普通去广告功能需求记录，整个插件不入候选。"
   },
@@ -722,6 +786,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "002359e4eb2a5a98456ea7b05c4fa4cf0259580bfa737d249710370be54202f4",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "L7–10 将旧账号路径重定向到另一命名空间，虽只匹配特定路径，MITM 声明覆盖 GitHub 与 Raw 共享主机；会改变后续源码供应方。"
   },
@@ -744,6 +810,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -766,6 +834,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -788,6 +858,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -810,6 +882,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -832,6 +906,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -854,6 +930,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "4723bc2236835eea0a8b79529c832a9af1cfd37fa1b160becb3a4b51f9067cd5",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "JS 注释内嵌配置与执行正文要分别看。L36 依赖请求体 JSON 和广告位字段以生成响应；缺少非 JSON、未知位及实际转换动作的设备验证。"
   },
@@ -876,6 +954,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -898,6 +978,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -920,6 +1002,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -942,6 +1026,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -964,6 +1050,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "222e78e95c2a7ee5bf1e4c3b5b98d26b17e9b281a812d320d69ba5e3fbfe917d",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L21 挂在会员信息接口而非独立广告端点，且依赖外部 BaiduCloud.js。变速与会员标志关系未独立验证，排除整体迁移。"
   },
@@ -986,6 +1074,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1008,6 +1098,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1030,6 +1122,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1052,6 +1146,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1074,6 +1170,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "00615ce6dfae37cdc5e55ae791c9353a3fb6f981d895a6fbd0b53caaaf129ecd",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "上游注释 L4–5 涉及码流和会员接口，正文从 L16 起混淆且有动态执行线索。交接仅有 JS URL，未解混淆或迁移解锁逻辑。"
   },
@@ -1096,6 +1194,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "2fdc54b1c7acd53df4ac5379485df8c50834859eed20a8b590de2da0df217ac6",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "上游广告拦截示例与混淆 JS 同文件；注释中可见入口不能证明非公开执行分支的效果，实际转换结果缺失。"
   },
@@ -1116,8 +1216,10 @@
     "disposition": "保留原项，候选不启用",
     "unique_direct_dependencies": 3,
     "unique_transitive_including_direct": 4,
-    "blocked_or_unparsed": 2,
+    "blocked_or_unparsed": 1,
     "source_sha256": "d473481f4d566cb5187ddaed46cb3e80ee432f2101fe0cc7f6ea09fec3d622f8",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L14–32 多个配置开关作用不同，L66 起的请求和响应指向版本化 bundle。所取版本是 latest 的一次解析，需按开关验证推荐、直播、跟踪和分页。"
   },
@@ -1140,8 +1242,10 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
-    "finding": "HTTP 404"
+    "finding": "HTTP 404。作者更名为 Biliverse.Enhanced.plugin，另查 v0.6.4（manifest），独立记录于 alternatives。旧安装项及其设置迁移仍待验证。"
   },
   {
     "id": 53,
@@ -1162,6 +1266,8 @@
     "unique_transitive_including_direct": 6,
     "blocked_or_unparsed": 0,
     "source_sha256": "c1994302e2eb5f941d5fbfe0c2d46a40b6cd3435d6c59d201b35539ca7aa8541",
+    "license": "GPL-3.0",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "L42 直接改写青少年模式状态，L46–49 同时调整 DNS、直播 tracker 和支付字段；L60–66 改写请求或响应。候选排除这些功能。"
   },
@@ -1184,6 +1290,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1206,6 +1314,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1228,6 +1338,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "bed409e93bba662cb18bdccfa94623e8cdc77ceecc4f877a684dda20a8d083ff",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "上游 L22、24 分别拦截车来了信息流广告位和页面。小程序与 App 流量范围需独立验证；上游不是已安装的 Loon 插件正文。"
   },
@@ -1250,6 +1362,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "acb0c03036c5b6b199693558406d872a3209b583cc63338cc9acb4c9614e816f",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "L13、15 拒绝搜索发现及热点请求，L18 仅声明一个主机，无外部脚本。候选将 URL 限为精确文件名，对后缀相似的正常请求放行。"
   },
@@ -1272,6 +1386,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1294,6 +1410,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1316,6 +1434,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1338,6 +1458,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1360,6 +1482,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1382,6 +1506,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1404,6 +1530,8 @@
     "unique_transitive_including_direct": 2,
     "blocked_or_unparsed": 0,
     "source_sha256": "d0c1caf909e3e9151ec890eb31bc14dc28b34c49d6c8a1ef42c147cd949564b3",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "上游 L24 拦截高德开屏，L26 起还处理推荐等接口。导航、定位和路线独有功能需保留，仅凭同类名称不能与其他高德条目合并。"
   },
@@ -1426,6 +1554,8 @@
     "unique_transitive_including_direct": 2,
     "blocked_or_unparsed": 1,
     "source_sha256": "a1a54ed81da9eb136d6a11b58d0ae19e0f02cf11aee2b2a5ec771bd2bc4a2b43",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "插件 L15–18 覆盖密钥和业务正文。easybike-ad 脚本 L9–11、103–123 读取密钥版本和指纹，写入本机存储，保留至多四条；L163–201 关联请求上下文，L450–477 处理并重写响应。存储、通知与正文暴露均有源码证据，未取得外传证据。排除密钥链路。"
   },
@@ -1448,6 +1578,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1470,6 +1602,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1492,6 +1626,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1514,6 +1650,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1536,6 +1674,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1558,6 +1698,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1580,6 +1722,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1602,6 +1746,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1624,6 +1770,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "f66b030d46b2f399acfd47b3939896e4fb99acb299252c22362394bf20f6ad99",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "原清单禁用。L17 起包含域名拦截，L28 附近的脚本匹配跨多个业务接口；保留禁用，会员逻辑不入候选。"
   },
@@ -1646,6 +1794,8 @@
     "unique_transitive_including_direct": 3,
     "blocked_or_unparsed": 0,
     "source_sha256": "6541ac8825985eb1873cb4f4fb31d0e2907c1fdd713e16fa87aee4f39229f68f",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "插件头 L1–5 明示会员解锁，混合普通拦截与脚本；L140 使用 Surge 风格 %APPEND% 通配解密域。不可据此认定 Loon 已加载该域。"
   },
@@ -1668,6 +1818,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1690,6 +1842,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "6a990666658222e9cf80f5c7f47185560e1feeb452b35110e610525d63f2acd8",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "上游头部及 L4 指向会员与视频源处理，缺转换输出。保留来源记录，排除会员改写。"
   },
@@ -1712,6 +1866,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1734,6 +1890,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1756,6 +1914,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "8cc228de3487f79295c54d7ca46c7e802518c159fba1531b09aef2791afcc75f",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "L8 起含 HTTPDNS、固定 IP 与通配域拦截，L60 起使用固定提交的 MT.js。该脚本 L115–139 解析响应 JSON，变化时返回新正文；未变化时放行。HTTPDNS 影响与界面清理需分测。"
   },
@@ -1778,6 +1938,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1800,6 +1962,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1822,6 +1986,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1844,6 +2010,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1866,6 +2034,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1888,6 +2058,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "4754b7eeffc2c73b61b8abc23e4a2c3a51c3fdf63f1c374277c97625c6f0a150",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "上游 L21–41 同时拦广告、位置与域名调度并筛选曲目；阻断定位和网络配置会改变普通功能，不能把整组当作纯广告处理。"
   },
@@ -1910,6 +2082,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1932,6 +2106,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -1954,6 +2130,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "faa5cd7418483a4aabd431229e3bf172a0a016fdd8cee52528b04748368e08c4",
+    "license": "unconfirmed",
+    "upstream_ref": "main",
     "review_scope": "selected-logic",
     "finding": "插件 L7–8 拦域，五个脚本钩子共用一个正文处理器。Txvideoad 脚本 L710–726 修改 QUIC、预解析和 HTTPDNS，L759–785 按域处理二进制或文本，异常放行；版本文件名中的摘要不能阻止 main 漂移。"
   },
@@ -1976,6 +2154,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -1998,6 +2178,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2020,6 +2202,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2042,6 +2226,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2061,11 +2247,13 @@
     "device": "untested",
     "disposition": "保留原项，候选不启用",
     "unique_direct_dependencies": 1,
-    "unique_transitive_including_direct": 3,
-    "blocked_or_unparsed": 3,
+    "unique_transitive_including_direct": 2,
+    "blocked_or_unparsed": 1,
     "source_sha256": "3d09d41ed78536e091612afd10fc471455ae82b274bbbf2f0b37399078e1677b",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
-    "finding": "上游 L24 起处理多个首页展示接口；关联 netease.adblock.js 的 AST 路径未验证。须区分空响应、正常翻页与异常结构。"
+    "finding": "上游 L24 起处理多个首页展示接口。netease.adblock.js 第 5 行含函数外 return，普通脚本文法失败，CommonJS 包裹解析通过。须验证 Loon 加载行为、异常结构和翻页。"
   },
   {
     "id": 95,
@@ -2086,6 +2274,8 @@
     "unique_transitive_including_direct": 2,
     "blocked_or_unparsed": 0,
     "source_sha256": "6259647585e993f4b28897e8cba3b96366a775ed8f897b87d6cf8547e7ae28f0",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "上游 L24 声明微信及第三方小程序域，L33 处理公众号正文，L35、37 运行外部脚本；后一条模式可跨主机匹配。应按应用拆解，避开登录和支付。"
   },
@@ -2108,6 +2298,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2130,6 +2322,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2152,6 +2346,8 @@
     "unique_transitive_including_direct": 3,
     "blocked_or_unparsed": 0,
     "source_sha256": "9cc47e68231ae05324f50eea108e0f1e5175fa2cfeeb6c8bae241db1556b038a",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "L121–123 包含微博内容容器的脚本处理及拒绝动作。匹配范围会影响普通时间线与详情；当前设备参数和真实返回结构缺失。"
   },
@@ -2174,6 +2370,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2196,6 +2394,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2218,6 +2418,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2240,6 +2442,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "6112a98d133ccd602b6906e05c811f402ee1902a15b56397db9ebdde8d4321d1",
+    "license": "unconfirmed",
+    "upstream_ref": "master",
     "review_scope": "selected-logic",
     "finding": "L22 还有与闲鱼接口不同的域名规则，L25–43 修改开屏、发现、搜索、购物推荐等响应。未取得全部同类来源，无法证实完整替换。"
   },
@@ -2262,6 +2466,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2284,6 +2490,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2306,6 +2514,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "46c96fb5b9b640d2b51a0b6562b91237116c523bdca8ff3b17318c30799ab19e",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L20 起处理搜索与笔记，L43 同时拦截青少年状态。注释内还有 UDP 建议，未据此改全局配置；仅记录正常净化需求。"
   },
@@ -2328,6 +2538,8 @@
     "unique_transitive_including_direct": 1,
     "blocked_or_unparsed": 0,
     "source_sha256": "fe73a7498fa584a3630be36415de346a1808042b42b51224f71ea92a2630e579",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "L15 将响应脚本挂在登录用户信息接口，描述明确涉及会员解锁。登录信息处理风险与普通云盘广告分开，排除整体迁移。"
   },
@@ -2350,6 +2562,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2372,6 +2586,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2394,6 +2610,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN；银行解密、支付与认证数据流未知，测试配置不启用"
   },
@@ -2416,6 +2634,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2438,6 +2658,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2460,6 +2682,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2482,6 +2706,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2504,6 +2730,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2526,6 +2754,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "HTTP 403"
   },
@@ -2548,6 +2778,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "2406f0ed66b91415a46efb2b9c8d7b840d3f721310cf102f1f43840c783262da",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "上游示例含固定 IP 拒绝，JS 正文有混淆与动态执行信号；无法从文件名推断实际数据流，暂缓。"
   },
@@ -2570,6 +2802,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   },
@@ -2592,6 +2826,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 0,
     "source_sha256": "acaee8a8f1fd6313c2894d81b62b60e8c88c86136814df8abf75a29257fef644",
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "selected-logic",
     "finding": "上游 L20–22 分别处理开屏、海报栏目和导航子菜单。#5 L7777 与 #6 L3781 也处理同一开屏；两项菜单筛选仅在本次比对的 #118 中查到。ChinaBroadnet 候选保留三项并为不符结构放行。"
   },
@@ -2614,6 +2850,8 @@
     "unique_transitive_including_direct": 0,
     "blocked_or_unparsed": 1,
     "source_sha256": null,
+    "license": "unconfirmed",
+    "upstream_ref": null,
     "review_scope": "unverified",
     "finding": "源域未解析到公网地址；本轮独立 A/AAAA 查询返回 NXDOMAIN"
   }
