@@ -1,0 +1,15 @@
+#!name = 京东（候选）
+#!desc = 处理启动、素材广告请求及广告交换路径，限定 functionId 完整值。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:354,355 5:5531,5532 6:3895
+# 不覆盖京东金融、订单、首页布局。选择空 200，不返回伪图片。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/api\.m\.jd\.com\/client\.action[?](?:[^&#]*&)*functionId=(?:start|queryMaterialAdverts)(?:&|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/bdsp-x\.jd\.com\/adx(?:[\/?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/dsp-x\.jd\.com\/adx(?:[\/?]|$)/i then reject(200)
+
+[MitM]
+hostname = api.m.jd.com, bdsp-x.jd.com, dsp-x.jd.com

@@ -1,0 +1,17 @@
+#!name = 小红书（候选）
+#!desc = 清理开屏广告组、明确标记赞助的首页卡片及广告接口。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:8555,8560 6:5033,5217 105:31,32,40
+# 保留直播、商品、笔记、青少年状态和下载限制。只处理 edith 与 rec。
+
+[Rewrite]
+response if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v[0-9]+\/system_service\/splash_config\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data.ads_groups | type) == "array" then .data.ads_groups = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v6\/homefeed\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data | type) == "array" then .data |= map(select(if type == "object" then (.ads_info | type) != "object" else true end)) else . end) catch $input_doc`)
+request if ${url} ~= /^https?:\/\/edith\.xiaohongshu\.com\/api\/sns\/v[0-9]+\/(?:tag\/)?ads\/?(?:[?]|$)/i then reject(200)
+response if ${url} ~= /^https?:\/\/rec\.xiaohongshu\.com\/api\/sns\/v6\/homefeed\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.data | type) == "array" then .data |= map(select(if type == "object" then (.ads_info | type) != "object" else true end)) else . end) catch $input_doc`)
+request if ${url} ~= /^https?:\/\/rec\.xiaohongshu\.com\/api\/sns\/v[0-9]+\/(?:tag\/)?ads\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = edith.xiaohongshu.com, rec.xiaohongshu.com

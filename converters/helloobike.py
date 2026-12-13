@@ -1,13 +1,6 @@
 #!/usr/bin/env python3
 """HelloBike QX -> Loon; strict routes and fail-open runtime compatibility."""
-import hashlib
-import json
-import os
-from pathlib import Path
 import re
-import subprocess
-import tempfile
-from urllib.request import Request, urlopen
 
 UPSTREAM = "ZenmoFeiShi/Qx"
 HOSTS = {"api.hellobike.com", "taxiapi.hellobike.com", "marketingapi.hellobike.com",
@@ -26,13 +19,6 @@ REJECT_SAMPLES = [
     "https://tm.sigmob.cn/waterfall/v1",
     "https://mi.gdt.qq.com/gdt_mview.fcg",
 ]
-
-def get(url):
-    with urlopen(Request(url, headers={"User-Agent": "Loon-Plugins-sync"}), timeout=45) as r:
-        data = r.read(2_000_001)
-    if not data or len(data) > 2_000_000:
-        raise ValueError("Invalid upstream file size")
-    return data.decode("utf-8-sig")
 
 # Use local persistent storage only. Never clear the global store.
 # Loon does not document QX sessionIndex; original direct request-body fallback
@@ -124,58 +110,6 @@ def convert(source, js_url):
     return "\n".join(headers + ["# Loon: safe pass-through when request context is unavailable.", "", "[Rewrite]"] + rewrites +
                      ["", "[Script]"] + scripts + ["", "[MITM]", "hostname = " + ", ".join(hosts), ""])
 
-def main():
-    ref = subprocess.check_output(["git","ls-remote","--exit-code",f"https://github.com/{UPSTREAM}.git","refs/heads/main"],text=True,timeout=45).strip()
-    commit, branch = ref.split()
-    if branch != "refs/heads/main" or not re.fullmatch(r"[a-f0-9]{40}",commit):
-        raise ValueError("Invalid upstream revision")
-    base = f"https://raw.githubusercontent.com/{UPSTREAM}/{commit}"
-    js = adapt_js(get(base + "/easybike-ad.js"))
-    digest = hashlib.sha256(js.encode()).hexdigest()
-    rel = f"scripts/easybike-ad-{digest[:20]}.js"
-    repo = os.environ.get("GITHUB_REPOSITORY","TTTi222/Loon-Plugins")
-    plugin = convert(get(base + "/helloobike.snippet"),f"https://raw.githubusercontent.com/{repo}/main/{rel}")
-    with tempfile.TemporaryDirectory() as tmp:
-        path = Path(tmp)/"hello.js"
-        path.write_text(js,encoding="utf-8")
-        subprocess.run(["node","--check",str(path)],check=True)
-        test = Path(tmp)/"test.cjs"
-        test.write_text(r"""
-const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict');
-const js=fs.readFileSync(process.argv[2],'utf8'), store=new Map();
-function run(req,res) {
-  const results=[];
-  vm.runInNewContext(js,{$request:req,$response:res,$done:x=>results.push(x),
-    $persistentStore:{read:k=>store.get(k),write:(v,k)=>{if(v===undefined)store.delete(k);else store.set(k,v);return true;}},
-    $notification:{post(){}},console:{log(){}}},{timeout:4000});
-  assert.equal(results.length,1);
-  return results[0];
-}
-const api='https://api.hellobike.com/api';
-const req={url:api,method:'POST',headers:{},body:JSON.stringify({action:'homepage.startup.popupWindow'})};
-const body=JSON.stringify({code:0,data:[{popupWindowType:'marketAd',popupWindowData:{}},{popupWindowType:'keep',popupWindowData:{}}]});
-assert.equal(Object.keys(run(req,undefined)).length,0);
-const result=run(req,{status:200,body});
-assert.equal(typeof result.body,'string');
-assert.equal(JSON.parse(result.body).data.length,1);
-assert.equal(JSON.parse(result.body).data[0].popupWindowType,'keep');
-assert.equal(Object.keys(run({...req,body:undefined},{status:200,body})).length,0);
-assert.equal(Object.keys(run(req,{status:500,body})).length,0);
-assert.equal(Object.keys(run(req,{status:200,body:'invalid'})).length,0);
-const echo=run({url:'https://resource.51downapp.cn/f414fbc17c411b4e986ba8891c738a49.json?md5=e5230c919f7e3f3af3256161fbfaa0e2&hbe_qx_ui=1.3',method:'GET',headers:{}},undefined);
-assert.equal(echo.response.status,200);
-assert.ok(JSON.parse(echo.response.body));
-console.log('Mock tests passed: request, popup cleanup, missing context, HTTP error, invalid data, echo');
-""",encoding="utf-8")
-        subprocess.run(["node",str(test),str(path)],check=True)
-    print("Static checks passed: 4 rewrites, 5 scripts, 10 MITM hosts",commit)
-    if os.environ.get("PUBLISH_AUTHORIZED") != "true":
-        print("Dry run only")
-        return
-    for name, content in [(rel,js),("plugins/helloobike.lpx",plugin),("plugins/helloobike.version.json",json.dumps({"upstream":UPSTREAM,"commit":commit,"sha256":digest,"limitations":"request body required for direct correlation; no invented sessionIndex"},indent=2)+"\n")]:
-        dest=Path(name)
-        dest.parent.mkdir(parents=True,exist_ok=True)
-        dest.write_text(content,encoding="utf-8")
-
-if __name__=="__main__":
-    main()
+if __name__ == "__main__":
+    from audit_local import check
+    check("helloobike")

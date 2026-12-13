@@ -1,0 +1,14 @@
+#!name = Spotify · 普通广告（候选）
+#!desc = 只处理广告逻辑和广告资源路径。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:672
+# 不变更订阅、音质、播放限制或账户。原规则的图片占位仅用于广告请求，可能影响播放衔接。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/spclient\.wg\.spotify\.com(?::443)?\/ads(?:[\/?]|$)/i then reject_img(200)
+request if ${url} ~= /^https:\/\/spclient\.wg\.spotify\.com(?::443)?\/ad-logic(?:[\/?]|$)/i then reject_img(200)
+
+[MitM]
+hostname = spclient.wg.spotify.com

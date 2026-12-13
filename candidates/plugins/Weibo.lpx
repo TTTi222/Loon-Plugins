@@ -1,0 +1,17 @@
+#!name = 微博（候选）
+#!desc = 处理普通与国际版广告预载、广告策略域。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 98:117,135,186
+# 不改推送、搜索、关注流、个人页和评论。
+
+[Rule]
+DOMAIN,adstrategy.biz.weibo.com,REJECT
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/api\.weibo\.cn\/[0-9]+\/ad\/(?:preload|weibointl)\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/api\.weibo\.com\/[0-9]+\/ad\/weibointl\/?(?:[?]|$)/i then reject_dict(200)
+
+[MitM]
+hostname = api.weibo.cn, api.weibo.com

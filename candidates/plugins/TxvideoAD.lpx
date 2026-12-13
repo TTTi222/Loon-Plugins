@@ -1,0 +1,15 @@
+#!name = 腾讯视频 · 广告域名（候选）
+#!desc = 只阻断腾讯视频广告统计与指定广告素材主机，不解密视频流量。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 7:272-277
+# 不处理 JCE、TRPC、贴片或播放器配置，非原脚本等效替代。共享素材域可能影响其他腾讯应用。
+
+[Rule]
+DOMAIN,ad.tencentvideo.com,REJECT
+DOMAIN,adsmind.apdcdn.tc.qq.com,REJECT
+DOMAIN,adsmind.gdtimg.com,REJECT
+DOMAIN,adsmind.tc.qq.com,REJECT
+DOMAIN,adsmind.ugdtimg.com,REJECT
+DOMAIN,adstats.tencentvideo.com,REJECT

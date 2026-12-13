@@ -1,0 +1,17 @@
+#!name = 百度网盘（候选）
+#!desc = 清理广告、活动入口和短剧推荐，保留文件和分享接口。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:97-99 5:4534-4537 50:16,18,20,38
+# 不修改会员、下载、通用配置或个人信息。不同来源的广告响应统一空 200。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/pan\.baidu\.com\/rest\/2\.0\/pcs\/ad\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/pan\.baidu\.com\/rest\/2\.0\/pcs\/adx\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/pan\.baidu\.com\/act\/api\/activityentry\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/pan\.baidu\.com\/act\/v[0-9]+\/(?:bchannel|welfare)\/list\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/pan\.baidu\.com\/recommend\/shortseries\/list\/?(?:[?]|$)/i then reject_dict(200)
+
+[MitM]
+hostname = pan.baidu.com

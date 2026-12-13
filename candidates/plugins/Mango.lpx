@@ -1,0 +1,16 @@
+#!name = 芒果 TV（候选）
+#!desc = 收起搜索推荐、专辑红点与商品推荐。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:5867,5873,7216,7220 6:3161,3587,4671,4673
+# 仅界面净化，不修改更新检测、播放与登录。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/damang\.api\.mgtv\.com(?::443)?\/station\/album\/red\/dot\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https:\/\/mobileso\.bz\.mgtv\.com(?::443)?\/spotlight\/search\/v1\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https:\/\/mgesq\.api\.mgtv\.com(?::443)?\/v2\/goods\/guess_you_like\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https:\/\/mgesq\.api\.mgtv\.com(?::443)?\/search\/goods\/rank\/?(?:[?]|$)/i then reject_dict(200)
+
+[MitM]
+hostname = damang.api.mgtv.com, mgesq.api.mgtv.com, mobileso.bz.mgtv.com

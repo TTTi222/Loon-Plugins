@@ -1,0 +1,19 @@
+#!name = 美团（候选）
+#!desc = 清理启动图、品牌图、购物车横幅、个人页交叉推荐及搜索热词。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 3:496 5:5902 7:422 80:62,63,66,67
+# 保留底栏、AI、购物车内容、推荐流、HTTPDNS。不开启全局端口拦截。
+
+[Rewrite]
+response if ${url} ~= /^https?:\/\/mop\.meituan\.com\/api\/entryModule\/startupPicture\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.resourcesMap.startupPicArea | type) == "array" then .resourcesMap.startupPicArea = [] else . end | if (.resource.startupPicArea | type) == "array" then .resource.startupPicArea = [] else . end | if (.data.resourcesMap.startupPicArea | type) == "array" then .data.resourcesMap.startupPicArea = [] else . end | if (.data.resource.startupPicArea | type) == "array" then .data.resource.startupPicArea = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/mop\.meituan\.com\/mop\/entry\/shoppingCartEntry\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.resourcesMap.topBannerArea | type) == "array" then .resourcesMap.topBannerArea = [] else . end | if (.resource.topBannerArea | type) == "array" then .resource.topBannerArea = [] else . end | if (.data.resourcesMap.topBannerArea | type) == "array" then .data.resourcesMap.topBannerArea = [] else . end | if (.data.resource.topBannerArea | type) == "array" then .data.resource.topBannerArea = [] else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/mt-personalcenter\.meituan\.com\/usercenter\/display\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.children | type) == "array" then .children |= map(select(if type == "object" then .name != "mine_cross_recommend" else true end)) else . end) catch $input_doc`)
+response if ${url} ~= /^https?:\/\/apimobile\.meituan\.com\/group\/v1\/deal\/searchpage\/defaultword\/?(?:[?]|$)/i && ${response.status} == 200 then response.json.jq(`. as $input_doc | try (if (.searchIntroduceResponse.defaultWordRes.defaultWordItems | type) == "array" then .searchIntroduceResponse.defaultWordRes.defaultWordItems = [] else . end | if (.searchIntroduceResponse.HotWordInfos | type) == "array" then .searchIntroduceResponse.HotWordInfos = [] else . end) catch $input_doc`)
+request if ${url} ~= /^https?:\/\/img\.meituan\.net\/bizad\/bizad_brandCpt_[0-9]+\.jpg\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/wmapi\.meituan\.com\/api\/v7\/openscreen\/?(?:[?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/wmapi\.meituan\.com\/api\/v7\/startpicture\/?(?:[?]|$)/i then reject_dict(200)
+
+[MitM]
+hostname = apimobile.meituan.com, img.meituan.net, mop.meituan.com, mt-personalcenter.meituan.com, wmapi.meituan.com

@@ -1,0 +1,18 @@
+#!name = 网易云音乐（候选）
+#!desc = 过滤广告路径、流量弹窗与评论插入资源。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:6887,6920 94:64,90
+# 只匹配 interface 和 interface3，不修改歌曲版权、播放与评论正文。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/interface\.music\.163\.com\/e?api\/ad(?:[\/?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/interface\.music\.163\.com\/e?api\/sp\/flow\/popup\/query\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/interface\.music\.163\.com\/e?api\/comment\/feed\/inserted\/resources\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/interface3\.music\.163\.com\/e?api\/ad(?:[\/?]|$)/i then reject_dict(200)
+request if ${url} ~= /^https?:\/\/interface3\.music\.163\.com\/e?api\/sp\/flow\/popup\/query\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/interface3\.music\.163\.com\/e?api\/comment\/feed\/inserted\/resources\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = interface.music.163.com, interface3.music.163.com

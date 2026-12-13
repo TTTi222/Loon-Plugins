@@ -1,0 +1,14 @@
+#!name = 迅雷（候选）
+#!desc = 拦截广告槽和广告素材子路径。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:7407,7408
+# 不改变下载、会员或速度。广告槽也可能包含活动。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/api-shoulei-ssl\.xunlei\.com\/flowhub\/v[0-9]+\/slots:batchGet\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/images\.client\.vip\.xunlei\.com\/[A-Za-z0-9_\/-]+\/advert(?:[\/?]|$)/i then reject(200)
+
+[MitM]
+hostname = api-shoulei-ssl.xunlei.com, images.client.vip.xunlei.com

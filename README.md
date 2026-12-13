@@ -1,6 +1,17 @@
 # Loon-Plugins
 
-Loon 插件兼容性适配、格式转换及自动同步项目。
+**[打开个人插件中心，选择 41 个独立安装地址](candidates/README.md)** · [批量导入片段](configs/plugins.lcf) · [原编号替换表](candidates/REPLACEMENTS.md) · [一次性补充清单](candidates/DEVICE.md)
+
+候选 v1.1 采用原生规则和内联 JQ，无外部脚本。三项纯域名拦截无需解密。请在副本中按需测试，先停用同接口旧规则。批量片段默认全关。[配置模板](configs/audit.lcf) 需在设备本地补齐参数。原正式插件保持不变。
+
+[项目进度](AUDIT_PROGRESS.md) · [原插件审计](audit/security-report.md) · [安装与回滚](docs/DEPLOYMENT.md)
+
+|审查内容|文件|
+|---|---|
+|来源、作者与版本|[119 项索引](audit/inventory.json) · [许可证](audit/licenses.md) · [依赖图](audit/dependencies.json)|
+|风险及隔离|[优先处理项与哈啰数据流](audit/risks.md) · [权限](audit/permissions.md) · [MITM](audit/mitm.md) · [DNS 与分流](audit/dns-routing.md)|
+|功能与冲突|[逐项矩阵](audit/feature-matrix.md) · [优化前后对照](audit/comparison.md) · [候选版本锁](candidates/plugins.lock.json)|
+|验收与恢复|[本地测试](audit/test-report.md) · [真机清单](audit/loon-device-checklist.md) · [交接](HANDOFF.md)|
 
 本仓库主要用于个人学习、网络规则研究及 Loon 插件管理，按需适配来自不同作者、不同代理工具的规则与脚本。
 
@@ -9,7 +20,7 @@ Loon 插件兼容性适配、格式转换及自动同步项目。
 - 获取上游规则与脚本，按插件进行独立适配。
 - 将 Quantumult X 重写规则转换为 Loon 插件格式。
 - 检查 JavaScript 语法、脚本接口、规则格式及 MITM 域名。
-- 通过 GitHub Actions 定时检查更新，转换失败时不覆盖上一版本。
+- 通过开发分支推送或手动触发 GitHub Actions 检查上游差异，仅输出审核结果。
 - 后续可按需扩展 Surge、Stash 等来源；具体兼容性以各插件适配情况为准。
 
 ## 目录说明
@@ -42,7 +53,7 @@ Loon 插件兼容性适配、格式转换及自动同步项目。
 
 ## 自动更新
 
-目前腾讯视频、美团与哈啰各有独立的工作流，每 6 小时错峰检查上游，也支持手动运行。美团使用固定上游提交的 JS 链接，不在本仓库复制 JS；需 Loon Build 1008+ 支持 DOMAIN-WILDCARD。更新前执行静态检查；检查失败时保留上一版本。其他插件的同步周期和适配方式可根据其实际需求单独配置。
+本分支以只读检查替代旧的三个同步发布任务。默认分支工作流由维护者单独处理。美团引用固定上游提交的 JS，DOMAIN-WILDCARD 需 Build 1008+。本地转换器入口核对冻结摘要，更新检测、审核与回滚见部署说明。
 
 静态检查不能替代真机测试；上游接口、规则或应用版本变化均可能导致插件失效。
 

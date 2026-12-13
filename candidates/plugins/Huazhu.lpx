@@ -1,0 +1,13 @@
+#!name = 华住会 · 汉庭（候选）
+#!desc = 过滤酒店广告位。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:5400 6:3416
+# 不处理开屏整页、升级、通知和预订。
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/hweb-manager\.huazhu\.com(?::443)?\/hotels\/ad(?:[\/?]|$)/i then reject_dict(200)
+
+[MitM]
+hostname = hweb-manager.huazhu.com

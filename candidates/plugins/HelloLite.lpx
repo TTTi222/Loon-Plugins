@@ -1,0 +1,21 @@
+#!name = 哈啰 · SDK 精简（候选）
+#!desc = 仅过滤第三方广告竞价和投放路径，不读取密钥、正文或本机存储。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 65:8-11
+# 不处理哈啰自有业务广告、配置或密钥。SDK 可被其他 App 共用，可能影响激励广告。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/api-htp\.beizi\.biz\/mb\/sdk0\/json\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/adservice\.sigmob\.cn\/hb\/v2\/ad\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/adservice\.sigmob\.cn\/ad\/v4\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/tm\.sigmob\.cn\/waterfall\/v1\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/tm\.sigmob\.cn\/strategy\/v6\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/mi\.gdt\.qq\.com\/gdt_mview\.fcg\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/mi\.gdt\.qq\.com\/server_bidding2\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/v2mi\.gdt\.qq\.com\/gdt_mview\.fcg\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/v2mi\.gdt\.qq\.com\/server_bidding2\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = adservice.sigmob.cn, api-htp.beizi.biz, mi.gdt.qq.com, tm.sigmob.cn, v2mi.gdt.qq.com

@@ -1,0 +1,13 @@
+#!name = 中国广电启动页与菜单（审计候选）
+#!desc = 屏蔽开屏，筛选海报栏和导航菜单。保留不符合预期结构的响应。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# v1.1 · 结构不符保留原值 · 待真机验证
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/app\.10099\.com\.cn\/contact-web\/api\/version\/getFlashScreenPage(?:\?|$)/ then reject(200)
+response if ${url} ~= /^https?:\/\/app\.10099\.com\.cn\/contact-web\/api\/content\/qryPosterStand(?:\?|$)/ && ${response.status} == 200 then response.json.jq(`if type == "object" and (.data | type) == "array" and all(.data[]; type == "object" and (.posterStandName | type) == "string") and any(.data[]; .posterStandName | test("客服|个人中心|我的-特色|导航栏|中部业务菜单")) then .data |= map(select(.posterStandName | test("客服|个人中心|我的-特色|导航栏|中部业务菜单"))) else . end`)
+response if ${url} ~= /^https?:\/\/app\.10099\.com\.cn\/contact-web\/api\/content\/qryNavigationMenuList(?:\?|$)/ && ${response.status} == 200 then response.json.jq(`if type == "object" and (.data | type) == "array" then .data |= map(if type == "object" and (.children | type) == "array" then .children |= map(select(if type == "object" then .catalogName != "视听" else true end)) else . end) else . end`)
+
+[MitM]
+hostname = app.10099.com.cn

@@ -1,0 +1,4 @@
+/.audit-cache/
+/audit-input/
+__pycache__/
+*.pyc

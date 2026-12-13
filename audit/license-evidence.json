@@ -1,0 +1,288 @@
+[
+  {
+    "repository": "001ProMax/Surge",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/001ProMax/Surge/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "Biliverse/ADBlock",
+    "ref": "v0.7.5",
+    "evidence": "https://api.github.com/repos/Biliverse/ADBlock/license?ref=v0.7.5",
+    "http": 200,
+    "spdx": "Apache-2.0",
+    "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+  },
+  {
+    "repository": "FoKit/Scripts",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/FoKit/Scripts/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "LinYuanovo/scripts",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/LinYuanovo/scripts/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "Maasea/sgmodule",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/Maasea/sgmodule/license?ref=master",
+    "http": 200,
+    "spdx": "Apache-2.0",
+    "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+  },
+  {
+    "repository": "Marol62926/MarScrpt",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/Marol62926/MarScrpt/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "NobyDa/Script",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/NobyDa/Script/license?ref=master",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+  },
+  {
+    "repository": "Peng-YM/QuanX",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/Peng-YM/QuanX/license?ref=master",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+  },
+  {
+    "repository": "Script-Hub-Org/Script-Hub",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/Script-Hub-Org/Script-Hub/license?ref=main",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+  },
+  {
+    "repository": "Sliverkiss/QuantumultX",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/Sliverkiss/QuantumultX/license?ref=main",
+    "http": 200,
+    "spdx": "MIT",
+    "license_blob": "922e941ca940e8b2ac328269b65f36f954264c19"
+  },
+  {
+    "repository": "TTTi222/Loon-Plugins",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/TTTi222/Loon-Plugins/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "VenenoSix24/Ivy-Script",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/VenenoSix24/Ivy-Script/license?ref=main",
+    "http": 200,
+    "spdx": "AGPL-3.0",
+    "license_blob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52"
+  },
+  {
+    "repository": "XidNDD/2020scripts",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/XidNDD/2020scripts/license?ref=master",
+    "http": 301
+  },
+  {
+    "repository": "Yu9191/Rewrite",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/Yu9191/Rewrite/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "ZenmoFeiShi/Qx",
+    "ref": "5df3cafc468419e7b58b0f4a1b75df0786ab1c67",
+    "evidence": "https://api.github.com/repos/ZenmoFeiShi/Qx/license?ref=5df3cafc468419e7b58b0f4a1b75df0786ab1c67",
+    "http": 404
+  },
+  {
+    "repository": "ZenmoFeiShi/Qx",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/ZenmoFeiShi/Qx/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "app2smile/rules",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/app2smile/rules/license?ref=master",
+    "http": 200,
+    "spdx": "MIT",
+    "license_blob": "d448042e50096ce6482b86199249f543951e051b"
+  },
+  {
+    "repository": "barrym-chen/Script",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/barrym-chen/Script/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "blackmatrix7/ios_rule_script",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/blackmatrix7/ios_rule_script/license?ref=master",
+    "http": 200,
+    "spdx": "GPL-2.0",
+    "license_blob": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+  },
+  {
+    "repository": "chavyleung/scripts",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/chavyleung/scripts/license?ref=master",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "d43a18cdcb87f3119559b825abb9c287131f1190"
+  },
+  {
+    "repository": "chmg2025/js",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/chmg2025/js/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "chmg2025/script",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/chmg2025/script/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "chouchoui/QuanX",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/chouchoui/QuanX/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "dcpengx/Loon",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/dcpengx/Loon/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "ddgksf2013/Rewrite",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/ddgksf2013/Rewrite/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "ddgksf2013/Scripts",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/ddgksf2013/Scripts/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "devchristian1337/loon-plugins",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/devchristian1337/loon-plugins/license?ref=main",
+    "http": 200,
+    "spdx": "MIT",
+    "license_blob": "064e62ed0b76b67c873b35fbdee13391242ab394"
+  },
+  {
+    "repository": "dompling/Script",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/dompling/Script/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "fmz200/wool_scripts",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/fmz200/wool_scripts/license?ref=main",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+  },
+  {
+    "repository": "id77/QuantumultX",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/id77/QuantumultX/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "iepngs/Script",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/iepngs/Script/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "ios151/Rewrite",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/ios151/Rewrite/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "ishowshu/qx",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/ishowshu/qx/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "kokoryh/Script",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/kokoryh/Script/license?ref=master",
+    "http": 404
+  },
+  {
+    "repository": "kokoryh/Sparkle",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/kokoryh/Sparkle/license?ref=master",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "e72bfddabc15be5718a7cc061ac10e47741d8219"
+  },
+  {
+    "repository": "lowking/Scripts",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/lowking/Scripts/license?ref=master",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "d43a18cdcb87f3119559b825abb9c287131f1190"
+  },
+  {
+    "repository": "sub-store-org/Sub-Store",
+    "ref": "release",
+    "evidence": "https://api.github.com/repos/sub-store-org/Sub-Store/license?ref=release",
+    "http": 404
+  },
+  {
+    "repository": "zZPiglet/Task",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/zZPiglet/Task/license?ref=master",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "3c89059c5898310a6c539590d83d5f9abafc5b55"
+  },
+  {
+    "repository": "zirawell/R-Store",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/zirawell/R-Store/license?ref=main",
+    "http": 200,
+    "spdx": "GPL-3.0",
+    "license_blob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+  },
+  {
+    "repository": "zmqcherish/proxy-script",
+    "ref": "main",
+    "evidence": "https://api.github.com/repos/zmqcherish/proxy-script/license?ref=main",
+    "http": 404
+  },
+  {
+    "repository": "Biliverse/Enhanced",
+    "ref": "v0.6.4",
+    "evidence": "https://api.github.com/repos/Biliverse/Enhanced/license?ref=v0.6.4",
+    "http": 200,
+    "spdx": "Apache-2.0",
+    "license_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+  },
+  {
+    "repository": "demo2099/jscool",
+    "ref": "master",
+    "evidence": "https://api.github.com/repos/demo2099/jscool/license?ref=master",
+    "http": 451
+  }
+]

@@ -1,0 +1,14 @@
+#!name = 微信小程序 · 顺丰与便利蜂（候选）
+#!desc = 仅拦截顺丰信息流广告与便利蜂横幅接口，不解密微信主域。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 95:29,31
+# 仅两个服务。保留公众号、登录支付及其他小程序。相同服务的原生应用也可能命中。
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/ucmp\.sf-express\.com\/proxy\/operation-platform\/info-flow-adver\/query\/?(?:[?]|$)/i then reject(200)
+request if ${url} ~= /^https?:\/\/api\.blibee\.com\/cvsnotify-api\/cvs\/notify\/app\/banner\/v[0-9]+\/?(?:[?]|$)/i then reject(200)
+
+[MitM]
+hostname = api.blibee.com, ucmp.sf-express.com

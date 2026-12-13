@@ -1,0 +1,187 @@
+{
+  "3": {
+    "risk": "M",
+    "finding": "L33–35 起混合跨 App 开屏与金融资讯接口；原始 QX 声明数百个解密域，无法据此确定设备转换产物及命中顺序。",
+    "snapshot_sha256": "07af239f814d9285e1c24ed71e25a427c3f0a8774f09087b2411c0f80790531c"
+  },
+  "5": {
+    "risk": "H",
+    "finding": "L3294 阻断支付服务子域，L4643 改写青少年模式响应，L8148–8149 接触支付服务商域名。L4821 的开屏响应码与 #6 不同。只提取逐接口验证的普通去广告功能。",
+    "snapshot_sha256": "55d6a3fdfcc6e3a8f9f37a32f1b07b3cd8d62114e3370b623b07d59fe8e6c5f9"
+  },
+  "6": {
+    "risk": "H",
+    "finding": "L38 阻断支付宝子域，L4100 拦截青少年状态。L3224 开屏返回 200，#5 L4821 返回 404。L5080 的游戏时光脚本与 #5 L8434 相同；其中 #5 受插件参数控制。",
+    "snapshot_sha256": "63e2db4f9abfa2ac5cdaefc83492ff5093694ffe1a0ed25ccde74bc359899132"
+  },
+  "7": {
+    "risk": "M",
+    "finding": "L11 将 12306 广告域指定直连，L17 拒绝公共 DNS 端点。DNS 与 HTTP 净化是两种独立效果，需与主配置的分流顺序一起测。",
+    "snapshot_sha256": "cc2ff96bc4d9eefa0344493ed24eecc914df0372b7a8787ae2d9bdf4d56499d4"
+  },
+  "10": {
+    "risk": "H",
+    "finding": "L11 强制 HTTP 引擎，L14 限制 QUIC，L17–18 既修改索引页又处理动态转换；与 #14 的索引页及 #22 的转换路由均有交集。脚本超时上限 300 秒。",
+    "snapshot_sha256": "a346c12d5de0009f7619d0e2c71dbcf0d55a7c23d59713de4e81eaa43bf136fc"
+  },
+  "11": {
+    "risk": "H",
+    "finding": "L71–79 拦截登录相关请求。依赖 acfun.cookie.js L5–18 将请求头 Cookie、访问令牌写入存储，成功分支记录凭证值；apktw.cookie.js L6–12 保存请求体、URL 和部分请求头。保持禁用并避免分享旧日志。未证明这些值已外传。",
+    "snapshot_sha256": "1cea72abf7029b609cec9859cf09ace6d9b2a62c710cc5a4e13790eb76ddd5d5"
+  },
+  "14": {
+    "risk": "M",
+    "finding": "L15 对索引页响应正文作字符串替换，L18 解密 ddgksf2013.top。依赖网页结构，与 #10 的网页增强叠加时顺序敏感。",
+    "snapshot_sha256": "c38286e424bbe6cce8a9292c2928f84a891d099147857cb0573ba34ab8ad7b39"
+  },
+  "15": {
+    "risk": "L",
+    "finding": "上游 L17 重复列出一个域，L19–24 是一项按键清理和五项启动请求拦截。IDaily 候选用四个主机、零外部执行依赖覆盖这些已知接口，转换参数仍缺失。",
+    "snapshot_sha256": "b23644b67a9747fe70c3a7e60883d38cc4ac543fc0d39827045a8afba328c971"
+  },
+  "22": {
+    "risk": "H",
+    "finding": "L16 使用 PROXY，L19–25 声明前端、重写、规则集和脚本转换四类入口。Rewrite-Parser.js 和 rule-parser.js 的 AST 含动态求值与非静态目标网络调用；固定外层插件无法固定实际转换输入。",
+    "snapshot_sha256": "7842a1d3140f4fd9c0ca6751727696e76e144716ea695afd6d964dda0c4b28b0"
+  },
+  "29": {
+    "risk": "M",
+    "finding": "上游含 Spotify 请求头及响应体处理，#31 另有原生插件。参数和转换输出缺失，不能直接断定两个安装项等价。",
+    "snapshot_sha256": "ec120551b9f66da4abd3616af6186097e12b3b1e264beae6f5830839a5abd646"
+  },
+  "31": {
+    "risk": "M",
+    "finding": "L7 删除缓存校验头，L13–14 分别处理请求与响应。spotify-proto.js 包含动态函数和通知接口；打包库中存在调用不证明每次请求均走该分支。",
+    "snapshot_sha256": "b0d17a78be6eeb3757eb0ee0586d963a640c1eb085b145b69083a45d2c19bf00"
+  },
+  "32": {
+    "risk": "H",
+    "finding": "插件头 L2 明示会员权限修改，和歌曲界面清理混合。只保留普通去广告功能需求记录，整个插件不入候选。",
+    "snapshot_sha256": "221a7d1cb267796737666c9335fab71f044e9e7581c4e57e0b983d93e40a5d5c"
+  },
+  "33": {
+    "risk": "M",
+    "finding": "L7–10 将旧账号路径重定向到另一命名空间，虽只匹配特定路径，MITM 声明覆盖 GitHub 与 Raw 共享主机；会改变后续源码供应方。",
+    "snapshot_sha256": "6e1361eee3c492f1a126a528ddf78fb43c2086cf4b95ec28f2b6bb92d6f05a41"
+  },
+  "39": {
+    "risk": "M",
+    "finding": "JS 注释内嵌配置与执行正文要分别看。L36 依赖请求体 JSON 和广告位字段以生成响应；缺少非 JSON、未知位及实际转换动作的设备验证。",
+    "snapshot_sha256": "5bfd5ecfa490d00db6816085a969f1bd9dae3589ea5702c816ebf022521f2b4d"
+  },
+  "44": {
+    "risk": "H",
+    "finding": "L21 挂在会员信息接口而非独立广告端点，且依赖外部 BaiduCloud.js。变速与会员标志关系未独立验证，排除整体迁移。",
+    "snapshot_sha256": "14e350f8855ca602090ef101a04e21caa0ba1171b91cf4996792af5896ffe164"
+  },
+  "49": {
+    "risk": "H",
+    "finding": "上游注释 L4–5 涉及码流和会员接口，正文从 L16 起混淆且有动态执行线索。交接仅有 JS URL，未解混淆或迁移解锁逻辑。",
+    "snapshot_sha256": "53342f009f97e906ff5bb39395ba9fc0fda5c7e2533876854e16db7f6feed0fd"
+  },
+  "50": {
+    "risk": "U",
+    "finding": "上游广告拦截示例与混淆 JS 同文件；注释中可见入口不能证明非公开执行分支的效果，实际转换结果缺失。",
+    "snapshot_sha256": "56136e6782f6531e48f68fb8a4bdea894ebb0741838e009e8c54bef45dfa6e28"
+  },
+  "51": {
+    "risk": "M",
+    "finding": "L14–32 多个配置开关作用不同，L66 起的请求和响应指向版本化 bundle。所取版本是 latest 的一次解析，需按开关验证推荐、直播、跟踪和分页。",
+    "snapshot_sha256": "bca6fe1126c9d75782f69d54c1292378eff8894ddaa05b150ac4ba782cb37198"
+  },
+  "53": {
+    "risk": "H",
+    "finding": "L42 直接改写青少年模式状态，L46–49 同时调整 DNS、直播 tracker 和支付字段；L60–66 改写请求或响应。候选排除这些功能。",
+    "snapshot_sha256": "cca0391a835f444fc760e1e363b0fd3fc4ca4e8e174330c13aaaafaa07b0aafc"
+  },
+  "56": {
+    "risk": "M",
+    "finding": "上游 L22、24 分别拦截车来了信息流广告位和页面。小程序与 App 流量范围需独立验证；上游不是已安装的 Loon 插件正文。",
+    "snapshot_sha256": "59293389468ea3300ccd26d580fae449c1ea48c1b1f1bf8d2ac63e41cc9bb198"
+  },
+  "57": {
+    "risk": "L",
+    "finding": "L13、15 拒绝搜索发现及热点请求，L18 仅声明一个主机，无外部脚本。候选将 URL 限为精确文件名，对后缀相似的正常请求放行。",
+    "snapshot_sha256": "afd2c6761766253b3aee97ed5429c5e00aae4b32209078fe09fcccd14b84bd4d"
+  },
+  "64": {
+    "risk": "M",
+    "finding": "上游 L24 拦截高德开屏，L26 起还处理推荐等接口。导航、定位和路线独有功能需保留，仅凭同类名称不能与其他高德条目合并。",
+    "snapshot_sha256": "c9918d99caf33fbd65257a3a83fe0e6ce3c23bcfc28348e7258a4d619bac0db3"
+  },
+  "65": {
+    "risk": "H",
+    "finding": "插件 L15–18 覆盖密钥和业务正文。easybike-ad 脚本 L9–11、103–123 读取密钥版本和指纹，写入本机存储，保留至多四条；L163–201 关联请求上下文，L450–477 处理并重写响应。存储、通知与正文暴露均有源码证据，未取得外传证据。排除密钥链路。",
+    "snapshot_sha256": "53ce00d2942c76e56ba6d0e02140a7e667af31f28f4d6367d1eb1df8d874c342"
+  },
+  "74": {
+    "risk": "H",
+    "finding": "原清单禁用。L17 起包含域名拦截，L28 附近的脚本匹配跨多个业务接口；保留禁用，会员逻辑不入候选。",
+    "snapshot_sha256": "85795ee6c82b76b0c15f372138b612a2dbf0d638932ee8ff8de7abe9984721c2"
+  },
+  "75": {
+    "risk": "H",
+    "finding": "插件头 L1–5 明示会员解锁，混合普通拦截与脚本；L140 使用 Surge 风格 %APPEND% 通配解密域。不可据此认定 Loon 已加载该域。",
+    "snapshot_sha256": "52bd6cf362290fab47914077748c4cb3f8f1aca409216337f1b4e84279f8ac45"
+  },
+  "77": {
+    "risk": "H",
+    "finding": "上游头部及 L4 指向会员与视频源处理，缺转换输出。保留来源记录，排除会员改写。",
+    "snapshot_sha256": "3e9bf6e58f9db98d99e7f873de276bc4b8ac99f671c20281a1dfbb11ca391747"
+  },
+  "80": {
+    "risk": "M",
+    "finding": "L8 起含 HTTPDNS、固定 IP 与通配域拦截，L60 起使用固定提交的 MT.js。该脚本 L115–139 解析响应 JSON，变化时返回新正文；未变化时放行。HTTPDNS 影响与界面清理需分测。",
+    "snapshot_sha256": "3d57c269c5946d5d31ef57fbd6fc0103d97e959d719c5408cdc9d169cc378bf7"
+  },
+  "86": {
+    "risk": "M",
+    "finding": "上游 L21–41 同时拦广告、位置与域名调度并筛选曲目；阻断定位和网络配置会改变普通功能，不能把整组当作纯广告处理。",
+    "snapshot_sha256": "969acedb5723f5539eff8d9f52fd2cd19255d49d95891313dbef6a11faa5be87"
+  },
+  "89": {
+    "risk": "M",
+    "finding": "插件 L7–8 拦域，五个脚本钩子共用一个正文处理器。Txvideoad 脚本 L710–726 修改 QUIC、预解析和 HTTPDNS，L759–785 按域处理二进制或文本，异常放行；版本文件名中的摘要不能阻止 main 漂移。",
+    "snapshot_sha256": "477b9f60a4d6de03c1f56da8bedf88e94ed6799b524f84d235ec9dc39d863680"
+  },
+  "94": {
+    "risk": "M",
+    "finding": "上游 L24 起处理多个首页展示接口。netease.adblock.js 第 5 行含函数外 return，普通脚本文法失败，CommonJS 包裹解析通过。须验证 Loon 加载行为、异常结构和翻页。",
+    "snapshot_sha256": "7b0fb05bcb0e0e8c26a639baadb27a03823d3c302ba3fa039dceb9f12d923413"
+  },
+  "95": {
+    "risk": "H",
+    "finding": "上游 L24 声明微信及第三方小程序域，L33 处理公众号正文，L35、37 运行外部脚本；后一条模式可跨主机匹配。应按应用拆解，避开登录和支付。",
+    "snapshot_sha256": "229b781844b031fa4c771519932e07729333ad7dc1492e8b0270674340287691"
+  },
+  "98": {
+    "risk": "M",
+    "finding": "L121–123 包含微博内容容器的脚本处理及拒绝动作。匹配范围会影响普通时间线与详情；当前设备参数和真实返回结构缺失。",
+    "snapshot_sha256": "65ec2c9c06e548718cd99b3e4172671c56f0fd6c9dfe88a7a08793a5047bdf90"
+  },
+  "102": {
+    "risk": "M",
+    "finding": "L22 还有与闲鱼接口不同的域名规则，L25–43 修改开屏、发现、搜索、购物推荐等响应。未取得全部同类来源，无法证实完整替换。",
+    "snapshot_sha256": "d504e0414024a7e5c26bf6c89a23dfe883b803ca284f70751a5c5443b2a00827"
+  },
+  "105": {
+    "risk": "H",
+    "finding": "L20 起处理搜索与笔记，L43 同时拦截青少年状态。注释内还有 UDP 建议，未据此改全局配置；仅记录正常净化需求。",
+    "snapshot_sha256": "4f74c49b21ac908dc9edfe78e328e134c12842bccec2151d274fe8cbfc4b45f9"
+  },
+  "106": {
+    "risk": "H",
+    "finding": "L15 将响应脚本挂在登录用户信息接口，描述明确涉及会员解锁。登录信息处理风险与普通云盘广告分开，排除整体迁移。",
+    "snapshot_sha256": "5cdfc1063257795854e67b0106dcda4fc3ad59000b4343f38e6d4864b2b1c202"
+  },
+  "116": {
+    "risk": "U",
+    "finding": "上游示例含固定 IP 拒绝，JS 正文有混淆与动态执行信号；无法从文件名推断实际数据流，暂缓。",
+    "snapshot_sha256": "145aadf62b75a0353bacdd702dd66ac3fc2ca2bb6d163a1d028bbc2d43c92db1"
+  },
+  "118": {
+    "risk": "L",
+    "finding": "上游 L20–22 分别处理开屏、海报栏目和导航子菜单。#5 L7777 与 #6 L3781 也处理同一开屏；两项菜单筛选仅在本次比对的 #118 中查到。ChinaBroadnet 候选保留三项并为不符结构放行。",
+    "snapshot_sha256": "8048fba8aa2c71ec19a33c57aca0de35a6f0ba6e51b07e16d83a0d5bb41974a8"
+  }
+}

@@ -1,0 +1,21 @@
+#!name = 通用广告 · 精确域名（候选）
+#!desc = 拦截选定广告分发域名，无需 HTTPS 解密。
+#!loon_version = 3.5.1(978)
+#!date = 2026-12-14
+# 原生独立实现 · v1.1 · 无脚本 · 待真机验证
+# 接口依据（清单 ID 和行号） 5:507,1719,3198,3203,3638,3728 6:729,849,1254,1988,2013,2021,2116,2125 7:51,132,133,165,166,257
+# 不拦截整站、子域或共享图片 CDN。可能影响激励广告。
+
+[Rule]
+DOMAIN,ad.mi.com,REJECT
+DOMAIN,ad.sina.com.cn,REJECT
+DOMAIN,ad.toutiao.com,REJECT
+DOMAIN,ad.zijieapi.com,REJECT
+DOMAIN,ads.inmobi.com,REJECT
+DOMAIN,ads.pubmatic.com,REJECT
+DOMAIN,ads.uc.cn,REJECT
+DOMAIN,adslot.uc.cn,REJECT
+DOMAIN,googleads.g.doubleclick.net,REJECT
+DOMAIN,mobads.baidu.com,REJECT
+DOMAIN,pagead2.googlesyndication-cn.com,REJECT
+DOMAIN,pagead2.googlesyndication.com,REJECT
