@@ -4,6 +4,13 @@ Loon 插件兼容性适配、来源审计与候选测试项目。当前分支为
 
 从 [审计进度](AUDIT_PROGRESS.md)、[逐项报告](audit/security-report.md) 和 [安装与回滚](docs/DEPLOYMENT.md) 查看本次结果。[候选配置](configs/audit.lcf) 需要在设备本地补齐参数，四个候选均默认关闭。
 
+|审查内容|文件|
+|---|---|
+|来源、作者与版本|[119 项索引](audit/inventory.json) · [许可证](audit/licenses.md) · [依赖图](audit/dependencies.json)|
+|风险及隔离|[优先处理项与哈啰数据流](audit/risks.md) · [权限](audit/permissions.md) · [MITM](audit/mitm.md) · [DNS 与分流](audit/dns-routing.md)|
+|功能与冲突|[逐项矩阵](audit/feature-matrix.md) · [优化前后对照](audit/comparison.md) · [候选版本锁](candidates/plugins.lock.json)|
+|验收与恢复|[本地测试](audit/test-report.md) · [真机清单](audit/loon-device-checklist.md) · [交接](HANDOFF.md)|
+
 本仓库主要用于个人学习、网络规则研究及 Loon 插件管理，按需适配来自不同作者、不同代理工具的规则与脚本。
 
 ## 项目功能

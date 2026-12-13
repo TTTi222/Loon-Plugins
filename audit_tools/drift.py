@@ -18,6 +18,10 @@ def compare(old, new):
             kind = "bytes-changed" if before.get("sha256") and after.get("sha256") else "availability-changed"
         elif (before.get("status"), before.get("http"), before.get("format")) != (after.get("status"), after.get("http"), after.get("format")):
             kind = "status-changed"
+        elif before.get("edges") != after.get("edges"):
+            kind = "references-changed"
+        elif any(before.get(field) != after.get(field) for field in ("node_check", "ast_status", "mitm", "signals")):
+            kind = "analysis-changed"
         else:
             continue
         diffs.append({"kind": kind, "url": url, "before": (before or {}).get("sha256"), "after": (after or {}).get("sha256")})
@@ -38,5 +42,6 @@ if __name__ == "__main__":
             stream.write(result)
             for item in changes:
                 stream.write("- " + item["kind"] + " " + hashlib.sha256(item["url"].encode()).hexdigest()[:16] + "\n")
-    if changes:
+    if changes or any(node.get("format") == "javascript" and node.get("ast_status") != "parsed"
+                      for node in fresh.values()):
         raise SystemExit(1)

@@ -14,10 +14,17 @@ def version(binary):
     return subprocess.check_output([binary, "--version"], text=True, timeout=5).strip()
 
 
+def case_names(suite):
+    for test in suite:
+        if isinstance(test, unittest.TestSuite):
+            yield from case_names(test)
+        else:
+            yield test.id()
+
+
 def run():
     suite = unittest.defaultTestLoader.discover(str(ROOT / "tests"))
-    tests = list(unittest.TestSuite(suite))
-    names = [case.id() for module in tests for group in module for case in group]
+    names = list(case_names(suite))
     result = unittest.TextTestRunner(verbosity=2).run(suite)
     failures = {test.id() for test, _ in result.errors + result.failures + result.skipped}
     graph = read(AUDIT / "dependencies.json")["nodes"]

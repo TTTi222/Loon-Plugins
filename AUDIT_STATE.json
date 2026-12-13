@@ -44,6 +44,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx": "http-error"
@@ -94,6 +95,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/StartUpAds.lpx": "blocked"
@@ -648,6 +650,7 @@
         "parsed-commonjs": 25
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "unresolved:0497db517ef058cb6d3672d5": "policy-blocked",
@@ -701,6 +704,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/BlockAds.lpx": "blocked"
@@ -1870,6 +1874,7 @@
         "parsed-commonjs": 88
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {
         "https://raw.githubusercontent.com/001ProMax/Surge/refs/heads/main/Script/Spotify.Crack.Dev.js": "http-error",
@@ -3398,6 +3403,7 @@
         "parsed-commonjs": 123
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {
         "https://gist.githubusercontent.com/blackmatrix7/f5f780d0f56b319b6ad9848fd080bb18/raw/magic.json": "http-error",
@@ -3558,6 +3564,7 @@
         "parsed-commonjs": 10
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -3606,6 +3613,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/CMS_Adblock.lpx": "blocked"
@@ -3647,6 +3655,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/WebPage.lpx": "blocked"
@@ -3742,6 +3751,7 @@
         "parsed-commonjs": 6
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "unresolved:0497db517ef058cb6d3672d5": "policy-blocked",
@@ -4091,6 +4101,7 @@
         "parsed-commonjs": 72
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://github.com/lowking/Scripts/blob/master/ali/aliYunPanCheckIn.js": "html-response",
@@ -4150,6 +4161,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/CookieTask.lpx": "blocked"
@@ -4193,6 +4205,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx": "http-error"
@@ -4241,6 +4254,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -4289,6 +4303,7 @@
       "refactor": "部分完成",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -4328,6 +4343,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/GitHub.lpx": "blocked"
@@ -4369,6 +4385,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/LoonGallery.lpx": "blocked"
@@ -4410,6 +4427,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Listenify.lpx": "blocked"
@@ -4453,6 +4471,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Redirect.lpx": "blocked"
@@ -4498,6 +4517,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Script-Hub.lpx": "http-error"
@@ -4543,6 +4563,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Script-Hub.lpx": "blocked"
@@ -4637,6 +4658,7 @@
         "parsed-commonjs": 8
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "unresolved:0497db517ef058cb6d3672d5": "policy-blocked",
@@ -4682,6 +4704,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/SkipProxy.lpx": "blocked"
@@ -4730,6 +4753,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Spotify_CN.lpx": "blocked"
@@ -4773,6 +4797,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx": "http-error"
@@ -4823,6 +4848,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx": "http-error"
@@ -4871,6 +4897,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Spotify.lpx": "blocked"
@@ -4919,6 +4946,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Spotify_remove_ads.lpx": "http-error"
@@ -4993,6 +5021,7 @@
         "parsed-commonjs": 3
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -5039,6 +5068,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Spotify_lyrics_translation.lpx": "http-error"
@@ -5113,6 +5143,7 @@
         "parsed-commonjs": 2
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -5183,6 +5214,7 @@
         "parsed-commonjs": 5
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -5230,6 +5262,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -5269,6 +5302,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx": "http-error"
@@ -5312,6 +5346,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/123Pan.lpx": "blocked"
@@ -5355,6 +5390,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/123NetWorkDisk_remove_ads.lpx": "http-error"
@@ -5399,6 +5435,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Railway12306.lpx": "blocked"
@@ -5443,6 +5480,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx": "http-error"
@@ -5495,6 +5533,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -5536,6 +5575,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Alipan.lpx": "blocked"
@@ -5579,6 +5619,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/AliYunDrive_remove_ads.lpx": "http-error"
@@ -5622,6 +5663,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/IQIYI.lpx": "blocked"
@@ -5665,6 +5707,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx": "http-error"
@@ -5722,6 +5765,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -5763,6 +5807,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/BaiduTieba.lpx": "blocked"
@@ -5806,6 +5851,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx": "http-error"
@@ -5852,6 +5898,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/BaiduNetDisk.lpx": "blocked"
@@ -5898,6 +5945,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx": "http-error"
@@ -5954,6 +6002,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -6007,6 +6056,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -6096,6 +6146,7 @@
         "parsed-commonjs": 2
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "unresolved:da2f073e06f78938166f2472": "policy-blocked"
@@ -6142,6 +6193,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://github.com/BiliUniverse/Enhanced/releases/latest/download/BiliBili.Enhanced.plugin": "http-error"
@@ -6226,6 +6278,7 @@
         "parsed-commonjs": 4
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -6270,6 +6323,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Bilibili.lpx": "blocked"
@@ -6316,6 +6370,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Bilibili_remove_ads.lpx": "http-error"
@@ -6374,6 +6429,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -6420,6 +6476,7 @@
       "refactor": "部分完成",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -6459,6 +6516,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Dewu_remove_ads.lpx": "http-error"
@@ -6502,6 +6560,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/DiDi.lpx": "blocked"
@@ -6545,6 +6604,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx": "http-error"
@@ -6586,6 +6646,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/TaobaoTravel_remove_ads.lpx": "http-error"
@@ -6630,6 +6691,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Amap.lpx": "blocked"
@@ -6674,6 +6736,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx": "http-error"
@@ -6737,6 +6800,7 @@
         "parsed-commonjs": 2
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -6814,6 +6878,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "unresolved:da2f073e06f78938166f2472": "policy-blocked"
@@ -6857,6 +6922,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/HUPU.lpx": "blocked"
@@ -6900,6 +6966,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/HUPU_remove_ads.lpx": "http-error"
@@ -6941,6 +7008,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/HantingHotels_remove_ads.lpx": "http-error"
@@ -6982,6 +7050,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/JiaKaoBaoDian_remove_ads.lpx": "http-error"
@@ -7025,6 +7094,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/JingDong.lpx": "blocked"
@@ -7068,6 +7138,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/JD_remove_ads.lpx": "http-error"
@@ -7109,6 +7180,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/QuarkBrowser_remove_ads.lpx": "http-error"
@@ -7153,6 +7225,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/KuGou_remove_ads.lpx": "http-error"
@@ -7229,6 +7302,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "保持禁用。复核依赖和授权，再用脱敏样本核对功能",
@@ -7293,6 +7367,7 @@
         "parsed-commonjs": 3
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -7332,6 +7407,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/TV_Assistant_remove_ads.lpx": "http-error"
@@ -7384,6 +7460,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -7426,6 +7503,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/MangoTV.lpx": "blocked"
@@ -7470,6 +7548,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/MangoTV_remove_ads.lpx": "http-error"
@@ -7534,6 +7613,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -7575,6 +7655,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/PinDuoDuo.lpx": "blocked"
@@ -7618,6 +7699,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx": "http-error"
@@ -7659,6 +7741,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/51Job_remove_ads.lpx": "http-error"
@@ -7703,6 +7786,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/SodaMusic.lpx": "blocked"
@@ -7747,6 +7831,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/SodaMusic_remove_ads.lpx": "http-error"
@@ -7799,6 +7884,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -7840,6 +7926,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/TaoBao.lpx": "blocked"
@@ -7883,6 +7970,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Taobao_remove_ads.lpx": "http-error"
@@ -7944,6 +8032,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -7986,6 +8075,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/TencentVideo.lpx": "blocked"
@@ -8030,6 +8120,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx": "http-error"
@@ -8074,6 +8165,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/NeteaseMusic.lpx": "blocked"
@@ -8118,6 +8210,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx": "http-error"
@@ -8178,6 +8271,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "unresolved:da2f073e06f78938166f2472": "policy-blocked"
@@ -8266,6 +8360,7 @@
         "parsed-commonjs": 2
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8308,6 +8403,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/WeiBo.lpx": "blocked"
@@ -8352,6 +8448,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx": "http-error"
@@ -8418,6 +8515,7 @@
         "parsed-commonjs": 3
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8457,6 +8555,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/OraySunlogin_remove_ads.lpx": "http-error"
@@ -8501,6 +8600,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Goofish.lpx": "blocked"
@@ -8545,6 +8645,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx": "http-error"
@@ -8603,6 +8704,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8645,6 +8747,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/RedNote.lpx": "blocked"
@@ -8689,6 +8792,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx": "http-error"
@@ -8765,6 +8869,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -8818,6 +8923,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "复核依赖和授权，再用脱敏样本核对功能",
@@ -8860,6 +8966,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/ThunderCloudDisk.lpx": "blocked"
@@ -8904,6 +9011,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/XunLei_remove_ads.lpx": "http-error"
@@ -8945,6 +9053,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/Bank.lpx": "blocked"
@@ -8988,6 +9097,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/YoukuVideo.lpx": "blocked"
@@ -9031,6 +9141,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx": "http-error"
@@ -9074,6 +9185,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx": "http-error"
@@ -9117,6 +9229,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/YouTubeSubtitlesTranslation.lpx": "http-error"
@@ -9161,6 +9274,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/ZhiHu.lpx": "blocked"
@@ -9205,6 +9319,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx": "http-error"
@@ -9258,6 +9373,7 @@
         "parsed-commonjs": 1
       },
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -9297,6 +9413,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/ChinaUnicom.lpx": "blocked"
@@ -9346,6 +9463,7 @@
       "refactor": "部分完成",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": "audit/test-report.md",
       "device": "待真机测试",
       "failures": {},
       "next": "补齐转换参数和实际输出，对照上游各接口",
@@ -9385,6 +9503,7 @@
       "refactor": "尚未开始",
       "js_syntax": {},
       "original_function_test": "无法验证",
+      "candidate_test_evidence": null,
       "device": "待真机测试",
       "failures": {
         "https://loon.103516.xyz/Plugin/ChinaMobile.lpx": "blocked"

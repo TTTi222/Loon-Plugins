@@ -58,7 +58,9 @@ def build():
             "match_groups": dict(conflicts[ident]) if observed else None, "candidates": tests,
             "refactor": "部分完成" if tests else "尚未开始",
             "js_syntax": dict(Counter(nodes[target]["node_check"] for target in chain if "node_check" in nodes[target])),
-            "original_function_test": "无法验证", "device": "待真机测试", "failures": failures,
+            "original_function_test": "无法验证",
+            "candidate_test_evidence": "audit/test-report.md" if tests else None,
+            "device": "待真机测试", "failures": failures,
             "next": next_step, "updated": str(date.today()),
         })
     return {"baseline": "ca4d932d7e9e27f91b66422824d5e8ec42849103", "items": records,
@@ -68,4 +70,11 @@ def build():
 if __name__ == "__main__":
     state = build()
     save(ROOT / "AUDIT_STATE.json", state)
+    progress = ROOT / "AUDIT_PROGRESS.md"
+    marker = "<!-- snapshot-counts -->"
+    content = progress.read_text("utf8").split(marker)[0].rstrip()
+    counts = Counter(record["risk"] for record in state["items"])
+    detail = "、".join(f"{label} {num}" for label, num in sorted(state["summary"].items()))
+    risk = "、".join(f"{label} {num}" for label, num in sorted(counts.items()))
+    progress.write_text(f"{content}\n\n{marker}\n\n{date.today()} 从当前快照计算，{detail}。风险分布为 {risk}。\n", encoding="utf8", newline="\n")
     print(len(state["items"]), "entries saved")

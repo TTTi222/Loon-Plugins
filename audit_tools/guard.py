@@ -2,6 +2,7 @@
 import re
 import subprocess
 import sys
+from pathlib import Path
 from pathlib import PurePosixPath
 
 SENSITIVE_PATTERN = re.compile(
@@ -37,4 +38,9 @@ if __name__ == "__main__":
             path = raw.decode("utf8")
             check(path, git("show", ("HEAD:" if committed else ":") + path))
             checked += 1
+    if not committed:
+        for folder in ("audit", "configs", "reviewed", "candidates"):
+            for path in Path(folder).rglob("*"):
+                if path.is_file():
+                    check(path.as_posix(), path.read_bytes())
     print("Checked", checked, "changed files")
