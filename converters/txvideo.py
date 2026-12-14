@@ -89,8 +89,9 @@ def adapt_rules(source, js_url):
     return "\n".join(headers + ["", "[Rule]"] + rules + ["", "[Script]"] + scripts + ["", "[MITM]", "hostname = " + ", ".join(hosts), ""])
 
 def main():
-    commit = json.loads(get(f"https://api.github.com/repos/{UPSTREAM}/commits/main"))["sha"]
-    if not re.fullmatch(r"[a-f0-9]{40}", commit):
+    ref = subprocess.check_output(["git", "ls-remote", "--exit-code", f"https://github.com/{UPSTREAM}.git", "refs/heads/main"], text=True, timeout=45).strip()
+    commit, branch = ref.split()
+    if branch != "refs/heads/main" or not re.fullmatch(r"[a-f0-9]{40}", commit):
         raise ValueError("Invalid upstream commit")
     base = f"https://raw.githubusercontent.com/{UPSTREAM}/{commit}"
     js = adapt_js(get(f"{base}/{SCRIPT}"))
