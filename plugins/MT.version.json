@@ -1,6 +1,6 @@
 {
   "upstream": "ZenmoFeiShi/Qx",
-  "commit": "1ca3efeba1276b6fd951737cd430ccfbb63af358",
+  "commit": "86620a5666cf11522444b2c3b8d7dd1b4684a036",
   "script_sha256": "9a48981f5d1cdac2d7c72c8f1164752ce712113eaf687aeeba2829e78c66308a",
   "script_hosting": "upstream",
   "minimum_loon_build": 1008
